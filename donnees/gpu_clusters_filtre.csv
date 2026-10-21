@@ -1,0 +1,506 @@
+Name,Chip type (primary),Chip quantity (primary),Country,Owner,First Operational Date,Power Capacity (MW),Location,Energy Efficiency
+xAI Colossus Memphis Phase 3,NVIDIA H100 SXM5 80GB,200000.0,United States of America,xAI,2025-07-22,352.352,"3231 Riverport Rd, Memphis, TN 38109",774509581327.7632
+xAI Colossus Memphis Phase 2,NVIDIA H100 SXM5 80GB,150000.0,United States of America,xAI,2025-02-18,280.28,"3231 Riverport Rd, Memphis, TN 38109",706079634651.0632
+xAI Colossus Memphis Phase 1,NVIDIA H100 SXM5 80GB,100000.0,United States of America,xAI,2024-09-02,150.0,"3231 Riverport Rd, Memphis, TN 38109",659666666666.6666
+Meta 100k,NVIDIA H100 SXM5 80GB,100000.0,United States of America,Meta AI,2024-10-30,142.688,United States of America,693471069746.58
+OpenAI/Microsoft Goodyear Arizona,NVIDIA H100 SXM5 80GB,100000.0,United States of America,"Microsoft,OpenAI",2024-10-02,142.688,"33°24'28.7""N 112°21'54.3""W
+Goodyear, Arizona, USA",693471069746.58
+Oracle OCI Supercluster H200s,NVIDIA H200 SXM,65536.0,United States of America,Oracle,2024-11-21,93.51200768,,693471069746.58
+Tesla Cortex Phase 1,NVIDIA H100 SXM5 80GB,50000.0,United States of America,Tesla,2024-11-15,71.344,"1 Tesla Rd, Austin, TX 78725",693471069746.58
+Lawrence Livermore NL El Capitan Phase 2,AMD Instinct MI300A,44544.0,United States of America,US Department of Energy,2024-11-18,35.0,"Lawrence Livermore National Laboratory
+7000 East Ave, Livermore, CA 94550",1247995611428.5715
+CoreWeave H200s,NVIDIA H200 SXM,42000.0,United States of America,CoreWeave,2024-08-28,59.92896000000001,,693471069746.5798
+Meta GenAI 2024b,NVIDIA H100 SXM5 80GB,24576.0,United States of America,Meta AI,2024-03-12,35.067002880000004,,693471069746.58
+Meta GenAI 2024a,NVIDIA H100 SXM5 80GB,24576.0,United States of America,Meta AI,2024-03-12,35.067002880000004,,693471069746.58
+"""Jupiter, Jülich""",NVIDIA GH200,23536.0,Germany,"EuroHPC JU,Julich Supercomputing Center",2025-06-10,18.0,"Jülich Supercomputing Centre (JSC)
+52428 Jülich, Germany",1293826222222.2222
+Oracle OCI MI300x,AMD Instinct MI300X,16384.0,United States of America,Oracle,2024-11-15,25.0478592,,855180533751.9623
+NexGen Cloud Hyperstack AQ Compute Supercomputer,NVIDIA H100 SXM5 80GB,16384.0,Norway,NexGen Cloud,2024-04-19,23.378001920000003,"Follummoveien 94, 3516 Hønefoss, Norway",693471069746.58
+Oracle OCI Supercluster H100s,NVIDIA H100 SXM5 80GB,16384.0,United States of America,Oracle,2024-04-15,23.378001920000003,,693471069746.58
+Microsoft Azure Eagle,NVIDIA H100 SXM5 80GB,14400.0,United States of America,Microsoft,2023-11-15,20.913984,,681304910628.2189
+NVIDIA CoreWeave Eos-DFW Phase 1,NVIDIA H100 SXM5 80GB,10752.0,United States of America,"Nvidia,CoreWeave",2023-11-08,15.61577472,"1000 Coit Rd, Plano, TX 75075",681304910628.219
+Alps Supercomputer Phase 2,NVIDIA GH200,10752.0,Switzerland,ETH Domain,2024-09-17,11.9088,"Swiss National Supercomputing Centre
+Via Trevano 131, 6900 Lugano, Switzerland",893381700927.0455
+Oracle OCI Supercluster A100s,NVIDIA A100,32768.0,United States of America,Oracle,2023-11-15,27.19481856,,375939849624.0602
+Imbue 10k Cluster,NVIDIA H100 SXM5 80GB,10000.0,United States of America,Imbue,2023-09-07,14.523599999999998,,681304910628.219
+Tesla 10k H100 Cluster,NVIDIA H100 SXM5 80GB,10000.0,United States of America,Tesla,2023-08-28,14.523599999999998,"""on prem"" for Tesla",681304910628.219
+Anonymized Chinese System,,,China,,2024-10-15,,China,
+Anonymized Chinese System,,,China,,2025-02-15,,China,
+Sesterce Nordics,NVIDIA H100 SXM5 80GB,8192.0,,Sesterce,2024-06-29,11.68900096,The Nordics,693471069746.58
+Nebius 8k Finland Phase 1,NVIDIA H100 SXM5 80GB,8000.0,Finland,Nebius AI,2024-05-10,11.41504,"Moreenikatu 6, 04600 Mäntsälä, Finland",693471069746.5798
+Magic G4 Google Cloud Rental,NVIDIA H100 SXM5 80GB,8000.0,United States of America,Google,,11.2112,,706079634651.0632
+Anonymized Chinese System,,,China,,2024-03-15,,China,
+Anonymized Chinese System,,8000.0,China,,2024-08-15,10.0,China,799999999999.9999
+Microsoft GPT-4 cluster,NVIDIA A100,25000.0,United States of America,"Microsoft,OpenAI",2022-04-30,21.294,"Des Moines, Iowa",366300366300.3663
+Aramco Groq Inference Cluster,GroqChip LPU v1,19725.0,Saudi Arabia,Saudi Aramco,2025-01-15,8.49023175,"Dammam, Saudi Arabia",436772529795.7856
+Oak Ridge NL Frontier,AMD Radeon Instinct MI250X,37632.0,United States of America,US Department of Energy,2022-05-30,40.0,"Oak Ridge National Laboratory
+5200, 1 Bethel Valley Rd, Oak Ridge, TN 37830",360326400000.0
+Alps Supercomputer Phase 1,NVIDIA GH200,6400.0,Switzerland,ETH Domain,2024-06-01,8.6825,"Swiss National Supercomputing Centre
+Via Trevano 131, 6900 Lugano, Switzerland",729375179959.6891
+AIST ABCI 3.0,NVIDIA H200 SXM,6128.0,Japan,National Institute of Advanced Industrial Science and Technology (AIST),2025-01-20,8.587779200000002,"Kashiwa Campus, The University of Tokyo
+Japan, 〒277-0882 Chiba, Kashiwa, Kashiwanoha, 5 Chome−１−5",706079634651.0631
+Anonymized Chinese System,,,China,,2022-08-15,,China,
+University of Bristol Isambard-AI,NVIDIA GH200,5448.0,United Kingdom,UK Research and Innovation,2025-06-15,7.6348272,"National Composites Centre
+Bristol & Bath Science Park, Emersons Green, Bristol BS16 7FS, United Kingdom",706079634651.0632
+Meta Research SuperCluster (RSC-1) Phase 2,NVIDIA A100,16000.0,United States of America,Meta AI,2023-05-18,13.278719999999998,"6200 Technology Blvd, 23150 Sandston, Virginia, USA",375939849624.0602
+Anonymized Chinese System,,40000.0,China,,2024-06-15,,China,
+Anonymized Chinese System,,,China,,2025-02-15,,China,
+Nebius ISEG2,NVIDIA H200 SXM,4992.0,Iceland,Nebius AI,2025-06-15,6.995788800000001,Netherlands,706079634651.0631
+NVIDIA Eos Phase 2,NVIDIA H100 SXM5 80GB,4608.0,United States of America,Nvidia,2023-11-01,6.69247488,United States of America,681304910628.2189
+Lawrence Livermore NL Tuolumne,AMD Instinct MI300A,4608.0,United States of America,US Department of Energy,2024-11-18,5.6612,"Lawrence Livermore National Laboratory
+7000 East Ave, Livermore, CA 94550",798170847170.2113
+Google Oklahoma TPU v4 Pods,Google TPU v4,32768.0,United States of America,Google,2022-05-12,23.723900928,"4581 Webb St, Pryor, OK 74361",379836352687.0314
+Mare Nostrum 5,NVIDIA H100 SXM5 80GB,4480.0,Spain,"Barcelona Supercomputing Center,EuroHPC JU",2023-11-01,6.0,"Barcelona Supercomputing Center
+Plaça d'Eusebi Güell, 1-3, Les Corts, 08034 Barcelona, Spain",738826666666.6666
+Together AI H100 Cluster,NVIDIA H100 SXM5 80GB,4424.0,United States of America,Together,2023-10-16,6.425240639999999,,681304910628.219
+EuroHPC Leonardo,NVIDIA A100,13824.0,Italy,EuroHPC JU,2022-11-22,12.5985,"Via Piero Gobetti, 101, 40129 Bologna BO, Italy",342349327300.86914
+Amazon Titan training cluster,NVIDIA A100,13760.0,United States of America,Amazon,2023-01-15,11.419699199999998,,375939849624.0602
+Google Hypercomputer TPU v5p pod,Google TPU v5p,8960.0,,Google,2023-12-06,10.038712319999998,,409678041256.9887
+Yotta Shakti Cloud NM1 Phase 1,NVIDIA H100 SXM5 80GB,4096.0,India,Yotta Data Services,2024-05-15,5.844500480000001,"Yotta Datacenter Park - Panvel Hiranandani Fortune City. Survey No. 30, MH SH 76, Panvel, Navi Mumbai, Maharashtra 410206, India",693471069746.58
+Sesterce Synapse Phase 2,NVIDIA H200 SXM,4096.0,France,Sesterce,2025-01-15,5.7401344000000005,"Paris, France",706079634651.0632
+Sesterce H100s Phase 2,NVIDIA H100 SXM5 80GB,4096.0,France,Sesterce,2024-07-06,5.844500480000001,"Paris, France",693471069746.58
+ExxonMobil Discovery 6,NVIDIA GH200,4032.0,United States of America,ExxonMobil,2025-06-15,5.650444800000001,"22777 Springwoods Village Pkwy, Spring, TX 77389",706079634651.0631
+CoreWeave LiquidLab,NVIDIA H100 SXM5 80GB,4000.0,United States of America,CoreWeave,,5.6056,,706079634651.0632
+Microsoft Azure ND H100 v5 VM,NVIDIA H100 SXM5 80GB,4000.0,United States of America,Microsoft,2023-03-13,5.80944,,681304910628.219
+Sweden 4k H100 Cluster,NVIDIA H100 SXM5 80GB,4000.0,Sweden,,2025-01-14,5.6056,Sweden,706079634651.0632
+Nebius Kansas City Phase 1,NVIDIA H200 SXM,4000.0,United States of America,Nebius AI,2025-04-15,5.0,"Kansas City, USA",791600000000.0
+Anonymized Chinese System,,10000.0,China,,2023-09-15,10.0,China,400000000000.0
+Anonymized Chinese System,,,China,,2024-08-15,,China,
+Anonymized Chinese System,,,China,,2024-05-15,,China,
+Gemini 1.0 Ultra training cluster A,Google TPU v4,28672.0,United States of America,Google,2023-08-20,20.226146304,,389832046178.79535
+Vultr Chicago Cluster,AMD Instinct MI300X,3000.0,United States of America,Vultr,2024-12-11,4.5864,"4513 Western Ave, Lisle, IL 60532",855180533751.9623
+NFDG Andromeda Phase 2,NVIDIA H100 SXM5 80GB,3632.0,United States of America,Nat Friedman and Daniel Gross,2024-07-15,5.808624640000001,"Ashburn, Virginia",659963457373.6201
+XTX Markets Cluster,NVIDIA A100,10000.0,,XTX Markets,2023-03-27,14.523599999999998,,300889586603.8724
+Novo Nordisk Gefion,NVIDIA H100 SXM5 80GB,1528.0,Denmark,"Novo Nordisk Foundation,Danish Centre for AI Innovation,Export and Investment Fund of Denmark",2024-10-23,2.9307,Denmark,515902685365.2711
+Anonymized Chinese System,,,China,,,30.0,China,200000000000.0
+Anonymized Chinese System,,100000.0,China,,2021-03-15,,China,
+Anonymized Chinese System,,,China,,2024-01-15,,China,
+Anonymized Chinese System,,10000.0,China,,2021-07-15,6.0,China,500000000000.0
+Anonymized Chinese System,,10000.0,China,,2025-01-15,,China,
+CEA EXA1-HE Phase 3,NVIDIA GH200,2688.0,France,French Alternative Energies and Atomic Energy Commission (CEA),2025-06-15,3.7669632,,706079634651.0632
+Eni HPC6,AMD Radeon Instinct MI250X,13888.0,Italy,Eni,2024-11-18,14.1546496,"Via per la Corradina, 35, 27032 Ferrera Erbognone PV, Italy",375784929356.3579
+Los Alamos NL Venado,NVIDIA GH200,2560.0,United States of America,US Department of Energy,2024-04-16,2.7775,"Los Alamos, New Mexico, USA",912014401440.144
+Meta Research SuperCluster 2 (RSC-2),NVIDIA A100,8000.0,United States of America,Meta AI,2023-10-31,6.639359999999999,,375939849624.0602
+NFDG Andromeda Phase 1,NVIDIA H100 SXM5 80GB,2512.0,United States of America,Nat Friedman and Daniel Gross,2023-06-13,3.64832832,"Ashburn, Virginia",681304910628.2189
+Samsung SSC4,NVIDIA H100 SXM5 80GB,2496.0,South Korea,Samsung,2025-06-15,3.4978944000000003,Korea (Republic of),706079634651.0631
+Tesla A100 Cluster Phase 2,NVIDIA A100 SXM4 80 GB,7360.0,United States of America,Tesla,2022-08-16,6.2689536,,366300366300.36633
+EuroHPC LUMI,AMD Radeon Instinct MI250X,11912.0,Finland,EuroHPC JU,2022-09-15,12.0922,"Tehdaskatu 15, 87100 Kajaani, Finland",377292469525.81
+Lawrence Berkeley NL NERSC Perlmutter,NVIDIA A100 SXM4 40 GB,6144.0,United States of America,US Department of Energy,2021-05-17,6.9,"Lawrence Berkeley National Laboratory, Building 59, 1 Cyclotron Rd, Berkeley, CA 94720",324118260869.56525
+Sesterce H100s Phase 1,NVIDIA H100 SXM5 80GB,2048.0,,Sesterce,2024-07-06,2.9222502400000003,,693471069746.58
+Northern Data Group Taiga Cloud Island 4,NVIDIA H100 SXM5 80GB,2048.0,,Northern Data Group,2024-03-30,2.9222502400000003,Europe,693471069746.58
+AIST ABCI-Q,NVIDIA H100 SXM5 80GB,2048.0,Japan,National Institute of Advanced Industrial Science and Technology (AIST),2025-06-15,2.8700672000000003,"AIST Tsukuba
+1 Chome Higashi, Tsukuba, Ibaraki 305-0046, Japan",706079634651.0632
+Northern Data Group Taiga Cloud NO1 Island 2,NVIDIA H100 SXM5 80GB,2048.0,Norway,Northern Data Group,2024-03-30,2.9222502400000003,"Stølevegen 39, 4715 Øvrebø, Norway",693471069746.58
+Sesterce Synapse Phase 1,NVIDIA H200 SXM,2048.0,France,Sesterce,2024-09-30,2.9222502400000003,"Paris, France",693471069746.58
+NVIDIA Israel-1 Phase 2,NVIDIA H100 SXM5 80GB,2048.0,Israel,Nvidia,2024-11-20,2.9222502400000003,Israel,693471069746.58
+Northern Data Group Taiga Cloud Island 3,NVIDIA H100 SXM5 80GB,2048.0,,Northern Data Group,2024-03-30,2.9222502400000003,Europe,693471069746.58
+Northern Data Group Taiga Cloud NO1 Island 1,NVIDIA H100 SXM5 80GB,2048.0,Norway,Northern Data Group,2024-03-30,2.9222502400000003,"Stølevegen 39, 4715 Øvrebø, Norway",693471069746.58
+Northern Data Group Njored Taiga Cloud Island 5,NVIDIA H100 SXM5 80GB,2048.0,United Kingdom,Northern Data Group,2024-03-30,2.9222502400000003,United Kingdom,693471069746.58
+Horizon Compute Baobab Phase 2,NVIDIA H100 SXM5 80GB,2048.0,United States of America,Horizon Compute,2025-03-01,2.8700672000000003,,706079634651.0632
+SoftBank CHIE-2,NVIDIA H100 SXM5 80GB,2040.0,Japan,Softbank,2024-10-31,2.9108352,Japan,693471069746.58
+SoftBank CHIE-3,NVIDIA H100 SXM5 80GB,2040.0,Japan,Softbank,2024-10-31,2.9108352,Japan,693471069746.58
+Sakura's H100s Phase 1,NVIDIA H100 SXM5 80GB,2016.0,Japan,Sakura Internet,2024-07-31,2.87659008,"Ishikari City, Hokkaido Japan",693471069746.58
+Quebec 2k H100 Cluster,NVIDIA H100 SXM5 80GB,2000.0,Canada,,2025-01-14,2.8028,"Quebec, Canada",706079634651.0632
+Anonymized Chinese System,,,China,,2024-09-15,,China,
+Anonymized Chinese System,,,China,,2024-03-15,,China,
+Anonymized Chinese System,,2000.0,China,,2024-10-15,3.0,China,666666666666.6666
+Anonymized Chinese System,,,China,,2021-04-15,,China,
+Anonymized Chinese System,,,China,,2024-06-15,,China,
+Meta Research SuperCluster (RSC-1) Phase 1,NVIDIA A100,6080.0,United States of America,Meta AI,2022-01-24,5.1787008,"6200 Technology Blvd, 23150 Sandston, Virginia, USA",366300366300.36633
+CEA EXA1-HE Phase 2,NVIDIA GH200,1908.0,France,French Alternative Energies and Atomic Energy Commission (CEA),2024-04-17,2.0177,,935702036972.7908
+Tesla A100 Cluster Phase 1,NVIDIA A100 SXM4 80 GB,5760.0,United States of America,Tesla,2021-06-20,4.9480704,,363196125907.9904
+Microsoft Azure Meta AI Rental,NVIDIA A100,5400.0,United States of America,Microsoft,2022-05-27,4.599504,,366300366300.3663
+Argonne NL Aurora,Intel Data Center GPU Max 1550,63744.0,United States of America,US Department of Energy,2024-05-13,60.0,"Theory and Computing Sciences Building
+Building 240, Argonne National Laboratory, 9700 S. Cass Ave, Argonne Ct, Lemont, IL 60439",55701632000.0
+Jean Zay Supercomputer Phase 4,NVIDIA H100 SXM5 80GB,1456.0,France,GENCI,2024-09-15,2.41672704,"Campus universitaire d'Orsay, Batiment 506, Rue John Von Neumann, 91403 Orsay, France",649847489603.1287
+Nebius ISEG,NVIDIA H100 SXM5 80GB,1520.0,Finland,Nebius AI,2023-11-01,2.246,"Moreenikatu 6, 04600 Mäntsälä, Finland",669652715939.4479
+Sandia NL El Dorado,AMD Instinct MI300A,1520.0,United States of America,US Department of Energy,2024-11-18,1.8556,"Albuquerque, New Mexico",803250700582.022
+NVIDIA Selene Phase 2,NVIDIA A100,4480.0,United States of America,Nvidia,2020-11-30,4.7391,"Santa Clara, California",294942077609.6727
+Meta 2017 V100 Cluster,NVIDIA Tesla V100 SXM2,22000.0,United States of America,Meta AI,2017-10-01,15.49548,,177471107703.66583
+TensorWave MI300X Cluster 1 Phase 1,AMD Instinct MI300X,1000.0,United States of America,TensorWave,2024-04-01,1.5288000000000002,,855180533751.9622
+Core42 SuperPOD,NVIDIA H100 SXM5 80GB,1272.0,United Arab Emirates,G42,2024-10-30,1.81499136,United Arab Emirates,693471069746.58
+Tesla Training Cluster,NVIDIA A100,4032.0,United States of America,Tesla,2021-08-20,3.46364928,,363196125907.9904
+Ezra-1 Stability AI AWS Cluster,NVIDIA A100,4000.0,,Amazon,2022-07-20,3.40704,,366300366300.3663
+JUWELS-Booster,NVIDIA A100,3744.0,Germany,Julich Supercomputing Center,2020-11-16,3.1598,"52428 Jülich, Germany",369684157225.1408
+Huawei Pangu Ultra MoE 910Bs,Huawei Ascend 910B,6000.0,,,,4.8048,,469530469530.4696
+JCAHPC Miyabi,NVIDIA GH200,1120.0,Japan,Joint Center for Advanced High Performance Computing (JCAHPC),2025-01-15,1.5695680000000003,Japan,706079634651.0631
+Lawrence Livermore NL Sierra,NVIDIA V100,17280.0,United States of America,US Department of Energy,2018-06-01,11.5,"Lawrence Livermore National Laboratory
+7000 East Ave, Livermore, CA 94550",187826086956.52173
+Ubilink.AI Supercomputer,NVIDIA H100 SXM5 80GB,1024.0,Taiwan,Ubilink AI,2024-11-18,1.7823,"Tucheng, New Taipei, Taiwan",568505863210.4584
+LeptonAI H100 Cluster,NVIDIA H100 SXM5 80GB,1024.0,United States of America,Lepton AI,2024-08-20,1.4611251200000002,,693471069746.58
+IBM Blue Vela,NVIDIA H100 SXM5 80GB,1024.0,United States of America,IBM,2024-07-07,1.4611251200000002,,693471069746.58
+SIAM AI HGX,NVIDIA H100 SXM5 80GB,1024.0,Thailand,SIAM AI,2024-09-12,1.4611251200000002,Thailand,693471069746.58
+Horizon Compute Baobab Phase 1,NVIDIA H100 SXM5 80GB,1024.0,United States of America,Horizon Compute,2024-02-15,1.4611251200000002,,693471069746.58
+NVIDIA Helios,NVIDIA GH200,1024.0,,Nvidia,2023-11-15,1.48721664,,681304910628.219
+GreenNode Bangkok Cluster,NVIDIA H100 SXM5 80GB,1024.0,Thailand,VNG Corporation,2024-06-25,1.4611251200000002,"1 Soi Ramkhamhaeng 28, Hua Mak, Khet Bang Kapi, Bangkok 10240, Thailand",693471069746.58
+NVIDIA Eos Phase 1,NVIDIA H100 SXM5 80GB,1024.0,United States of America,Nvidia,2023-05-22,1.48721664,United States of America,681304910628.219
+Ori Global Cloud H100 Cluster,NVIDIA H100 SXM5 80GB,1024.0,,Ori Industries,2024-10-16,1.4611251200000002,,693471069746.58
+Sustainable Metal Cloud Singapore Phase 1,NVIDIA H100 SXM5 80GB,1024.0,Singapore,SMC - Sustainable Metal Cloud,2024-05-30,1.4611251200000002,Singapore,693471069746.58
+Denvr Dataworks H100,NVIDIA H100 SXM5 80GB,1024.0,United States of America,Denvr Dataworks,2024-10-15,1.4611251200000002,,693471069746.58
+NVIDIA Israel-1 Phase 1,NVIDIA H100 SXM5 80GB,1024.0,Israel,Nvidia,2023-11-23,1.48721664,Israel,681304910628.219
+Scaleway Nabuchodonosor,NVIDIA H100 SXM5 80GB,1016.0,France,Iliad SA,2023-10-05,1.47559776,"Paris, France",681304910628.219
+Hut 8 H100 Cluster,NVIDIA H100 SXM5 80GB,1000.0,United States of America,Hut 8,2024-09-26,1.42688,"Chicago, USA",693471069746.5798
+Voltage Park Texas Phase 1,NVIDIA H100 SXM5 80GB,1000.0,United States of America,Voltage Park,2024-02-27,1.42688,Texas,693471069746.5798
+NHN Cloud's National AI Data Center,NVIDIA H100 SXM5 80GB,1000.0,South Korea,NHN Corporation,2023-11-01,1.45236,"Oryong-dong, Buk-gu, Gwangju, South Korea",681304910628.219
+Anonymized Chinese System,,,China,,2024-01-15,,China,
+Anonymized Chinese System,,,China,,2024-11-15,,China,
+Anonymized Chinese System,,,China,,2022-07-15,,China,
+Anonymized Chinese System,,4000.0,China,,2020-09-15,3.0,China,333333333333.3334
+Anonymized Chinese System,,,China,,2024-12-15,,China,
+Anonymized Chinese System,,1000.0,China,,2024-09-15,0.7,China,2857142857142.857
+TSUBAME4.0,NVIDIA H100 SXM5 80GB,960.0,Japan,Tokyo Institute of Technology,2024-04-01,1.3638,"4259 Nagatsutacho, Midori Ward, Yokohama, Kanagawa 226-0026, Japan",696524417069.9517
+Intel Stability Gaudi 2,Intel Habana Gaudi2,4000.0,United States of America,Intel,2024-03-11,4.89216,Texas,367935635792.7786
+Anonymized Chinese System,,7000.0,China,,2024-03-15,4.0,China,225000000000.00003
+Paper on PaLM,Google TPU v4,6144.0,United States of America,Google,2022-04-05,4.448231423999999,,379836352687.0314
+Microsoft Ares/Maia,Maia 100 (M100),2048.0,United States of America,Microsoft,2023-11-15,2.1245952,,771158665895.508
+Iris Energy Prince George cluster,NVIDIA H100 SXM5 80GB,816.0,Canada,IREN,2024-04-30,1.1643340800000002,"Prince George, Canada",693471069746.58
+Anonymized Chinese System,,,China,,2024-01-15,,China,
+NVIDIA Selene Phase 1,NVIDIA A100,2240.0,United States of America,Nvidia,2020-06-22,2.4075,"Santa Clara, California",290292834890.96576
+NAVER Corp Sejong,NVIDIA A100,2240.0,South Korea,NAVER,2023-11-15,1.8590208,"824, Haengbok-daero, Sejong-si, South Korea",375939849624.0602
+Argonne NL Polaris,NVIDIA A100,2240.0,United States of America,US Department of Energy,2021-11-01,1.9242496,"9700 S Cass Ave, Lemont, IL 60439",363196125907.9904
+Microsoft Azure Voyager-EUS2,NVIDIA A100,2112.0,United States of America,Microsoft,2021-11-01,1.81429248,"101 Herbert Dr, Boydton, VA 23917",363196125907.9903
+Softbank SuperPOD,NVIDIA A100,2048.0,Japan,Softbank,2023-09-30,1.69967616,Japan,375939849624.0602
+Petrobras Pegasus (Pégaso),NVIDIA A100,2016.0,Brazil,Petrobras,2022-11-01,1.8039,"Rio de Janeiro, Brazil",348684516880.09314
+Azure OpenAI GPT-3 Cluster,NVIDIA V100,10000.0,United States of America,"Microsoft,OpenAI",2020-04-15,6.552,"1515 Port Industrial Way, Quincy, WA 98848",190781440781.4408
+ND A100 v4,NVIDIA A100,2000.0,United States of America,Microsoft,2021-06-01,1.71808,,363196125907.9903
+ExxonMobil Discovery 5,NVIDIA A100 SXM4 40 GB,2000.0,United States of America,ExxonMobil,2022-11-01,1.6834,"22777 Springwoods Village Pkwy, Spring, TX 77389",370678388974.6941
+Anonymized Chinese System,,5000.0,China,,2019-12-15,3.0,China,233333333333.3333
+Google TPU v4 Pod,Google TPU v4,4096.0,United States of America,Google,2021-05-19,2.990833664,,376617400545.61584
+NVIDIA Taipei-1,NVIDIA H100 SXM5 80GB,512.0,Taiwan,Nvidia,2024-06-01,0.8871116800000001,"Kaohsiung Software Technology Park
+No. 10號, Fusing 4th Rd, Cianjhen District, Kaohsiung City, Taiwan 806",623326253578.3544
+Samsung SSC-21,NVIDIA A100,1760.0,South Korea,Samsung,2021-11-01,1.5119104,Korea (Republic of),363196125907.9904
+Tesla Auto-Labeling Cluster,NVIDIA A100,1752.0,United States of America,Tesla,2021-08-20,1.5050380799999998,,363196125907.9904
+DeepL Mercury,NVIDIA H100 SXM5 80GB,544.0,Sweden,DeepL,2023-08-02,0.79008384,"Slaggvarpsvägen 21, 791 77 Falun, Sweden",681304910628.2189
+Lawrence Livermore NL El Capitan Phase 1,AMD Instinct MI300A,512.0,United States of America,US Department of Energy,2024-06-01,0.793182208,"Lawrence Livermore National Laboratory
+7000 East Ave, Livermore, CA 94550",632978393786.6644
+Lawrence Livermore NL RZAdams,AMD Instinct MI300A,512.0,United States of America,US Department of Energy,2024-06-01,0.793182208,"7000 East Ave, Livermore, CA 94550",632978393786.6644
+Ahrefs Yep1,NVIDIA H100 SXM5 80GB,504.0,United States of America,Ahrefs,2024-06-01,0.71914752,"Ashburn, Virginia",693471069746.58
+Recursion BioHive-2,NVIDIA H100 SXM5 80GB,504.0,United States of America,Recursion Pharmaceuticals,2024-05-13,0.71914752,"41 400 W, Salt Lake City, UT 84101",693471069746.58
+Yandex Chervonenkis,NVIDIA A100 SXM4 80 GB,1592.0,Russia,Yandex,2021-11-01,1.36759168,"ул. Пушкина, 21, Sasovo, Ryazan Oblast, Russia, 391431",363196125907.9904
+BNY Mellon Supercomputer,NVIDIA H100 SXM5 80GB,500.0,,BNY Mellon,2024-03-18,0.7134400000000001,,693471069746.5798
+Anonymized Chinese System,,,China,,2023-01-15,,China,
+Anonymized Chinese System,,400.0,China,,2021-08-15,0.3,China,333333333333.3334
+Anonymized Chinese System,,40000.0,China,,2020-11-15,30.0,China,33333333333.333336
+Anonymized Chinese System,,2000.0,China,,2023-08-15,1.0,China,500000000000.00006
+Saudi Aramco Dammam-7,NVIDIA Tesla V100 SXM2,7912.0,Saudi Arabia,Saudi Aramco,2021-01-21,5.09754336,"Dhahran, Saudi Arabia",194015024523.4991
+AGH Cyfronet Helios,NVIDIA GH200,440.0,Poland,AGH University of Krakow,2024-06-01,0.5297,"Nawojki 11, 30-950 Kraków, Poland",866769869737.5873
+Eni HPC5,NVIDIA V100,7280.0,Italy,Eni,2020-02-21,4.0337,"Via per la Corradina, 35, 27032 Ferrera Erbognone PV, Italy",225599325681.13644
+CSIRO Virga,NVIDIA H100 SXM5 80GB,448.0,Australia,CSIRO,2024-07-11,0.6392422400000001,"54 Sheppard St, Hume ACT 2620, Australia",693471069746.5798
+SURF Snellius Phase 3,NVIDIA H100 SXM5 80GB,352.0,Netherlands,SURF,2024-07-11,0.7370854400000001,"Science Park 120, 1098 XG Amsterdam, Netherlands",594449403314.7635
+Saudi Aramco Tuwaiq-1,NVIDIA H100 SXM5 80GB,416.0,Saudi Arabia,Saudi Aramco,2024-06-01,0.5935820800000001,Saudi Arabia,693471069746.5798
+Microsoft Azure Pioneer-WUS2,NVIDIA A100,1312.0,United States of America,Microsoft,2021-06-01,1.12706048,Washington,363196125907.9903
+Microsoft Azure Pioneer-WEU,NVIDIA A100,1312.0,Netherlands,Microsoft,2021-06-01,1.12706048,Netherlands,363196125907.9903
+Microsoft Azure Pioneer-EUS,NVIDIA A100,1312.0,United States of America,Microsoft,2021-06-01,1.12706048,Virginia,363196125907.9903
+Microsoft Azure Pioneer-SCUS,NVIDIA A100,1312.0,United States of America,Microsoft,2021-06-01,1.12706048,Texas,363196125907.9903
+Anonymized Chinese System,,2000.0,China,,2023-05-15,1.0,China,400000000000.00006
+Anonymized Chinese System,,400.0,Hong Kong,,2024-04-15,0.6,Hong Kong,666666666666.6667
+Anonymized Chinese System,,30000.000000000004,China,,2022-04-15,,China,
+Anonymized Chinese System,,400.0,China,,2023-08-15,0.6,China,666666666666.6667
+Anonymized Chinese System,,1000.0,China,,2023-06-15,1.0,China,400000000000.00006
+Anonymized Chinese System,,,China,,2018-03-15,,China,
+Anonymized Chinese System,,,China,,2024-03-15,,China,
+Anonymized Chinese System,,,China,,2021-07-15,,China,
+Princeton Della Phase 2,NVIDIA H100 SXM5 80GB,296.0,United States of America,Princeton University,2024-03-15,0.6800102400000001,"300 Forrestal Rd, Princeton, NJ 08544",575703095294.565
+Core42 AI-03,AMD Instinct MI210,4320.0,United Arab Emirates,G42,2025-06-15,,United Arab Emirates,
+Microsoft Explorer-WUS3,AMD Radeon Instinct MI250X,1920.0,United States of America,Microsoft,2023-06-01,1.991808,"Phoenix, Arizona",369192211297.4745
+Naver DGX Superpod,NVIDIA A100,1120.0,South Korea,NAVER,2020-10-05,0.978432,,357142857142.8571
+University of Florida HiPerGator 3.0 Superpod,NVIDIA A100,1120.0,United States of America,University of Florida,2021-01-31,1.0261,"Gainesville, FL 32611",340551603157.587
+PCSS Poznan Proxima,NVIDIA H100 SXM5 80GB,348.0,Poland,Polish Academy of Sciences,2024-06-01,0.49655424,"Poznań, Poland",693471069746.5798
+Yandex Lyapunov,NVIDIA A100 SXM4 40 GB,1096.0,Russia,Yandex,2021-11-01,0.94150784,"ул. Пушкина, 21, Sasovo, Ryazan Oblast, Russia, 391431",363196125907.9904
+Yandex Galushkin,NVIDIA A100 SXM4 80 GB,1088.0,Russia,Yandex,2021-11-01,0.93463552,"Ulitsa Energetikov, 34, Vladimir, Vladimir Oblast, Russia, 600902",363196125907.9904
+NVIDIA SATURN V Phase 2,NVIDIA V100,5280.0,United States of America,Nvidia,2018-03-26,3.6324288,,181696610268.03885
+SK Telecom Titan Phase 2,NVIDIA A100,1040.0,South Korea,SK Telecom,2023-02-14,0.8631167999999999,Korea (Republic of),375939849624.0602
+Gcore data center Phase 1,NVIDIA H100 SXM5 80GB,320.0,South Korea,"Gcore,NHN Corporation",2024-04-15,0.4566016,"Incheon, South Korea",693471069746.58
+Wroclaw Centre for Networking and Supercomputing Lem,NVIDIA H100 SXM5 80GB,304.0,Poland,Wroclaw Tech (Wrocław University of Science and Technology),2024-06-01,0.43377152,"plac Grunwaldzki 9, 50-366 Wrocław, Poland",693471069746.58
+AIST ABCI 2.0,NVIDIA A100 SXM4 40 GB,960.0,Japan,National Institute of Advanced Industrial Science and Technology (AIST),2021-05-30,2.8185,"Kashiwa Campus, The University of Tokyo
+Japan, 〒277-0882 Chiba, Kashiwa, Kashiwanoha, 5 Chome−１−5",299279758736.9168
+Anonymized Chinese System,,,China,,2024-03-15,,China,
+Anonymized Chinese System,,20000.0,China,,2020-09-15,20.0,China,30000000000.0
+Anonymized Chinese System,,,China,,2023-12-15,,China,
+Anonymized Chinese System,,,China,,2021-07-15,,China,
+NEC Corp Japan Supercomputer,NVIDIA A100 SXM4 80 GB,928.0,Japan,NEC Corporation,2023-07-24,0.7701657599999999,Japan,375939849624.0602
+AIST ABCI 1.0,NVIDIA Tesla V100 SXM2,4352.0,Japan,National Institute of Advanced Industrial Science and Technology (AIST),2018-06-01,2.99400192,"Kashiwa Campus, The University of Tokyo
+Japan, 〒277-0882 Chiba, Kashiwa, Kashiwanoha, 5 Chome−１−5",181696610268.03885
+GENCI Adastra,AMD Radeon Instinct MI250X,1352.0,France,GENCI,2022-06-01,1.6092,"Montpellier, France",321784737757.8921
+MPT-30B training cluster,NVIDIA H100 SXM5 80GB,256.0,,MosaicML,2023-06-20,0.37180416,,681304910628.219
+Google MLPerf 0.7 Submission,Google TPU v3,4096.0,United States of America,Google,2020-07-29,4.0255488,,125152625152.62514
+EuroHPC MeluXina,NVIDIA A100,800.0,Luxembourg,EuroHPC JU,2021-06-07,0.6873,"1 ZA et Commerciale Klengbusbierg 7795, 7795 Bissen, Luxembourg",363160192055.8708
+KT SuperPOD,NVIDIA A100,792.0,South Korea,KT,2023-06-01,0.6572966399999999,Korea (Republic of),375939849624.0602
+SberCloud Christofari Neo,NVIDIA A100 SXM4 80 GB,792.0,Russia,SberCloud,2021-11-01,0.6803596799999999,Russia,363196125907.9904
+Cineca Marconi-100,NVIDIA V100,3952.0,Italy,Cineca,2020-04-20,2.6436,"Bologna, Italy",186866394310.78836
+Opera Iceland KEF-1 SuperPOD,NVIDIA H100 SXM5 80GB,248.0,Iceland,Opera,2024-02-28,0.35386624,"Sjónarhóli 6, 260 Reykjanesbæ, Iceland",693471069746.5798
+Fastweb NeXXt AI Factory,NVIDIA H100 SXM5 80GB,248.0,Italy,Fastweb,2024-07-09,0.35386624,"Via di San Clemente, 53 24036 Ponte San Pietro Bergamo, Italy",693471069746.5798
+Condor Galaxy 1 (CG-1),Cerebras CS-2,64.0,United States of America,"G42,Cerebras Systems",2023-11-13,,"Colovore LLC Data Center
+1101 Space Park Dr, Santa Clara, CA 95054",
+FZJ JURECA,NVIDIA A100 SXM4 40 GB,768.0,Germany,Julich Supercomputing Center,2021-06-23,0.6765,"52428 Jülich, Germany",354199556541.02
+Max-Planck-Gesellschaft Raven,NVIDIA A100,768.0,Germany,Max Planck Society,2021-06-01,0.664,"Gießenbachstraße 2, 85748 Garching bei München, Germany",360867469879.51807
+NSC Berzelius Phase 2,NVIDIA A100 SXM4 80 GB,752.0,Sweden,Linköping University,2023-06-01,0.62409984,"583 30 Linköping, Sweden",375939849624.0602
+Karlsruher Institut für Technologie HoreKa,NVIDIA A100,740.0,Germany,Karlsruhe Institute of Technology,2021-06-01,0.6319,"Karlsruhe, Germany",365374268080.39246
+Paper on AlphaZero,Google TPU v1,5000.0,United States of America,Google,2017-12-05,0.880425,,
+KT Internal MI250 Cluster,AMD Radeon Instinct MI250X,1200.0,South Korea,KT,2022-12-15,1.27764,Korea (Republic of),359725744341.12897
+Petrobras Gaia,NVIDIA A100,704.0,Brazil,Petrobras,2023-06-01,0.9767,"Rio de Janeiro, Brazil",224887887785.3998
+NSTDA Supercomputer Center (ThaiSC) LANTA,NVIDIA A100,704.0,Thailand,National Science and Technology Development Agency (NSTDA),2022-11-01,0.5421,"Pathum Thani, Thailand",405179856115.1079
+TotalEnergies Pangea III,NVIDIA V100,3384.0,France,TotalEnergies,2019-06-18,2.4892,"Av. Larribau, 64000 Pau, France",169934115378.43484
+University of Illinois NCSA Delta,NVIDIA A100,480.0,United States of America,University of Illinois Urbana-Champaign (UIUC),2022-10-11,0.6643728,"1205 W Clark St, Urbana, IL 61801",315545729746.9132
+AIRAWAT-PSAI Phase 2,NVIDIA A100,656.0,India,Center for Development of Advanced Computing (C-DAC),2023-05-23,0.5444275199999999,"Innovation Park, 34/B/1, Panchawati Rd, Mansarovar, Panchawati, Pashan, Pune, Maharashtra 411008, India",375939849624.0602
+MSU-270,,,Russia,Moscow State Univeristy,2023-09-02,,"Moscow, Russia",
+NVIDIA Cambridge-1,NVIDIA A100,640.0,United Kingdom,Nvidia,2021-06-01,0.5497856,"London Rd, Harlow CM17 9NA, United Kingdom",363196125907.9904
+Calcul Québec Narval,NVIDIA A100,636.0,Canada,Compute Canada,2021-11-01,0.548,"1100 Notre-Dame St W, Montreal, Quebec H3C 1K3, Canada",362102189781.0219
+Lawrence Livermore NL Lassen Phase 2,NVIDIA V100,3168.0,United States of America,US Department of Energy,2020-08-19,2.0756736,"7000 East Ave, Livermore, CA 94550",190781440781.4408
+Anonymized Chinese System,,1000.0,China,,2023-07-15,0.5,China,600000000000.0
+Anonymized Chinese System,,,China,,2023-06-15,,China,
+Anonymized Chinese System,,,China,,2023-04-15,,China,
+Anonymized Chinese System,,500.0,China,,2023-09-15,0.4,China,500000000000.00006
+Anonymized Chinese System,,1000.0,China,,2022-05-15,0.6,China,333333333333.3334
+Anonymized Chinese System,,,China,,2022-05-15,,China,
+Anonymized Chinese System,,1000.0,China,,2021-09-15,0.6,China,500000000000.0
+hessian.AI fortytwo,NVIDIA A100,632.0,Germany,hessian.AI,2023-06-15,0.52450944,"Planckstraße 1, 64291 Darmstadt, Germany",375939849624.0602
+Japanese Research Institute 2 Supercomputer 1,NVIDIA A100,624.0,Japan,,2022-06-01,0.53149824,Japan,366300366300.36633
+EuroHPC Karolina,NVIDIA A100,576.0,Czechia,EuroHPC JU,2021-06-01,0.5477,"Studentská 6231/1b, 708 00 Ostrava 8, Czechia",328121234252.32794
+Lawrence Livermore NL Lassen Phase 1,NVIDIA V100,2736.0,United States of America,US Department of Energy,2018-11-01,1.88225856,"7000 East Ave, Livermore, CA 94550",181696610268.03885
+Jean Zay Supercomputer Phase 2,NVIDIA Tesla V100 SXM2,2696.0,France,GENCI,2020-06-01,1.7664192,"Campus universitaire d'Orsay, Batiment 506, Rue John Von Neumann, 91403 Orsay, France",190781440781.4408
+Oracle 2020 A100 Cluster,NVIDIA A100,512.0,United States of America,Oracle,2020-09-30,0.4472832,,357142857142.8571
+Los Alamos NL Chicoma,NVIDIA A100,512.0,United States of America,US Department of Energy,2021-12-20,0.4398284799999999,"Los Alamos, New Mexico",363196125907.9904
+Aleph Alpha alpha ONE,NVIDIA A100,512.0,Germany,Aleph Alpha,2022-06-01,0.43610112,"Max-Urich-Straße 3, 13355 Berlin, Germany",366300366300.36633
+NSC Berzelius Phase 1,NVIDIA A100 SXM4 40 GB,480.0,Sweden,Linköping University,2021-03-23,0.4123391999999999,"583 30 Linköping, Sweden",363196125907.9904
+Pawsey Supercomputing Centre Setonix,AMD Radeon Instinct MI250X,768.0,Australia,Pawsey Supercomputing Centre,2022-07-01,0.8323,"1 Bryce Ave, Kensington WA 6151, Australia",353411029676.79926
+University of Edinburgh DiRAC Tursa,NVIDIA A100,448.0,United Kingdom,Distributed Research using Advanced Computing (DiRAC),2021-11-01,0.4296,"Edinburgh, Scotland",325363128491.6201
+MosaicML MPT training cluster,NVIDIA A100,440.0,,MosaicML,2023-03-05,0.3651648,,375939849624.0602
+Petrobras Dragão,NVIDIA V100,2176.0,Brazil,Petrobras,2021-06-01,1.661,"Rio de Janeiro, Brazil",163756773028.2962
+Jean Zay Supercomputer Phase 3,NVIDIA A100,416.0,France,GENCI,2022-06-01,2.07659088,"Campus universitaire d'Orsay, Batiment 506, Rue John Von Neumann, 91403 Orsay, France",224787657740.2671
+AWS Fast BERT Training,NVIDIA V100,2048.0,United States of America,Amazon,2019-12-03,1.36421376,,187653876178.46637
+Taiwania 2,NVIDIA Tesla V100 SXM2,2016.0,Taiwan,National Applied Research Laboratories Taiwan,2018-11-01,1.4999,"Hsinchu, Taiwan",168011200746.71646
+NVIDIA In-house DGX A100 Cluster,NVIDIA A100,400.0,United States of America,Nvidia,2020-05-14,0.34944,,357142857142.8571
+AGH Cyfronet Athena,NVIDIA A100 SXM4 40 GB,384.0,Poland,AGH University of Krakow,2022-06-01,0.3270758399999999,"Podole 60, 30-394 Kraków, Poland",366300366300.36633
+Indiana University Bloomington Jetstream2,NVIDIA A100 SXM4 40 GB,360.0,United States of America,Indiana University Bloomington,2022-02-20,0.3066335999999999,"Bloomington, Indiana",366300366300.36633
+University of Tokyo Wisteria/BDEC-01 (Aquarius),NVIDIA A100,360.0,Japan,University of Tokyo,2021-06-01,0.3239,"7 Chome-3-1 Hongo, Bunkyo City, Tokyo 113-8654, Japan",346773695585.0571
+NSCC ASPIRE 2A Phase 2,NVIDIA A100,352.0,Singapore,National Supercomputing Center Singapore,2022-11-01,0.2998195199999999,Singapore,366300366300.36633
+Osaka University SQUID,NVIDIA A100 SXM4 80 GB,336.0,Japan,Osaka University,2021-05-01,0.28863744,"Osaka, Japan",363196125907.9903
+PARAM Siddhi-AI Phase 1,NVIDIA A100,336.0,India,Center for Development of Advanced Computing (C-DAC),2020-11-01,0.2935296,"Innovation Park, 34/B/1, Panchawati Rd, Mansarovar, Panchawati, Pashan, Pune, Maharashtra 411008, India",357142857142.8572
+Recursion BioHive-1,NVIDIA A100,320.0,United States of America,Recursion Pharmaceuticals,2021-04-15,0.2748928,"41 400 W, Salt Lake City, UT 84101",363196125907.9904
+University of Cambridge Wilkes-3,NVIDIA A100,320.0,United Kingdom,University of Cambridge,2021-06-01,0.2581,"Cambridge, England",386826811313.4444
+Leonardo SpA davinci-1,NVIDIA A100,320.0,Italy,Leonardo SpA,2020-11-01,0.279552,"Genoa, Italy",357142857142.8571
+Anonymized Chinese System,,400.0,China,,2023-05-15,0.3,China,333333333333.3334
+Anonymized Chinese System,,400.0,China,,2021-05-15,0.3,China,333333333333.3333
+Anonymized Chinese System,,2000.0,China,,2019-11-15,1.0,China,300000000000.0
+Anonymized Chinese System,,300.0,China,,2022-10-15,0.3,China,333333333333.3333
+Anonymized Chinese System,,,China,,,,China,
+Anonymized Chinese System,,,China,,2021-06-15,,China,
+Anonymized Chinese System,,400.0,China,,2023-06-15,0.3,China,333333333333.3334
+Anonymized Chinese System,,,China,,2022-09-15,,China,
+Anonymized Chinese System,,400.0,China,,2018-03-15,,China,
+Princeton Della Phase 1,NVIDIA A100,316.0,United States of America,Princeton University,2023-02-01,0.26225472,"300 Forrestal Rd, Princeton, NJ 08544",375939849624.0602
+NVIDIA DGX SuperPOD 2019,NVIDIA Tesla V100 DGXS 32 GB,1536.0,,Nvidia,2019-06-17,0.8526336,,225184651414.1596
+RPI AiMOS,NVIDIA V100,1512.0,United States of America,Rensselaer Polytechnic Institute,2019-12-11,0.9288,"Troy, New York",203488372093.02325
+Google TensorFlow Research Cloud,Google TPU v2,4096.0,United States of America,Google,2017-05-17,2.692644864,,69974322466.01682
+SURF Snellius Phase 1,NVIDIA A100,288.0,Netherlands,SURF,2021-09-16,0.24740352,"Science Park 120, 1098 XG Amsterdam, Netherlands",363196125907.9904
+Anonymized Chinese System,,40000.0,China,,2017-11-15,20.0,China,
+Anonymized Chinese System,,1000.0,China,,2018-11-15,1.0,China,200000000000.00003
+Anonymized Chinese System,,1000.0,China,,2018-11-15,1.0,China,200000000000.00003
+Anonymized Chinese System,,1000.0,China,,2018-11-15,1.0,China,200000000000.00003
+U.S. Army Jean,NVIDIA A100,280.0,United States of America,US Department of Defense,2021-05-30,0.2405311999999999,"Aberdeen Proving Ground,
+Maryland, 21005",363196125907.9904
+TU Dresden AlphaCentauri,NVIDIA A100 SXM4 40 GB,272.0,Germany,Technische Universität Dresden,2021-02-28,0.2882,"Dresden, Germany",294462179042.3317
+University of Minnesota Agate,NVIDIA A100 SXM4 40 GB,264.0,United States of America,University of Minnesota,2021-11-01,0.22678656,"117 Pleasant St SE # 5, Minneapolis, MN 55455",363196125907.9903
+G42 Artemis,NVIDIA V100,1296.0,United Arab Emirates,G42,2019-11-01,1.2255,"Abu Dhabi, United Arab Emirates",132190942472.46022
+JAMSTEC ZettaScaler-2.2 Gyoukou,PEZY-SC2,10000.0,Japan,Japan Agency for Marine-Earth Science and Technology,2017-11-15,2.5996,,61701800276.96569
+Indiana University Big Red 200,NVIDIA A100,256.0,United States of America,Indiana University Bloomington,2021-11-30,0.2199142399999999,"Bloomington, Indiana",363196125907.9904
+NSCC ASPIRE 2A Phase 1,NVIDIA A100,256.0,Singapore,National Supercomputing Center Singapore,2022-06-01,0.21805056,Singapore,366300366300.36633
+Universitaet Frankfurt Goethe-NHR,AMD Instinct MI210,880.0,Germany,Goethe University Frankfurt,2023-06-01,0.3322,"Brüningstraße 50, 65926 Frankfurt am Main, Germany",479470198675.4967
+Anonymized Chinese System,,,China,,,,China,
+Anonymized Chinese System,,1000.0,China,,2020-07-15,0.8,China,250000000000.00003
+Anonymized Chinese System,,300.0,China,,2023-04-15,0.2,China,500000000000.00006
+TACC Lonestar6,NVIDIA A100 PCIe,252.0,United States of America,University of Texas at Austin,2022-11-14,0.1609826399999999,"10100 Burnet Rd, Austin, TX 78758",488400488400.48846
+Microsoft Azure Immunity Bio,NVIDIA V100,1250.0,United States of America,Microsoft,2020-04-01,0.819,,190781440781.4408
+Eni HPC4 Phase 2,NVIDIA A100,250.0,Italy,Eni,2021-10-30,1.98653,"Via per la Corradina, 35, 27032 Ferrera Erbognone PV, Italy",212304873321.82248
+SberCloud Christofari,NVIDIA V100,1200.0,Russia,SberCloud,2019-11-09,0.799344,"Skolkovo Innovation Center
+Инновационный центр Сколково
+Moscow Oblast
+Russia",187653876178.46637
+EuroHPC Vega,NVIDIA A100 PCIe,240.0,Slovenia,"EuroHPC JU,Institute of Information Science (IZUM)",2021-04-01,0.1546272,"Prešernova ulica 17, 2000 Maribor, Slovenia",484261501210.6538
+Anonymized Chinese System,,500.0,China,,2018-12-15,0.5,China,12000000000.0
+Petrobras Atlas,NVIDIA V100,1088.0,Brazil,Petrobras,2020-06-01,0.9789,"Rio de Janeiro, Brazil",138931453672.48953
+Japan Atomic Energy Agency and Quantum and Radiological Science and Technology HPE SGI8600,NVIDIA Tesla V100 SXM2,1088.0,Japan,Japan Atomic Energy Agency,2020-11-01,0.7128576,Japan,190781440781.4408
+Jean Zay Supercomputer Phase 1,NVIDIA Tesla V100 SXM2 32 GB,1044.0,France,GENCI,2019-06-01,0.69542928,"Campus universitaire d'Orsay, Batiment 506, Rue John Von Neumann, 91403 Orsay, France",187653876178.46637
+Preferred Networks MN-2,NVIDIA V100,1024.0,Japan,Preferred Networks Inc,2019-07-30,0.68210688,Japan,187653876178.46637
+Google TPUv3 POD Generic,Google TPU v3,1024.0,,Google,2019-05-07,1.02316032,,123100942773.07391
+Texas A&M Grace,NVIDIA A100,200.0,United States of America,Texas A&M,2021-11-01,0.171808,"College Station, Texas",363196125907.9903
+SiDi IARA,NVIDIA A100,200.0,Brazil,SiDi,2021-06-01,0.171808,"São Paulo, Brazil",363196125907.9903
+Argonne NL Sophia (Formerly Theta),NVIDIA A100,192.0,United States of America,US Department of Energy,2020-05-30,0.1677311999999999,,357142857142.8572
+Atos Spartan2,NVIDIA A100,192.0,France,,2020-11-01,0.1894,France,316282998944.0338
+Commissariat a l'Energie Atomique Topaze,NVIDIA A100,192.0,France,French Alternative Energies and Atomic Energy Commission (CEA),2021-06-23,0.16493568,"Essonne, France",363196125907.9904
+Dell Rattler,NVIDIA A100,192.0,United States of America,Dell Technologies,2021-11-01,0.16493568,"Austin, Texas",363196125907.9904
+High-Performance Computing Center Stuttgart Hawk,NVIDIA A100,192.0,Germany,University of Stuttgart,2021-09-20,0.16493568,"Nobelstraße 19, 70569 Stuttgart, Germany",363196125907.9904
+MIT LLSC TX-GAIA,NVIDIA V100,896.0,United States of America,US Department of Defense,2019-09-26,2.5719,"MIT Lincoln Laboratory Supercomputing Center
+50 Water St, Holyoke, MA 01040",43547571834.05264
+Nagoya University Flow Type II (Furo),NVIDIA Tesla V100 SXM2,884.0,Japan,Nagoya University,2020-07-30,0.5791968,"Nagoya, Japan",190781440781.4408
+CSCS Piz Daint Phase 2,NVIDIA Tesla P100 PCIe 16GB,5704.0,Switzerland,ETH Domain,2017-06-01,4.3744,,24840252377.46891
+Japanese Research Institute 1 Supercomputer 1,NVIDIA Tesla V100 SXM2,832.0,Japan,,2019-06-01,0.55421184,Japan,187653876178.46637
+Microsoft Azure ND v2 Largest Stated,NVIDIA V100,800.0,United States of America,Microsoft,2019-11-18,0.532896,,187653876178.46637
+MTS Grom,NVIDIA A100,160.0,Russia,MTS,2021-06-01,0.1374464,Russia,363196125907.9904
+NVIDIA Tethys,NVIDIA A100,160.0,United States of America,Nvidia,2021-11-01,0.1259,,396505162827.6409
+Vingroup VinAI Research Superpod,NVIDIA A100,160.0,Vietnam,Vingroup,2021-05-30,0.1374464,Vietnam,363196125907.9904
+Anonymized Chinese System,,700.0,China,,2019-11-15,0.5,China,180000000000.0
+Anonymized Chinese System,,,China,,2021-10-15,,China,
+Simon Fraser University/Compute Canada Cedar,NVIDIA V100,768.0,Canada,Compute Canada,2020-06-01,0.5552,"8888 University Dr W, Burnaby, BC V5A 1S6, Canada",172910662824.2075
+SAKURA Internet 2019 V100 Supercomputer,NVIDIA Tesla V100 SXM2,768.0,Japan,Sakura Internet,2019-06-01,0.51158016,,187653876178.46637
+Petrobras Fênix Phase 2,NVIDIA V100,720.0,Brazil,Petrobras,2020-06-01,0.6981,"Rio de Janeiro, Brazil",128921357971.6373
+Samsung SSC-21 Scalable Module,NVIDIA A100,144.0,South Korea,Samsung,2021-11-01,0.1814,Korea (Republic of),247673649393.6053
+Calcul Québec Béluga,NVIDIA V100,688.0,Canada,Compute Canada,2019-04-26,0.437,"1100 Notre-Dame St W, Montreal, Quebec H3C 1K3, Canada",196796338672.7689
+NCI Australia Gadi,NVIDIA Tesla V100 SXM2,640.0,Australia,National Computational Infrastructure Australia,2020-01-23,0.419328,"Canberra ACT 2601, Australia",190781440781.4408
+PLUG training cluster,NVIDIA A100,128.0,,,2021-04-19,0.1099571199999999,,363196125907.9904
+Anonymized Chinese System,,600.0,China,,2019-07-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2020-07-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,200000000000.0
+Anonymized Chinese System,,700.0,China,,2018-06-15,0.5,China,160000000000.0
+Anonymized Chinese System,,600.0,China,,2018-07-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2020-07-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2019-06-15,0.4,China,200000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2020-06-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2020-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,600.0,China,,2019-11-15,0.4,China,200000000000.0
+RPI Supercomputer 2,NVIDIA V100,608.0,United States of America,Rensselaer Polytechnic Institute,2020-06-01,0.3983616,"Troy, New York",190781440781.4408
+Microsoft Research Hypercluster,NVIDIA V100,576.0,United States of America,Microsoft,2019-11-01,0.38368512,,187653876178.46637
+Petrobras Fênix Phase 1,NVIDIA V100,576.0,Brazil,Petrobras,2019-06-01,0.5226,"Rio de Janeiro, Brazil",137772675086.10794
+NVIDIA Circe,NVIDIA Tesla V100 SXM2,576.0,United States of America,Nvidia,2018-11-01,0.39626496,,181696610268.0388
+TACC Frontera,NVIDIA Quadro RTX 5000,360.0,United States of America,University of Texas at Austin,2019-08-31,0.48227088,"10100 Burnet Rd, Austin, TX 78758",132763562253.64468
+University of Oxford Jade2,NVIDIA Tesla V100 SXM2,504.0,United Kingdom,University of Oxford,2020-11-01,0.2024,"The Hartree Centre STFC Laboratory Sci-Tech Daresbury Warrington, Warrington WA4 4AD, United Kingdom",311264822134.3873
+MIT Supercloud,NVIDIA V100,488.0,United States of America,Massachusetts Institute of Technology (MIT),2020-09-21,0.3197375999999999,"50 Water St, Holyoke, MA 01040",190781440781.4408
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2019-06-15,0.3,China,200000000000.0
+Anonymized Chinese System,,400.0,China,,2019-11-15,0.3,China,166666666666.66666
+Anonymized Chinese System,,500.0,China,,2019-07-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2018-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,500.0,China,,2020-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2019-07-15,0.3,China,200000000000.0
+Anonymized Chinese System,,400.0,China,,2019-11-15,0.3,China,166666666666.66666
+Anonymized Chinese System,,500.0,China,,2020-06-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2020-06-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,400.0,China,,2019-06-15,0.3,China,166666666666.66666
+Anonymized Chinese System,,500.0,China,,2020-11-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2020-06-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2019-06-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2020-06-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2020-07-15,0.3,China,200000000000.0
+Anonymized Chinese System,,400.0,China,,2019-11-15,0.3,China,166666666666.66666
+Anonymized Chinese System,,400.0,China,,2019-11-15,0.3,China,166666666666.66666
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,,China,,2017-11-15,1.0,China,
+Anonymized Chinese System,,500.0,China,,2020-06-15,0.3,China,200000000000.0
+Anonymized Chinese System,,400.0,China,,2018-06-15,0.3,China,166666666666.66666
+Anonymized Chinese System,,400.0,China,,2019-11-15,0.3,China,166666666666.66666
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.4,China,175000000000.0
+Anonymized Chinese System,,500.0,China,,2020-06-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2020-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2020-11-15,0.3,China,233333333333.3333
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,,China,,2017-11-15,1.0,China,
+Anonymized Chinese System,,500.0,China,,2019-11-15,0.3,China,200000000000.0
+Anonymized Chinese System,,1000.0,China,,2018-08-15,0.3,China,200000000000.0
+Eni HPC4 Phase 1,NVIDIA P100,3170.0,Italy,Eni,2018-01-18,2.4824,"Via per la Corradina, 35, 27032 Ferrera Erbognone PV, Italy",23879713180.79278
+CSCS Piz Daint Phase 1,NVIDIA Tesla P100 PCIe 16GB,3040.0,Switzerland,ETH Domain,2016-11-01,1.811992,,31960406006.20753
+Continental DGX Supercomputer,NVIDIA V100,448.0,Germany,Continental AG,2020-07-28,0.2935296,"Frankfurt, Germany",190781440781.4408
+"""Center for Advanced Intelligence Project, RIKEN, RAIDEN""",NVIDIA V100,416.0,Japan,RIKEN,2018-06-01,0.2008,"Japan, 〒103-0027 Tokyo, Chuo City, Nihonbashi, 1 Chome−4−1, Nihonbashi 1-chome Mitsui Building, 15階",258964143426.29483
+Laboratório Nacional de Computação Científica Santos Dumont,NVIDIA Tesla V100 SXM2,368.0,Brazil,Laboratório Nacional de Computação Científica,2019-11-01,0.24513216,"Av. Getulio Vargas, 333 - Quitandinha, Petrópolis - RJ, 25651-075, Brazil",187653876178.46637
+GSIC TSUBAME 3.0,NVIDIA Tesla P100 SXM2,2156.0,Japan,Tokyo Institute of Technology,2017-11-01,1.525,"Ookayama, Japan",30000209836.06557
+CSC Puhti,NVIDIA V100,320.0,Finland,CSC – IT Center for Science,2019-09-03,0.2131584,"Tehdaskatu 15, 87100 Kajaani, Finland",187653876178.46637
+University of Tsukuba Cygnus,NVIDIA V100,320.0,Japan,University of Tsukuba,2019-04-30,0.2131584,"Tsukuba, Japan",187653876178.46637
+Immunity Bio Cluster,NVIDIA V100,320.0,United States of America,ImmunityBio,2020-04-01,0.209664,,190781440781.4408
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,200.0,China,,2018-06-15,0.2,China,150000000000.0
+Anonymized Chinese System,,400.0,China,,2019-06-15,0.2,China,250000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2019-06-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2019-11-15,0.3,China,133333333333.33331
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,3000.0,China,,2012-03-15,1.0,China,
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2019-06-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,400.0,China,,2018-11-15,0.3,China,133333333333.33331
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-06-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,400.0,China,,2018-11-15,0.2,China,250000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2018-11-15,0.2,China,200000000000.0
+Anonymized Chinese System,,300.0,China,,2019-06-15,0.2,China,200000000000.0
+SENAI CIMATEC Ogbon Cimatec/Petrobras,NVIDIA Tesla V100 SXM2,312.0,Brazil,SENAI CIMATEC,2019-11-01,0.20782944,"Salvador, Brazil",187653876178.46637
+IBM DYEUS,NVIDIA V100,296.0,United States of America,IBM,2019-11-18,0.19717152,,187653876178.46637
+NVIDIA SATURN V Volta,NVIDIA V100,264.0,United States of America,Nvidia,2017-11-01,0.18594576,,177471107703.66583
+JAMSTEC ZettaScaler-2.0 Gyoukou,PEZY-SC2,1600.0,Japan,Japan Agency for Marine-Earth Science and Technology,2017-06-15,0.3158,,81266624445.8518
+US Government Supercomputer 2,NVIDIA Tesla K40c,4160.0,United States of America,United States Government,2015-06-01,2.8859,,
+US Government Supercomputer 1,NVIDIA Tesla K40c,4160.0,United States of America,United States Government,2014-11-01,2.8859,,
+NVIDIA SATURN V Phase 1,NVIDIA P100,992.0,United States of America,Nvidia,2016-11-01,0.5912816,,31373206945.726032
+Meta 2017 P100 Cluster,NVIDIA P100,992.0,United States of America,Meta AI,2017-06-01,0.6729,,27567840689.55268
+GSIC TSUBAME 2.5,NVIDIA Tesla K20X,4224.0,Japan,Tokyo Institute of Technology,2014-06-01,2.6928,"Ookayama, Japan",
+Energy Company DD,NVIDIA Tesla K80,1728.0,United States of America,,2016-06-15,1.23596928,,
+Anonymized Chinese System,,2000.0,China,,2016-06-15,1.0,China,
+Eni HPC2,NVIDIA Tesla K20X,3000.0,Italy,Eni,2014-11-15,1.41141,,
+Anonymized Chinese System,,7000.0,China,,2010-11-15,8.0,China,
+Moscow State University Lomonosov 2,NVIDIA Tesla K40m,1472.0,Russia,Moscow State Univeristy,2016-06-15,0.8598378880000002,,
+Anonymized Chinese System,,2000.0,China,,2011-11-15,2.0,China,
+Anonymized Chinese System,,2000.0,China,,2023-04-15,,China,
+Anonymized Chinese System,,,China,,2021-09-15,,China,
+Anonymized Chinese System,,,China,,,,China,
+Alibaba Cloud in Thailand Phase 1,,,Thailand,Alibaba,2022-07-01,,Bangkok,
+Alibaba Cloud in Thailand Phase 2,,,Thailand,Alibaba,2025-01-15,,Bangkok,
+Microsoft Air Gapped Supercomputer,,,United States of America,Microsoft,2024-05-07,,"Iowa, USA",
+Anonymized Chinese System,,,Hong Kong,,2024-09-15,,Hong Kong,
+Alibaba Cloud in South Korea Phase 2,,,South Korea,Alibaba,2025-06-15,,Seoul,
+Alibaba Cloud in Mexico,,,Mexico,Alibaba,2025-02-15,,Querétaro,
+Anonymized Chinese System,,,China,,2024-01-15,,China,
+Alibaba Cloud in Philippines Phase 1,,,Philippines (the),Alibaba,2021-07-01,,Manila,
+Anonymized Chinese System,,,China,,2023-10-15,,China,
+Anonymized Chinese System,,,China,,2023-09-15,,China,
+Anonymized Chinese System,,,China,,2022-05-15,,China,
+Anonymized Chinese System,,,China,,2024-10-15,,China,
+Anonymized Chinese System,,50000.00000000001,China,,2013-07-15,20.0,China,
+Alibaba Cloud in South Korea Phase 1,,,South Korea,Alibaba,2022-07-01,,Seoul,
+Anonymized Chinese System,,,China,,2022-09-15,,China,
+Anonymized Chinese System,,,China,,2020-11-15,,China,
+Anonymized Chinese System,,200000.00000000003,China,,2023-12-15,80.0,China,
+Alibaba Cloud in Malaysia Phase 2,,,Malaysia,Alibaba,2025-07-01,,Kuala Lumpur,
+Anonymized Chinese System,,500.0,China,,2018-07-15,,China,
