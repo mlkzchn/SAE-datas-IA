@@ -5,36 +5,54 @@ Défi ADEME « L'impact environnemental de l'IA générative » :
 https://defis.data.gouv.fr/defis/limpact-environnemental-de-lia-generative
 
 **Sujet** : la consommation de ressources non renouvelables par la construction et l'exploitation des data centers.
-**Question** : au rythme actuel, est-ce tenable ?
+**Question** : à notre rythme, est-ce tenable ?
 
 | Partie | Question |
 | --- | --- |
-| Où et quand | Où sont les data centers, et à quel rythme en construit-on ? |
-| L'exploitation | Qu'est-ce qui fait consommer l'électricité, et avec quel CO2 ? |
-| La construction | Que coûte la fabrication du matériel ? |
-| Les ressources | Combien de temps tiennent les réserves de minerais ? |
+| Le rythme | À quelle vitesse construit-on des supercalculateurs d'IA ? |
+| Les puces | Quels métaux contient une puce, et quelle part de la production mondiale ? |
+| L'électricité | Combien de charbon et de gaz brûle l'électricité de l'IA ? |
+| La construction | Combien de cuivre demande la construction des data centers ? |
+| Combien de temps | Dans combien d'années les réserves seront-elles épuisées, découvertes comprises ? |
 
 ## Les données (`donnees/`)
 
-Fichiers bruts, tels que téléchargés (octobre 2026). Dépôt privé : certaines sources demandent d'être citées ou
-n'indiquent pas de licence.
+Huit jeux de données et une mesure de laboratoire, téléchargés en octobre 2026. Dépôt privé : certaines sources demandent
+d'être citées ou n'indiquent pas de licence.
 
-| Fichier | Source | Contenu | Partie | Licence |
-| --- | --- | --- | --- | --- |
-| `atlas_datacenters.json` | [ATLAS, Global Data Center Map](https://github.com/Ringmast4r/Global-Data-Center-Map) | 18 110 data centers dans 116 pays (nom, exploitant, ville, pays), sans dates | Où et quand | Libre, avec attribution |
-| `epoch_gpu_clusters.csv` | [Epoch AI, GPU Clusters](https://epoch.ai/data/gpu-clusters) | 482 supercalculateurs d'IA : date de mise en service, pays, nombre de puces, puissance (MW) | Où et quand, construction | CC BY |
-| `lbnl_2024_datacenters.pdf` | [Berkeley Lab, 2024 United States Data Center Energy Usage Report](https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report.pdf) | Électricité des data centers américains 2014-2023, prévision 2028 | Où et quand | Publication publique (DOE) |
-| `ember_production.parquet` | [Ember, Yearly Electricity Data](https://ember-energy.org/data/yearly-electricity-data/) | Production d'électricité par source et par pays | Où et quand, exploitation | CC BY 4.0 |
-| `ember_intensite_carbone.csv` | Ember (extrait du même fichier) | CO2 par kWh de chaque pays, dernière année disponible | Exploitation | CC BY 4.0 |
-| `llm_perf.parquet` | [LLM-Perf Leaderboard](https://huggingface.co/datasets/optimum-benchmark/llm-perf-leaderboard) | Mesures d'énergie par capteur : 79 IA, plusieurs machines et compressions | Exploitation | Non indiquée |
-| `open_llm.parquet` | [Open LLM Leaderboard](https://huggingface.co/datasets/open-llm-leaderboard/contents) | 4 576 IA : taille et durée d'exécution | Exploitation | Non indiquée |
-| `tailles_hf.csv` | [API Hugging Face](https://huggingface.co/docs/hub/api) | Taille exacte (nombre de paramètres) des IA de LLM-Perf | Exploitation | Conditions du site |
-| `epoch_ml_hardware.csv` | [Epoch AI, Machine Learning Hardware](https://epoch.ai/data/machine-learning-hardware) | Puces d'IA : date, performance, consommation | Exploitation (effet rebond) | CC BY |
-| `boavizta_serveur_8gpu.json` | [Boavizta API](https://github.com/Boavizta/boaviztapi) | Impact de fabrication d'un serveur à 8 cartes graphiques : CO2, minerais, énergie primaire | Construction | Code AGPL, API publique |
-| `usgs_mcs2026_commodities.csv` | [USGS, Mineral Commodity Summaries 2026](https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release) | Réserves et production mondiales des minerais | Ressources | Domaine public |
+| Fichier | Source | Contenu | Licence |
+| --- | --- | --- | --- |
+| `epoch_gpu_clusters.csv` | [Epoch AI, GPU Clusters](https://epoch.ai/data/gpu-clusters) | 482 supercalculateurs d'IA : date, pays, puissance (MW), nombre de puces | CC BY |
+| `epoch_ml_hardware.csv` | [Epoch AI, Machine Learning Hardware](https://epoch.ai/data/machine-learning-hardware) | Puces d'IA : date, performance, consommation | CC BY |
+| `composition/` | [Falk et al. (2025)](https://arxiv.org/abs/2509.00093), [données](https://github.com/sophia-falk/more-than-carbon) | Composition élémentaire mesurée (ICP-OES) d'une carte NVIDIA A100 démontée : 34 éléments, en grammes. `composition_a100.csv` et `composition_a100_total.csv` sont extraits du fichier Excel par `extraire_composition_a100.py` | CC BY-SA 4.0 (à citer, et fichiers dérivés sous la même licence) |
+| `usgs_mcs2026_commodities.csv` | [USGS, Mineral Commodity Summaries 2026](https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release) | Réserves et production mondiales des minerais en 2025 | Domaine public |
+| `usgs_mcs_anciens/` et `usgs_reserves_historique.csv` | USGS, éditions 2000, 2005, 2010, 2015, 2020 et 2025 | Réserves et production mondiales de 9 minerais, relevées dans chaque édition (évolution des réserves = les découvertes) | Domaine public |
+| `owid_minerals.parquet` | [Our World in Data, minerais](https://ourworldindata.org/explorers/minerals) (d'après USGS et BGS) | Extraction mondiale de chaque minerai depuis 1900 | CC BY |
+| `energie/eia_extrait.csv` | [EIA, données internationales](https://www.eia.gov/opendata/bulk/INTL.zip) | Production mondiale de charbon et de gaz (tonnes, m³, énergie), réserves de charbon, électricité nucléaire. Extrait par `extraire_eia.py` du fichier complet (129 Mo, à télécharger dans `energie/eia/`) | Domaine public |
+| `energie/owid_*-proved-reserves.csv` | Our World in Data, d'après l'EIA | Réserves de gaz et de pétrole 1980-2021, de charbon 2008-2023, par pays | CC BY |
+| `ember_production.parquet`, `ember_intensite_carbone.csv` | [Ember, Yearly Electricity Data](https://ember-energy.org/data/yearly-electricity-data/) | Électricité par source et CO2 par kWh, par pays | CC BY 4.0 |
+| `atlas_datacenters.json` | [ATLAS, Global Data Center Map](https://github.com/Ringmast4r/Global-Data-Center-Map) | 18 110 data centers dans 116 pays (nom, ville, pays), sans dates | Libre, avec attribution |
+| `llm_perf.parquet`, `tailles_hf.csv` | [LLM-Perf Leaderboard](https://huggingface.co/datasets/optimum-benchmark/llm-perf-leaderboard), [API Hugging Face](https://huggingface.co/docs/hub/api) | Mesures d'énergie par capteur de 79 IA ; leur taille exacte | Non indiquée ; conditions du site |
+| `boavizta_serveur_8gpu.json` | [Boavizta API](https://github.com/Boavizta/boaviztapi) | Impact de fabrication estimé d'un serveur à 8 cartes graphiques (piste mise de côté) | AGPL |
+| `gpu_clusters_filtre.csv` | Epoch AI, filtré par Quentin (`code/Data.py`) | 9 colonnes sur 57 | CC BY |
+
+### La seule hypothèse hors jeux de données
+
+**Cuivre par MW de data center : 20 t** (fourchette 8 à 40 t). Aucun jeu de données ne la donne : un seul site mesuré
+(Microsoft Chicago, 2009, 27 t/MW) et des estimations de cabinets. 20 t est la valeur la plus basse compatible avec S&P
+Global (20 à 40 t) et le contrôle déduit de l'AIE (11 à 24 t). Toutes les sources sont dans
+`cuivre_par_mw/sources_cuivre_par_mw.csv`.
 
 ## Sources testées et écartées
 
 - `data_center_hybrid.csv` (dépôt amar-1208) et le dépôt tanayhan689, qui l'utilise : copie d'ATLAS avec des
-  consommations simulées, sans source (chaque site recopié de 2019 à 2025, puissance qui croît d'un pourcentage fixe).
+  consommations simulées, sans source (chaque site recopié de 2019 à 2025, puissance qui croît d'un pourcentage fixe,
+  sites construits en 2025 présents dès 2019).
 - Compar:IA : son énergie est calculée par une formule, pas mesurée.
+- Open LLM Leaderboard et Global Carbon Budget : utiles mais secondaires, retirés pour garder un projet lisible.
+- Berkeley Lab (rapport 2024) : un rapport, pas un jeu de données ; cité seulement pour situer.
+
+## Le code (`code/`)
+
+Premiers pré-traitements d'Epoch AI (Quentin) : `Data.py` (filtrage des colonnes), `Calcul.py` (statistiques
+descriptives), `graph.py` (nombre de supercalculateurs par pays).

@@ -1,0 +1,312 @@
+ressource,indicateur,annee,valeur,unite,serie_eia
+charbon,production,1980,3767263.7184576197,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1980,84552108.8799657,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1981,3796232.9513364006,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1981,84931831.89248437,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1982,3948185.5125489165,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1982,88009388.07785338,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1983,3987335.4624903616,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1983,88313995.5174713,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1984,4187914.6583960005,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1984,92540855.77221735,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1985,4384346.616063944,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1985,96747168.66334544,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1986,4493217.108852638,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1986,99203913.68529387,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1987,4604693.544435448,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1987,101546020.35179597,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1988,4703689.160426612,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1988,103840305.7378149,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1989,4778510.628206211,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1989,105145128.15238239,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1990,4701741.243161503,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1990,104536565.31076361,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1991,4535842.465112383,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1991,99800653.53657612,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1992,4447890.153377175,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1992,97756728.6722904,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1993,4331941.470389529,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1993,94836099.76882654,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1994,4414326.847287773,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1994,96652555.10747075,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1995,4492589.135357056,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1995,98236273.40654872,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1996,4591914.292509727,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1996,100303157.76042011,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1997,4595192.909964838,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1997,100440982.61071879,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1998,4572148.204100429,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1998,100103882.68642713,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,1999,4512438.527800878,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,1999,98609529.27933423,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2000,4654731.008943817,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2000,101687740.14446421,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2001,4871728.0923041925,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2001,106179726.85866757,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2002,4922663.56626784,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2002,107096227.99435292,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2003,5280138.429278571,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2003,115203483.34570244,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2004,5680927.666469846,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2004,124479983.52789707,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2005,6043904.891376169,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2005,132859045.09816433,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2006,6375700.3657976,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2006,140209517.96950942,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2007,6654639.070387946,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2007,146466904.40924847,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2008,6866684.619034704,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2008,151182221.44555777,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2009,6958547.199312101,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2009,152928044.37170538,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2010,7438326.121748708,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2010,165178627.6062148,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2011,7835554.3794571,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2011,173924811.26773748,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2012,8051245.561344315,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2012,179020747.11073783,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2013,8155418.9903579885,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2013,182012177.64490175,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2014,8083580.707971904,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2014,182000806.7312806,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2015,7899475.802495551,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2015,177956573.5069871,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2016,7418683.118090097,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2016,167297484.6336695,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2017,7628813.726875388,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2017,169826555.37261292,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2018,7922673.324642274,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2018,177816043.9086703,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2019,8059076.968096223,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2019,183341772.39823836,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2020,7687111.919912376,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2020,174865881.92635718,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2021,8065376.739250327,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2021,181087329.66022757,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2022,8362191.988425205,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2022,184822882.7579783,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2023,8698633.861821484,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2023,189109676.20158663,TJ,INTL.7-1-WORL-TJ.A
+charbon,production,2024,8797184.379389578,milliers de t,INTL.7-1-WORL-MT.A
+charbon,production,2024,191588269.4958203,TJ,INTL.7-1-WORL-TJ.A
+charbon,réserves,2008,987271.07233,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2009,999719.30053,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2010,1003692.99255,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2011,1034332.735115,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2012,1049564.03865,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2013,1075035.28394,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2014,1150385.3368053334,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2015,1206678.4762814762,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2016,1213180.233179619,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2017,1217998.579642333,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2018,1230443.38915,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2019,1229767.38915,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2020,1257610.04666,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2021,1257760.1371896,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2022,1285176.61514,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,réserves,2023,1285176.61514,millions de short tons,INTL.7-6-WORL-MST.A
+charbon,électricité produite,2000,5770.373196,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2001,5870.211942,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2002,6127.622054,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2003,6569.779052,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2004,6800.97374922,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2005,7149.67234582,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2006,7550.59183453,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2007,8012.44368353,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2008,8004.19164672,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2009,7840.56105304,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2010,8364.88047858,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2011,8812.7363054,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2012,8842.89284462,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2013,9313.19171586,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2014,9557.54344981,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2015,9287.18399673,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2016,9260.5185544,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2017,9598.78377597,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2018,9718.40852168,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2019,9532.46608557,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2020,9163.98738164,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2021,9733.56780669,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2022,9866.94913482,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2023,10341.542020871,TWh,INTL.30-12-WORL-BKWH.A
+charbon,électricité produite,2024,10387.430153434,TWh,INTL.30-12-WORL-BKWH.A
+gaz,production,1980,1511.0079543694492,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1980,57775961.55036511,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1981,1550.0659102116426,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1981,58633185.19571499,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1982,1545.0792002579963,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1982,58550875.980859056,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1983,1561.5626065649358,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1983,59205463.15142515,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1984,1699.8256698946082,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1984,65158769.775739685,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1985,1764.2653595340462,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1985,67654953.10192597,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1986,1800.6219007943232,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1986,68925372.62716302,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1987,1885.4030690397547,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1987,72224998.51909265,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1988,1977.6604879364186,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1988,75808862.45782074,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1989,2043.6169909816742,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1989,78364626.57526909,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1990,2077.874544858167,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1990,79878922.77277815,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1991,2113.417282316715,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1991,80760631.54751447,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1992,2120.3820822414395,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1992,81222655.20663053,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1993,2157.911392270312,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1993,82570481.96628822,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1994,2175.924459028001,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1994,83450625.78426889,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1995,2207.7634928252546,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1995,84678138.12263054,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1996,2270.327084193698,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1996,87013276.11615862,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1997,2273.8264471238704,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1997,87226211.48383617,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1998,2314.468110847463,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1998,88893270.31450245,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,1999,2368.475755024897,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,1999,90922258.92829145,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2000,2457.062156955209,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2000,94199851.73048,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2001,2503.402662224014,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2001,96085724.32132761,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2002,2558.2512852312057,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2002,98136484.29685165,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2003,2637.448083713843,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2003,101304084.26849759,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2004,2702.684542186956,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2004,104124276.01687135,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2005,2791.971411124188,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2005,107672319.2777995,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2006,2899.155933715936,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2006,111798870.18850008,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2007,2968.91246555502,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2007,114205885.08320096,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2008,3063.64869506019,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2008,117802878.76584813,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2009,3004.133019083532,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2009,115589254.39761618,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2010,3223.1073467286305,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2010,123384222.68689565,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2011,3339.99622166949,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2011,127664546.85530308,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2012,3410.200034631705,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2012,130334416.02092068,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2013,3450.880009412885,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2013,131915653.53376362,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2014,3503.0587722445994,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2014,133981598.30733848,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2015,3566.19772858899,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2015,136782204.51355118,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2016,3608.9184012336273,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2016,138081600.36106607,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2017,3745.9874546756128,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2017,146172477.7014107,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2018,3928.2549210791944,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2018,153306435.61054838,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2019,4045.3890718827074,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2019,157963919.71097252,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2020,3961.720431885637,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2020,154655118.6361532,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2021,4123.361265437898,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2021,161063260.32431066,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2022,4146.672102444485,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2022,161900086.4052301,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2023,4155.466176063216,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2023,162050730.16911826,TJ,INTL.26-1-WORL-TJ.A
+gaz,production,2024,4218.349190550455,milliards de m3,INTL.26-1-WORL-BCM.A
+gaz,production,2024,164709957.00119072,TJ,INTL.26-1-WORL-TJ.A
+uranium,électricité nucléaire,1980,684.380218970399,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1981,778.641894829824,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1982,866.986699756588,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1983,982.49256103806,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1984,1197.84611612309,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1985,1426.47518046108,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1986,1518.76965876341,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1987,1655.30614077561,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1988,1796.1016542685,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1989,1844.5626434595,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1990,1910.12004100967,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1991,1997.904169,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1992,2016.976568,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1993,2082.995441,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1994,2126.550589,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1995,2211.430158,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1996,2292.98698696,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1997,2272.7306736,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1998,2317.4670482,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,1999,2394.2321468,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2000,2451.39634,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2001,2518.278708,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2002,2547.166987,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2003,2519.268295,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2004,2620.440587,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2005,2626.545065,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2006,2661.312736,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2007,2609.624353,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2008,2600.619535,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2009,2565.593485,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2010,2634.88680056,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2011,2521.436367,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2012,2350.295649,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2013,2368.231373,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2014,2422.466782,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2015,2450.937477,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2016,2491.142248,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2017,2517.522535,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2018,2569.551877,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2019,2677.423462,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2020,2592.550863,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2021,2697.028695,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2022,2589.62784309,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2023,2649.48322368,TWh,INTL.27-12-WORL-BKWH.A
+uranium,électricité nucléaire,2024,2735.05331456,TWh,INTL.27-12-WORL-BKWH.A
+électricité,production totale,1980,8017.590350709011,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1981,8073.384882909436,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1982,8255.4883439262,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1983,8594.771855056671,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1984,9085.148539370703,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1985,9463.924684108728,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1986,9660.179602121925,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1987,10100.19388960805,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1988,10534.432375760682,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1989,11062.105676174826,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1990,11310.03101608998,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1991,11550.530881686616,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1992,11633.218053363711,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1993,11906.418653102557,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1994,12182.899262385767,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1995,12627.078154244235,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1996,13010.981150458794,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1997,13339.715074923515,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1998,13677.55870094277,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,1999,14016.484180166432,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2000,15113.633546436,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2001,15344.76345584,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2002,15906.176222363,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2003,16492.908241489,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2004,17265.764683843,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2005,17964.6801655,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2006,18700.66366148,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2007,19553.852326944,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2008,19879.077955289,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2009,19769.830120748,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2010,21110.0321767,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2011,21835.835343508,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2012,22301.7566047,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2013,23077.3992818,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2014,23685.48609132,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2015,23965.73963819,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2016,24560.10661362,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2017,25289.41072576,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2018,26109.92395016,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2019,26490.2157909,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2020,26479.43486154,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2021,27841.539909601,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2022,28466.906946755,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2023,29523.787459444,TWh,INTL.2-12-WORL-BKWH.A
+électricité,production totale,2024,30664.339571261,TWh,INTL.2-12-WORL-BKWH.A
