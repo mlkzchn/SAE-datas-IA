@@ -57,7 +57,8 @@ Global (20 à 40 t) et le contrôle déduit de l'AIE (11 à 24 t). Toutes les so
 Premiers pré-traitements d'Epoch AI (Quentin) : `Data.py` (filtrage des colonnes), `Calcul.py` (statistiques
 descriptives), `graph.py` (nombre de supercalculateurs par pays).
 
-Analyse des minerais des GPU : `gpu_minerais.py` (rythme des puces d'Epoch AI, métaux de l'A100, part de la production
-mondiale, années de réserves selon le rythme des GPU), à lancer depuis la racine avec `python code/gpu_minerais.py`.
+Analyse des minerais des GPU : `gpu_minerais.py` (ventes de puces d'Epoch AI, rythme des supercalculateurs, parc de
+puces avec renouvellement, métaux de l'A100, part de la production mondiale, années de réserves selon le rythme des GPU), à lancer depuis la racine avec `python code/gpu_minerais.py`.
 Explication complète, relations et limites dans `ANALYSE_GPU_MINERAIS.md` ; figures dans `figures/gpu_*.png`, chiffres
-dans `resultats/gpu_minerais.json`.
+dans `resultats/gpu_minerais.json`. Données ajoutées pour cette analyse : `donnees/epoch_ventes_puces/` (Epoch AI, ventes de
+puces d'IA, CC BY 4.0) et `donnees/duree_de_vie/sources_duree_de_vie.csv` (durée de vie des puces, avec les sources).

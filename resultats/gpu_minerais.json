@@ -1,495 +1,1204 @@
 {
-  "epoch": {
-    "supercalculateurs": 482,
-    "puces_2024": 846372,
-    "croissance_puces_2014_2024": 0.596,
+  "puces": {
+    "ventes_par_an": {
+      "2022": 937663,
+      "2023": 2313598,
+      "2024": 7733469,
+      "2025": 9583836
+    },
+    "ventes_2024_intervalle_90": [
+      5724936,
+      10461272
+    ],
+    "ventes_par_marque": {
+      "2022": {
+        "Google": 102707,
+        "Nvidia": 834956
+      },
+      "2023": {
+        "Google": 1019625,
+        "Nvidia": 1293973
+      },
+      "2024": {
+        "AMD": 480851,
+        "Amazon": 755000,
+        "Cambricon": 25000,
+        "Google": 2184857,
+        "Huawei": 450000,
+        "Nvidia": 3837761
+      },
+      "2025": {
+        "AMD": 441239,
+        "Amazon": 1075000,
+        "Cambricon": 110000,
+        "Google": 2699181,
+        "Huawei": 800000,
+        "Nvidia": 4458416
+      }
+    },
+    "supercalculateurs_puces_2024": 846372,
+    "rapport_ventes_sur_supercalculateurs_2024": 9.1,
+    "croissance_supercalculateurs_2014_2024": 0.596,
     "r2": 0.88,
     "robustesse": {
       "2012-2024": {
         "croissance": 0.484,
-        "r2": 0.78
+        "r2": 0.778
       },
       "2014-2024": {
         "croissance": 0.596,
-        "r2": 0.88
+        "r2": 0.877
       },
       "2016-2024": {
         "croissance": 0.558,
-        "r2": 0.85
+        "r2": 0.845
       },
       "2018-2024": {
         "croissance": 0.596,
-        "r2": 0.95
+        "r2": 0.948
       },
       "2020-2024": {
         "croissance": 0.583,
-        "r2": 0.91
+        "r2": 0.912
       }
     },
-    "controle_cumul_2016_2024": 0.433
+    "controle_croissance_ventes_2022_2025": 1.266,
+    "controle_croissance_nvidia_2022_2025": 0.843,
+    "controle_ventes_2024_2025": 0.239
+  },
+  "parc": {
+    "duree_de_vie_retenue": 5,
+    "durees_testees": [
+      3,
+      5,
+      9
+    ],
+    "ecart_type": 1.5,
+    "parc_fin_2025": {
+      "3": 19283632,
+      "5": 21103107,
+      "9": 21986642
+    },
+    "ventes_moyennes_2026_2060_si_parc_stable": {
+      "3": 4675045,
+      "5": 3692610,
+      "9": 2085440
+    }
   },
   "metaux": [
     {
       "element": "Pd",
       "metal": "Palladium",
       "g_par_carte": 0.2007,
-      "tonnes_puces_2024": 0.17,
+      "tonnes_ventes_2024": 1.55,
+      "part_production_2024": 0.007152507287570046,
+      "part_2024_intervalle_90": [
+        0.005294861395432257,
+        0.00967538942966636
+      ],
+      "part_supercalculateurs_seuls_2024": 0.0007827899611410138,
+      "annee_1_pourcent": 2026,
+      "annee_10_pourcent": 2031,
+      "annee_100_pourcent": 2036,
+      "part_plancher_parc_stable": 0.0034152100997690833,
       "production_2024_t": 217.0,
-      "part_production_2024": 0.0007827899611410138,
-      "annee_1_pourcent": 2029,
-      "annee_10_pourcent": 2034,
-      "annee_100_pourcent": 2039,
       "production_2025_t": 190.0,
       "reserves_t": 76000.0,
       "reserves_au_moins": true,
       "annees_rythme_constant": 400,
       "croissance_extraction": -0.029,
-      "annees_extraction": "2020-2024",
       "croissance_reserves": NaN
     },
     {
       "element": "Sn",
       "metal": "Étain",
       "g_par_carte": 20.2757,
-      "tonnes_puces_2024": 17.161,
+      "tonnes_ventes_2024": 156.8,
+      "part_production_2024": 0.0005333391078236297,
+      "part_2024_intervalle_90": [
+        0.00039482052085388573,
+        0.0007214621892426695
+      ],
+      "part_supercalculateurs_seuls_2024": 5.83700907531796e-05,
+      "annee_1_pourcent": 2032,
+      "annee_10_pourcent": 2036,
+      "annee_100_pourcent": 2041,
+      "part_plancher_parc_stable": 0.0002546610628145067,
       "production_2024_t": 294000.0,
-      "part_production_2024": 5.83700907531796e-05,
-      "annee_1_pourcent": 2035,
-      "annee_10_pourcent": 2040,
-      "annee_100_pourcent": 2045,
       "production_2025_t": 290000.0,
       "reserves_t": 6000000.0,
       "reserves_au_moins": true,
       "annees_rythme_constant": 21,
       "croissance_extraction": 0.0076,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": -0.0224
     },
     {
       "element": "Cu",
       "metal": "Cuivre",
       "g_par_carte": 1377.4923,
-      "tonnes_puces_2024": 1165.871,
+      "tonnes_ventes_2024": 10652.79,
+      "part_production_2024": 0.00046316495604181924,
+      "part_2024_intervalle_90": [
+        0.000342871967390343,
+        0.0006265357223286878
+      ],
+      "part_supercalculateurs_seuls_2024": 5.069003964133387e-05,
+      "annee_1_pourcent": 2032,
+      "annee_10_pourcent": 2037,
+      "annee_100_pourcent": 2042,
+      "part_plancher_parc_stable": 0.00022115400546072266,
       "production_2024_t": 23000000.0,
-      "part_production_2024": 5.069003964133387e-05,
-      "annee_1_pourcent": 2035,
-      "annee_10_pourcent": 2040,
-      "annee_100_pourcent": 2045,
       "production_2025_t": 23000000.0,
       "reserves_t": 980000000.0,
       "reserves_au_moins": false,
       "annees_rythme_constant": 43,
       "croissance_extraction": 0.024,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": 0.0432
     },
     {
       "element": "Ag",
       "metal": "Argent",
       "g_par_carte": 0.5534,
-      "tonnes_puces_2024": 0.468,
+      "tonnes_ventes_2024": 4.28,
+      "part_production_2024": 0.00016915636826612252,
+      "part_2024_intervalle_90": [
+        0.0001252231543587984,
+        0.00022882237957688538
+      ],
+      "part_supercalculateurs_seuls_2024": 1.8512935620758893e-05,
+      "annee_1_pourcent": 2034,
+      "annee_10_pourcent": 2039,
+      "annee_100_pourcent": 2044,
+      "part_plancher_parc_stable": 8.076951397822153e-05,
       "production_2024_t": 25300.0,
-      "part_production_2024": 1.8512935620758893e-05,
-      "annee_1_pourcent": 2037,
-      "annee_10_pourcent": 2042,
-      "annee_100_pourcent": 2047,
       "production_2025_t": 26000.0,
       "reserves_t": 610000.0,
       "reserves_au_moins": false,
       "annees_rythme_constant": 23,
       "croissance_extraction": 0.0162,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": 0.0385
     },
     {
       "element": "Au",
       "metal": "Or",
       "g_par_carte": 0.0426,
-      "tonnes_puces_2024": 0.036,
+      "tonnes_ventes_2024": 0.33,
+      "part_production_2024": 0.0001003801918435061,
+      "part_2024_intervalle_90": [
+        7.43094947392683e-05,
+        0.00013578699161878051
+      ],
+      "part_supercalculateurs_seuls_2024": 1.098588275597561e-05,
+      "annee_1_pourcent": 2035,
+      "annee_10_pourcent": 2040,
+      "annee_100_pourcent": 2045,
+      "part_plancher_parc_stable": 4.7929967942356036e-05,
       "production_2024_t": 3280.0,
-      "part_production_2024": 1.098588275597561e-05,
-      "annee_1_pourcent": 2039,
-      "annee_10_pourcent": 2044,
-      "annee_100_pourcent": 2048,
       "production_2025_t": 3300.0,
       "reserves_t": 66000.0,
       "reserves_au_moins": false,
       "annees_rythme_constant": 20,
       "croissance_extraction": 0.0145,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": 0.0116
     },
     {
       "element": "Ni",
       "metal": "Nickel",
       "g_par_carte": 11.0622,
-      "tonnes_puces_2024": 9.363,
+      "tonnes_ventes_2024": 85.55,
+      "part_production_2024": 2.3059018133300787e-05,
+      "part_2024_intervalle_90": [
+        1.7070140584514717e-05,
+        3.119255546836636e-05
+      ],
+      "part_supercalculateurs_seuls_2024": 2.523642015700593e-06,
+      "annee_1_pourcent": 2038,
+      "annee_10_pourcent": 2043,
+      "annee_100_pourcent": 2048,
+      "part_plancher_parc_stable": 1.1010319661814962e-05,
       "production_2024_t": 3710000.0,
-      "part_production_2024": 2.523642015700593e-06,
-      "annee_1_pourcent": 2042,
-      "annee_10_pourcent": 2047,
-      "annee_100_pourcent": 2052,
       "production_2025_t": 3900000.0,
       "reserves_t": 140000000.0,
       "reserves_au_moins": true,
       "annees_rythme_constant": 36,
       "croissance_extraction": 0.0425,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": 0.0373
     },
     {
       "element": "Sb",
       "metal": "Antimoine",
       "g_par_carte": 0.085,
-      "tonnes_puces_2024": 0.072,
+      "tonnes_ventes_2024": 0.66,
+      "part_production_2024": 5.526492916522689e-06,
+      "part_2024_intervalle_90": [
+        4.091154726494117e-06,
+        7.475835954836975e-06
+      ],
+      "part_supercalculateurs_seuls_2024": 6.04834500887395e-07,
+      "annee_1_pourcent": 2041,
+      "annee_10_pourcent": 2046,
+      "annee_100_pourcent": 2051,
+      "part_plancher_parc_stable": 2.638813728664201e-06,
       "production_2024_t": 119000.0,
-      "part_production_2024": 6.04834500887395e-07,
-      "annee_1_pourcent": 2045,
-      "annee_10_pourcent": 2050,
-      "annee_100_pourcent": 2055,
       "production_2025_t": 110000.0,
       "reserves_t": 2000000.0,
       "reserves_au_moins": true,
       "annees_rythme_constant": 18,
       "croissance_extraction": -0.012,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": NaN
     },
     {
       "element": "Pb",
       "metal": "Plomb",
       "g_par_carte": 0.6554,
-      "tonnes_puces_2024": 0.555,
+      "tonnes_ventes_2024": 5.07,
+      "part_production_2024": 1.1018453294474998e-06,
+      "part_2024_intervalle_90": [
+        8.156745689399999e-07,
+        1.4904958813799999e-06
+      ],
+      "part_supercalculateurs_seuls_2024": 1.2058896663e-07,
+      "annee_1_pourcent": 2045,
+      "annee_10_pourcent": 2050,
+      "annee_100_pourcent": 2055,
+      "part_plancher_parc_stable": 5.261138711528567e-07,
       "production_2024_t": 4600000.0,
-      "part_production_2024": 1.2058896663e-07,
-      "annee_1_pourcent": 2048,
-      "annee_10_pourcent": 2053,
-      "annee_100_pourcent": 2058,
       "production_2025_t": 4500000.0,
       "reserves_t": 95000000.0,
       "reserves_au_moins": false,
       "annees_rythme_constant": 21,
       "croissance_extraction": 0.0184,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": 0.0173
     },
     {
       "element": "Zn",
       "metal": "Zinc",
       "g_par_carte": 1.1781,
-      "tonnes_puces_2024": 0.997,
+      "tonnes_ventes_2024": 9.11,
+      "part_production_2024": 7.656139508970757e-07,
+      "part_2024_intervalle_90": [
+        5.66769048869647e-07,
+        1.03566663127879e-06
+      ],
+      "part_supercalculateurs_seuls_2024": 8.379088489895797e-08,
+      "annee_1_pourcent": 2046,
+      "annee_10_pourcent": 2050,
+      "annee_100_pourcent": 2055,
+      "part_plancher_parc_stable": 3.655686590032289e-07,
       "production_2024_t": 11900000.0,
-      "part_production_2024": 8.379088489895797e-08,
-      "annee_1_pourcent": 2049,
-      "annee_10_pourcent": 2054,
-      "annee_100_pourcent": 2059,
       "production_2025_t": 13000000.0,
       "reserves_t": 240000000.0,
       "reserves_au_moins": false,
       "annees_rythme_constant": 18,
       "croissance_extraction": 0.0161,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": 0.0085
     },
     {
       "element": "Co",
       "metal": "Cobalt",
       "g_par_carte": 0.0161,
-      "tonnes_puces_2024": 0.014,
+      "tonnes_ventes_2024": 0.12,
+      "part_production_2024": 4.133718433092715e-07,
+      "part_2024_intervalle_90": [
+        3.060110989192053e-07,
+        5.59179236381457e-07
+      ],
+      "part_supercalculateurs_seuls_2024": 4.524054518940397e-08,
+      "annee_1_pourcent": 2047,
+      "annee_10_pourcent": 2052,
+      "annee_100_pourcent": 2057,
+      "part_plancher_parc_stable": 1.9737857473887425e-07,
       "production_2024_t": 302000.0,
-      "part_production_2024": 4.524054518940397e-08,
-      "annee_1_pourcent": 2050,
-      "annee_10_pourcent": 2055,
-      "annee_100_pourcent": 2060,
       "production_2025_t": 310000.0,
       "reserves_t": 12000000.0,
       "reserves_au_moins": false,
       "annees_rythme_constant": 39,
       "croissance_extraction": 0.0702,
-      "annees_extraction": "2000-2024",
       "croissance_reserves": 0.0264
     }
   ],
   "modele": [
     {
       "metal": "Palladium",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": NaN,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
-      "reserves_figees": 78.0,
+      "duree_de_vie": 3,
+      "reserves_figees": 64.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 65.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 67.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
-      "reserves_figees": 44.0,
+      "duree_de_vie": 3,
+      "reserves_figees": 36.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
-      "reserves_figees": 26.0,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 36.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 37.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Étain",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
-    },
-    {
-      "metal": "Étain",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "duree_de_vie": 3,
       "reserves_figees": 19.0,
       "avec_decouvertes": 15.0
     },
     {
+      "metal": "Étain",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 14.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 14.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 14.0
+    },
+    {
       "metal": "Cuivre",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 30.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Cuivre",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
       "reserves_figees": 30.0,
-      "avec_decouvertes": 118.0
+      "avec_decouvertes": 97.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": 99.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": 102.0
     },
     {
       "metal": "Cuivre",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
+      "reserves_figees": 28.0,
+      "avec_decouvertes": 44.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 28.0,
+      "avec_decouvertes": 45.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
       "reserves_figees": 29.0,
-      "avec_decouvertes": 54.0
+      "avec_decouvertes": 46.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
-      "reserves_figees": 24.0,
-      "avec_decouvertes": 29.0
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 24.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": 24.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": 24.0
     },
     {
       "metal": "Argent",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 20.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Argent",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
       "reserves_figees": 20.0,
-      "avec_decouvertes": 117.0
+      "avec_decouvertes": 96.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 98.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 101.0
     },
     {
       "metal": "Argent",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
       "reserves_figees": 20.0,
-      "avec_decouvertes": 54.0
+      "avec_decouvertes": 44.0
     },
     {
       "metal": "Argent",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
       "reserves_figees": 20.0,
-      "avec_decouvertes": 29.0
+      "avec_decouvertes": 44.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 45.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 24.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 24.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 24.0
     },
     {
       "metal": "Or",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
+      "metal": "Or",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 20.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 20.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 20.0
+    },
+    {
       "metal": "Nickel",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 22.0,
       "avec_decouvertes": 83.0
     },
     {
       "metal": "Nickel",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
       "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "avec_decouvertes": 81.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 81.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 82.0
     },
     {
       "metal": "Nickel",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
       "reserves_figees": 22.0,
-      "avec_decouvertes": 59.0
+      "avec_decouvertes": 51.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
       "reserves_figees": 22.0,
-      "avec_decouvertes": 34.0
+      "avec_decouvertes": 51.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 52.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 29.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 29.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 29.0
     },
     {
       "metal": "Antimoine",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Plomb",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Zinc",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "sans GPU",
-      "taux_gpu": 0.0,
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
       "scenario": "+15 %/an",
-      "taux_gpu": 0.15,
+      "duree_de_vie": 3,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+15 %/an",
+      "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
       "scenario": "+30 %/an",
-      "taux_gpu": 0.3,
+      "duree_de_vie": 3,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+60%/an (rythme Epoch AI)",
-      "taux_gpu": 0.596,
+      "scenario": "+30 %/an",
+      "duree_de_vie": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+30 %/an",
+      "duree_de_vie": 9,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 3,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     }
-  ]
+  ],
+  "sans_gpu": {
+    "Palladium": {
+      "reserves_figees": null,
+      "avec_decouvertes": null
+    },
+    "Étain": {
+      "reserves_figees": 20,
+      "avec_decouvertes": 15
+    },
+    "Cuivre": {
+      "reserves_figees": 30,
+      "avec_decouvertes": null
+    },
+    "Argent": {
+      "reserves_figees": 20,
+      "avec_decouvertes": null
+    },
+    "Or": {
+      "reserves_figees": 18,
+      "avec_decouvertes": 22
+    },
+    "Nickel": {
+      "reserves_figees": 22,
+      "avec_decouvertes": 83
+    },
+    "Antimoine": {
+      "reserves_figees": 21,
+      "avec_decouvertes": null
+    },
+    "Plomb": {
+      "reserves_figees": 18,
+      "avec_decouvertes": 26
+    },
+    "Zinc": {
+      "reserves_figees": 17,
+      "avec_decouvertes": 19
+    },
+    "Cobalt": {
+      "reserves_figees": 19,
+      "avec_decouvertes": 27
+    }
+  }
 }

@@ -1,16 +1,19 @@
-"""Les minerais des GPU : part de la production mondiale, rythme des puces, et combien de temps tiennent les réserves.
+"""Les minerais des GPU : part de la production mondiale, parc de puces avec renouvellement, et années de réserves.
 
 Lancer depuis la racine du dépôt :  python code/gpu_minerais.py
 Lit uniquement donnees/ ; écrit les figures dans figures/ (gpu_*.png) et les chiffres dans resultats/gpu_minerais.json.
 Explication complète dans ANALYSE_GPU_MINERAIS.md.
 
 Chaîne de calcul :
-  Epoch AI : puces mises en service par année  ->  rythme des puces (+60 %/an), robustesse selon la période
-  composition mesurée d'une A100 (Falk et al.) x puces de 2024  ->  tonnes de chaque métal
-  / production mondiale (Our World in Data, USGS)  ->  part, et année où elle atteindrait 1 %, 10 %, 100 %
-  + réserves (USGS 2026) et leur évolution (éditions USGS 2000-2025)  ->  années avant épuisement, selon le rythme des GPU
+  Epoch AI, ventes de puces d'IA (2022-2025)        ->  nombre de puces produites chaque année (point de départ)
+  Epoch AI, supercalculateurs (2014-2024)           ->  rythme de croissance sur 10 ans (+60 %/an), robustesse
+  durée de vie des puces (Epoch AI : 5 ans, testé 3 et 9)  ->  parc en service et puces à remplacer
+  composition mesurée d'une A100 (Falk et al.)      ->  métaux par puce
+  USGS, Our World in Data                           ->  production, réserves, croissance de l'extraction et des réserves
+  tout ensemble  ->  part de la production mondiale et années avant épuisement, selon le rythme et la durée de vie
 """
 import json
+import math
 from pathlib import Path
 
 import matplotlib
@@ -29,38 +32,94 @@ plt.rcParams.update({"figure.dpi": 130, "font.size": 10, "axes.spines.top": Fals
                      "axes.grid": True, "grid.alpha": .25})
 res = {}
 
-# =====================================================================================
-# 1. Epoch AI : puces mises en service par année, rythme et robustesse
-# =====================================================================================
-g = pd.read_csv(D / "epoch_gpu_clusters.csv", low_memory=False)
-g["date"] = pd.to_datetime(g["First Operational Date"], errors="coerce")
-g["puces"] = pd.to_numeric(g["Chip quantity (primary)"].astype(str).str.replace(",", ""), errors="coerce")
-an = g.dropna(subset=["date", "puces"]).groupby(g.date.dt.year).puces.sum()
-an.index = an.index.astype(int)
-puces24 = float(an.loc[2024])
+DUREES = [3, 5, 9]          # durée de vie moyenne des puces (ans) : 5 retenu par Epoch AI, 3 et 9 testés
+DUREE = 5
+ECART_TYPE = 1.5            # écart-type de la durée de vie (Epoch AI)
+DEBUT_PARC = 2005           # première année reconstituée du parc
 
 
 def taux(serie):
-    """Croissance annuelle par régression du logarithme sur le temps."""
+    """Croissance annuelle par régression du logarithme sur le temps, et R²."""
     s = serie[serie > 0]
-    return float(np.exp(np.polyfit(s.index, np.log(s.values), 1)[0]) - 1), \
-        float(np.corrcoef(s.index, np.log(s.values))[0, 1] ** 2)
+    x = np.asarray(s.index, float)
+    return float(np.exp(np.polyfit(x, np.log(s.values), 1)[0]) - 1), float(np.corrcoef(x, np.log(s.values))[0, 1] ** 2)
 
-
-r_puces, r2 = taux(an.loc[2014:2024])
-robustesse = {}
-for a, b in [(2012, 2024), (2014, 2024), (2016, 2024), (2018, 2024), (2020, 2024)]:
-    t_, r2_ = taux(an.loc[a:b])
-    robustesse[f"{a}-{b}"] = {"croissance": round(t_, 3), "r2": round(r2_, 2)}
-# contrôle : croissance du nombre cumulé de puces
-cum = an.cumsum()
-t_cum, r2_cum = taux(cum.loc[2016:2024])
-res["epoch"] = {"supercalculateurs": int(len(g)), "puces_2024": int(puces24), "croissance_puces_2014_2024": round(r_puces, 3),
-                "r2": round(r2, 2), "robustesse": robustesse, "controle_cumul_2016_2024": round(t_cum, 3)}
-print("1. Rythme des puces :", json.dumps(res["epoch"], ensure_ascii=False))
 
 # =====================================================================================
-# 2. Composition de l'A100 x puces de 2024, comparée à la production mondiale
+# 1. Combien de puces : ventes (point de départ) et supercalculateurs (rythme sur 10 ans)
+# =====================================================================================
+v = pd.read_csv(D / "epoch_ventes_puces" / "ai_chip_sales_timelines_by_chip.csv")
+v["an"] = pd.to_datetime(v["Start date"]).dt.year
+for col in ["Number of Units", "Number of Units (5th percentile)", "Number of Units (95th percentile)"]:
+    v[col] = pd.to_numeric(v[col], errors="coerce")
+ventes_tout = v.groupby("an")[["Number of Units", "Number of Units (5th percentile)", "Number of Units (95th percentile)"]].sum()
+ventes = ventes_tout.loc[2022:2025, "Number of Units"]                 # 2026 incomplet (données jusqu'à septembre)
+nvidia = v[v["Chip manufacturer"] == "Nvidia"].groupby("an")["Number of Units"].sum().loc[2022:2025]
+par_marque = v[v.an <= 2025].groupby(["an", "Chip manufacturer"])["Number of Units"].sum().unstack().fillna(0)
+
+g = pd.read_csv(D / "epoch_gpu_clusters.csv", low_memory=False)
+g["annee"] = pd.to_datetime(g["First Operational Date"], errors="coerce").dt.year
+g["puces"] = pd.to_numeric(g["Chip quantity (primary)"].astype(str).str.replace(",", ""), errors="coerce")
+clusters = g.dropna(subset=["annee", "puces"]).groupby("annee").puces.sum()
+clusters.index = clusters.index.astype(int)
+
+r_puces, r2 = taux(clusters.loc[2014:2024])
+robustesse = {f"{a}-{b}": dict(zip(["croissance", "r2"], [round(x, 3) for x in taux(clusters.loc[a:b])]))
+              for a, b in [(2012, 2024), (2014, 2024), (2016, 2024), (2018, 2024), (2020, 2024)]}
+r_ventes, _ = taux(ventes)
+r_nvidia, _ = taux(nvidia)
+res["puces"] = {
+    "ventes_par_an": {int(k): int(x) for k, x in ventes.items()},
+    "ventes_2024_intervalle_90": [int(ventes_tout.loc[2024, "Number of Units (5th percentile)"]),
+                                  int(ventes_tout.loc[2024, "Number of Units (95th percentile)"])],
+    "ventes_par_marque": {int(k): {m: int(x) for m, x in row.items() if x} for k, row in par_marque.iterrows()},
+    "supercalculateurs_puces_2024": int(clusters.loc[2024]),
+    "rapport_ventes_sur_supercalculateurs_2024": round(float(ventes.loc[2024] / clusters.loc[2024]), 1),
+    "croissance_supercalculateurs_2014_2024": round(r_puces, 3), "r2": round(r2, 2), "robustesse": robustesse,
+    "controle_croissance_ventes_2022_2025": round(r_ventes, 3), "controle_croissance_nvidia_2022_2025": round(r_nvidia, 3),
+    "controle_ventes_2024_2025": round(float(ventes.loc[2025] / ventes.loc[2024] - 1), 3)}
+print("1. Puces :", json.dumps(res["puces"], ensure_ascii=False))
+
+# =====================================================================================
+# 2. Parc de puces et renouvellement (modèle stock-flux)
+# =====================================================================================
+# Ventes passées : 2022-2025 mesurées ; avant 2022, reconstituées en remontant au rythme des supercalculateurs.
+passe = {a: float(ventes.loc[2022]) / (1 + r_puces) ** (2022 - a) for a in range(DEBUT_PARC, 2022)}
+passe.update({int(a): float(x) for a, x in ventes.items()})
+
+
+def part_retiree(age, duree):
+    """Part d'une génération de puces retirée pendant sa année d'âge `age` (durée de vie ~ loi normale)."""
+    cdf = lambda x: 0.5 * (1 + math.erf((x - duree) / (ECART_TYPE * math.sqrt(2))))
+    return cdf(age) - cdf(age - 1)
+
+
+def projeter(r_parc, duree, fin=2025 + 300):
+    """Ventes futures quand le parc en service grandit de r_parc par an.
+    ventes(t) = (parc(t) - parc(t-1)) + puces retirées en t ;  parc(t) = parc(t-1) x (1 + r_parc)."""
+    s = dict(passe)
+    parc = sum(x * (1 - sum(part_retiree(k, duree) for k in range(1, 2025 - a + 1))) for a, x in s.items())
+    parc_2025 = parc
+    for t in range(2026, fin + 1):
+        retirees = sum(x * part_retiree(t - a, duree) for a, x in s.items() if 0 < t - a <= 40)
+        nouveau = parc * (1 + r_parc)
+        s[t] = max(nouveau - parc + retirees, 0.0)
+        parc = nouveau
+    return s, parc_2025
+
+
+SCEN = {"parc stable (renouvellement seul)": 0.0, "+15 %/an": .15, "+30 %/an": .30,
+        f"+{r_puces:.0%}/an (rythme des supercalculateurs)": r_puces}
+proj = {(nom, L): projeter(r, L) for nom, r in SCEN.items() for L in DUREES}
+parc25 = {L: proj[(list(SCEN)[0], L)][1] for L in DUREES}
+plancher = {L: float(np.mean([proj[(list(SCEN)[0], L)][0][t] for t in range(2026, 2061)])) for L in DUREES}   # moyenne 2026-2060
+res["parc"] = {"duree_de_vie_retenue": DUREE, "durees_testees": DUREES, "ecart_type": ECART_TYPE,
+               "parc_fin_2025": {L: round(x) for L, x in parc25.items()},
+               "ventes_moyennes_2026_2060_si_parc_stable": {L: round(x) for L, x in plancher.items()}}
+print("\n2. Parc :", json.dumps(res["parc"], ensure_ascii=False))
+
+# =====================================================================================
+# 3. Métaux : composition de l'A100, production et réserves
 # =====================================================================================
 comp = pd.read_csv(D / "composition" / "composition_a100_total.csv").set_index("element").grammes_par_carte
 o = pd.read_parquet(D / "owid_minerals.parquet")
@@ -69,10 +128,8 @@ monde.index = monde.index.astype(int)
 u = pd.read_csv(D / "usgs_mcs2026_commodities.csv", encoding="latin-1", low_memory=False)
 u = u[u.Country.astype(str).str.contains("World", na=False)]
 hist = pd.read_csv(D / "usgs_reserves_historique.csv")
-
 UNITE = {"thousand metric tons": 1000, "metric tons": 1, "kilograms": .001}
-# élément : (nom, colonne Our World in Data, matière USGS, détail de production USGS, nom dans usgs_reserves_historique)
-METAUX = {
+METAUX = {  # élément : (nom, colonne Our World in Data, matière USGS, détail de production USGS, nom dans l'historique)
     "Cu": ("Cuivre", "production_copper_mine_tonnes", "Copper", "Mine production: rounded", "Cuivre"),
     "Sn": ("Étain", "production_tin_mine_tonnes", "Tin", "Mine production: rounded", "Étain"),
     "Ni": ("Nickel", "production_nickel_mine_tonnes", "Nickel", "Mine production: rounded", "Nickel"),
@@ -89,133 +146,169 @@ METAUX = {
 
 def usgs(matiere, stat, detail, annee):
     x = u[(u.Commodity == matiere) & (u.Statistics == stat) & (u.Statistics_detail == detail) & (u.Year.astype(str) == str(annee))]
-    v = str(x.Value.iat[0])
-    return float(v.replace(",", "").replace(">", "")) * UNITE[x.Unit.iat[0]], v.startswith(">")
+    val = str(x.Value.iat[0])
+    return float(val.replace(",", "").replace(">", "")) * UNITE[x.Unit.iat[0]], val.startswith(">")
 
 
+def premiere_annee(serie, seuil):
+    return next((t for t in sorted(serie) if serie[t] >= seuil), None)
+
+
+principal = proj[(list(SCEN)[-1], DUREE)][0]
 lignes = []
 for el, (nom, col, mat, det, nom_hist) in METAUX.items():
     grammes = float(comp.get(el, 0))
-    tonnes = grammes * puces24 / 1e6
     prod24, _ = usgs(mat, "Production", det, 2024)
-    part = tonnes / prod24
-    annee = {f"annee_{int(p * 100)}_pourcent": int(round(2024 + np.log(p / part) / np.log(1 + r_puces))) for p in (.01, .10, 1.0)}
-    # réserves 2025 (le palladium n'a pas de réserves séparées : on prend tous les platinoïdes, borne haute)
-    if el == "Pd":
+    prod25, _ = usgs(mat, "Production", det, 2025)
+    if el == "Pd":   # pas de réserves séparées : tous les platinoïdes (borne haute)
         reserves, au_moins = usgs("Platinum-Group Metals", "Reserves", "PGM reserves: rounded", 2025)
     else:
         reserves, au_moins = usgs(mat, "Reserves", "Reserves: rounded", 2025)
-    prod25, _ = usgs(mat, "Production", det, 2025)
-    # croissance de l'extraction 2000-2024 (palladium : seulement 2020-2024 dans Our World in Data)
-    p = monde[col].dropna()
-    p = p.loc[2000:2024]
-    g_ext, _ = taux(p)
-    # croissance des réserves annoncées (six éditions USGS), si disponible
+    g_ext, _ = taux(monde[col].dropna().loc[2000:2024])
     h_res = None
     if nom_hist:
         hc = hist[hist.minerai == nom_hist].sort_values("annee_donnees")
-        h_res = float(np.exp(np.polyfit(hc.annee_donnees - hc.annee_donnees.iat[0], np.log(hc.reserves), 1)[0]) - 1)
-    lignes.append({"element": el, "metal": nom, "g_par_carte": round(grammes, 4), "tonnes_puces_2024": round(tonnes, 3),
-                   "production_2024_t": prod24, "part_production_2024": part, **annee,
-                   "production_2025_t": prod25, "reserves_t": reserves, "reserves_au_moins": au_moins,
-                   "annees_rythme_constant": round(reserves / prod25), "croissance_extraction": round(g_ext, 4),
-                   "annees_extraction": f"{p.index.min()}-{p.index.max()}",
-                   "croissance_reserves": None if h_res is None else round(h_res, 4), "tonnes_gpu_0": tonnes})
+        h_res, _ = taux(pd.Series(hc.reserves.values, index=hc.annee_donnees.values))
+    t24 = grammes * float(ventes.loc[2024]) / 1e6
+    part = {t: grammes * principal[t] / 1e6 / prod24 for t in principal if t >= 2024}
+    lignes.append({
+        "element": el, "metal": nom, "g_par_carte": round(grammes, 4),
+        "tonnes_ventes_2024": round(t24, 2), "part_production_2024": t24 / prod24,
+        "part_2024_intervalle_90": [grammes * ventes_tout.loc[2024, "Number of Units (5th percentile)"] / 1e6 / prod24,
+                                    grammes * ventes_tout.loc[2024, "Number of Units (95th percentile)"] / 1e6 / prod24],
+        "part_supercalculateurs_seuls_2024": grammes * float(clusters.loc[2024]) / 1e6 / prod24,
+        "annee_1_pourcent": premiere_annee(part, .01), "annee_10_pourcent": premiere_annee(part, .10),
+        "annee_100_pourcent": premiere_annee(part, 1.0),
+        "part_plancher_parc_stable": grammes * plancher[DUREE] / 1e6 / prod24,
+        "production_2024_t": prod24, "production_2025_t": prod25, "reserves_t": reserves, "reserves_au_moins": au_moins,
+        "annees_rythme_constant": round(reserves / prod25), "croissance_extraction": round(g_ext, 4),
+        "croissance_reserves": None if h_res is None else round(h_res, 4)})
 m = pd.DataFrame(lignes).sort_values("part_production_2024", ascending=False)
-print("\n2. Parts de la production mondiale (puces de 2024) :")
-print(m[["metal", "g_par_carte", "tonnes_puces_2024", "part_production_2024", "annee_1_pourcent", "annee_10_pourcent",
-         "annee_100_pourcent"]].to_string(index=False))
+print("\n3. Parts de la production mondiale :")
+print(m[["metal", "g_par_carte", "tonnes_ventes_2024", "part_production_2024", "part_supercalculateurs_seuls_2024",
+         "annee_1_pourcent", "annee_10_pourcent", "annee_100_pourcent", "part_plancher_parc_stable"]].to_string(index=False))
 
 # =====================================================================================
-# 3. Modèle d'épuisement par métal, selon le rythme des GPU
+# 4. Modèle d'épuisement : extraction du reste du monde + GPU, contre les réserves
 # =====================================================================================
 
 
-def annees_epuisement(P0, R0, gpu0, g_ext, r_gpu, h_res=0.0, horizon=300):
-    """Première année n où l'extraction cumulée dépasse les réserves.
-    extraction(n) = (P0 - gpu0) x (1 + g_ext)^n   [reste du monde]
-                  +  gpu0 x (1 + r_gpu)^n         [GPU d'IA]
-    réserves(n)   = R0 x (1 + h_res)^n"""
+def annees_epuisement(x, ventes_proj, h_res=0.0, horizon=300):
+    """Première année n (n = 1 pour 2026) où l'extraction cumulée dépasse les réserves.
+    extraction(n) = (production 2025 - GPU 2025) x (1 + croissance de l'extraction)^n  +  GPU(2025 + n)
+    réserves(n)   = réserves 2025 x (1 + croissance des réserves)^n"""
+    gpu = lambda t: x.g_par_carte * ventes_proj[t] / 1e6
+    reste = x.production_2025_t - gpu(2025)
     cumul = 0.0
     for n in range(1, horizon + 1):
-        cumul += (P0 - gpu0) * (1 + g_ext) ** n + gpu0 * (1 + r_gpu) ** n
-        if cumul >= R0 * (1 + h_res) ** n:
+        cumul += reste * (1 + x.croissance_extraction) ** n + gpu(2025 + n)
+        if cumul >= x.reserves_t * (1 + h_res) ** n:
             return n
     return None
 
 
-SCEN = {"sans GPU": 0.0, "+15 %/an": .15, "+30 %/an": .30, f"+{r_puces:.0%}/an (rythme Epoch AI)": r_puces}
 modele = []
 for _, x in m.iterrows():
-    for nom_s, r in SCEN.items():
-        modele.append({"metal": x.metal, "scenario": nom_s, "taux_gpu": round(r, 3),
-                       "reserves_figees": annees_epuisement(x.production_2025_t, x.reserves_t, x.tonnes_gpu_0, x.croissance_extraction, r),
-                       "avec_decouvertes": None if x.croissance_reserves is None else
-                       annees_epuisement(x.production_2025_t, x.reserves_t, x.tonnes_gpu_0, x.croissance_extraction, r, x.croissance_reserves)})
+    for nom_s in SCEN:
+        for L in DUREES:
+            s_proj = proj[(nom_s, L)][0]
+            modele.append({"metal": x.metal, "scenario": nom_s, "duree_de_vie": L,
+                           "reserves_figees": annees_epuisement(x, s_proj),
+                           "avec_decouvertes": None if x.croissance_reserves is None else
+                           annees_epuisement(x, s_proj, x.croissance_reserves)})
 modele = pd.DataFrame(modele)
-print("\n3. Années avant que l'extraction cumulée dépasse les réserves :")
-tab_f = modele.pivot(index="metal", columns="scenario", values="reserves_figees")[list(SCEN)]
-tab_d = modele.pivot(index="metal", columns="scenario", values="avec_decouvertes")[list(SCEN)]
-print("Réserves figées :\n", tab_f.to_string())
+# référence : sans aucune puce
+sans = {x.metal: (annees_epuisement(x, {t: 0.0 for t in range(2025, 2400)}),
+                  None if x.croissance_reserves is None else annees_epuisement(x, {t: 0.0 for t in range(2025, 2400)}, x.croissance_reserves))
+        for _, x in m.iterrows()}
+cinq = modele[modele.duree_de_vie == DUREE]
+tab_f = cinq.pivot(index="metal", columns="scenario", values="reserves_figees")[list(SCEN)]
+tab_d = cinq.pivot(index="metal", columns="scenario", values="avec_decouvertes")[list(SCEN)]
+tab_f.insert(0, "sans GPU", [sans[k][0] for k in tab_f.index])
+tab_d.insert(0, "sans GPU", [sans[k][1] for k in tab_d.index])
+print(f"\n4. Années avant épuisement (durée de vie {DUREE} ans) — réserves figées :\n", tab_f.to_string())
 print("Avec découvertes :\n", tab_d.to_string())
+sens = modele[modele.scenario == list(SCEN)[-1]].pivot(index="metal", columns="duree_de_vie", values="avec_decouvertes")
+print("Sensibilité à la durée de vie (rythme maximal, avec découvertes) :\n", sens.to_string())
 
-res["metaux"] = m.drop(columns="tonnes_gpu_0").to_dict(orient="records")
+res["metaux"] = m.to_dict(orient="records")
 res["modele"] = modele.to_dict(orient="records")
+res["sans_gpu"] = {k: {"reserves_figees": a, "avec_decouvertes": b} for k, (a, b) in sans.items()}
 
 # =====================================================================================
 # Figures
 # =====================================================================================
-# A. rythme des puces
-fig, ax = plt.subplots(figsize=(8, 4))
-x = an.loc[2010:2024]
-ax.bar(x.index, x.values, color="#2a6fdb")
+COUL = ["#9aa4ad", "#8fb6f0", "#4f8ee6", "#1c4fa3"]
+
+# A. combien de puces : supercalculateurs et ventes
+fig, ax = plt.subplots(figsize=(8.5, 4))
+x = clusters.loc[2010:2024]
+ax.bar(x.index - .2, x.values, width=.4, color="#9aa4ad", label="puces des supercalculateurs recensés")
+ax.bar(ventes.index + .2, ventes.values, width=.4, color="#2a6fdb", label="puces d'IA vendues (toutes marques)")
 tt = np.arange(2014, 2025)
-b, a0 = np.polyfit(an.loc[2014:2024].index, np.log(an.loc[2014:2024].values), 1)
-ax.plot(tt, np.exp(a0 + b * tt), color="black", ls="--", label=f"tendance 2014-2024 : +{r_puces:.0%} par an")
-ax.set(yscale="log", ylabel="puces mises en service (échelle log)", title="Puces des supercalculateurs d'IA (Epoch AI)")
+b, a0 = np.polyfit(clusters.loc[2014:2024].index, np.log(clusters.loc[2014:2024].values), 1)
+ax.plot(tt, np.exp(a0 + b * tt), color="black", ls="--", label=f"tendance des supercalculateurs : +{r_puces:.0%}/an")
+ax.set(yscale="log", ylabel="puces par an (échelle log)", title="Combien de puces d'IA chaque année (Epoch AI)")
 ax.legend(fontsize=8)
 fig.tight_layout(); fig.savefig(F / "gpu_1_rythme_puces.png"); plt.close(fig)
 
-# B. part de la production mondiale et projection
+# B. ventes futures selon le rythme du parc et la durée de vie
+fig, ax = plt.subplots(figsize=(8.5, 4.2))
+ans = np.arange(2022, 2046)
+for (nom_s, coul) in zip(SCEN, COUL):
+    s5 = [proj[(nom_s, DUREE)][0][t] for t in ans]
+    lo = [min(proj[(nom_s, L)][0][t] for L in DUREES) for t in ans]
+    hi = [max(proj[(nom_s, L)][0][t] for L in DUREES) for t in ans]
+    ax.plot(ans, s5, color=coul, lw=2, label=nom_s)
+    ax.fill_between(ans, lo, hi, color=coul, alpha=.15)
+ax.scatter(ventes.index, ventes.values, color="black", zorder=3, s=18, label="ventes mesurées")
+ax.set(yscale="log", ylabel="puces produites par an (échelle log)", xlabel="année",
+       title=f"Puces à produire : croissance du parc + renouvellement\n(trait : durée de vie {DUREE} ans ; bande : 3 à 9 ans)")
+ax.legend(fontsize=7.5)
+fig.tight_layout(); fig.savefig(F / "gpu_2_ventes_projetees.png"); plt.close(fig)
+
+# C. part de la production mondiale (2024) et projection
 fig, axs = plt.subplots(1, 2, figsize=(13, 4.4), gridspec_kw={"width_ratios": [1, 1.4]})
 ax = axs[0]
 x = m.sort_values("part_production_2024")
 ax.barh(x.metal, x.part_production_2024 * 100, color="#c27a2a")
-for i, v in enumerate(x.part_production_2024 * 100):
-    ax.text(v, i, " < 0,0001 %" if v < 1e-4 else f" {v:.4f} %".replace(".", ","), va="center", fontsize=8)
-ax.set(xscale="log", xlim=(1e-7, 1), xlabel="% de la production mondiale 2024 (échelle log)", title="Ce que les puces de 2024 ont demandé")
+for i, val in enumerate(x.part_production_2024 * 100):
+    ax.text(val, i, " < 0,0001 %" if val < 1e-4 else f" {val:.4f} %".replace(".", ","), va="center", fontsize=8)
+ax.set(xscale="log", xlim=(1e-6, 10), xlabel="% de la production mondiale 2024 (échelle log)",
+       title="Métaux des puces d'IA vendues en 2024")
 ax = axs[1]
-ans = np.arange(2024, 2051)
-for _, r_ in m.head(6).iterrows():
-    ax.plot(ans, np.minimum(r_.part_production_2024 * (1 + r_puces) ** (ans - 2024) * 100, 1e4), lw=1.6, label=r_.metal)
+ans = np.arange(2024, 2046)
+for _, rr in m.head(6).iterrows():
+    l, = ax.plot(ans, [rr.g_par_carte * principal[t] / 1e6 / rr.production_2024_t * 100 for t in ans], lw=1.6, label=rr.metal)
+    stable = proj[(list(SCEN)[0], DUREE)][0]
+    ax.plot(ans, [rr.g_par_carte * stable[t] / 1e6 / rr.production_2024_t * 100 for t in ans], lw=1, ls=":", color=l.get_color())
 ax.axhline(100, color="black", lw=.8, ls="--"); ax.text(2024.5, 130, "toute la production mondiale de 2024", fontsize=8)
-ax.axhline(1, color="grey", lw=.6, ls=":")
 ax.set(yscale="log", ylim=(1e-3, 1e3), xlabel="année", ylabel="% de la production mondiale de 2024",
-       title=f"Si les puces continuent de +{r_puces:.0%} par an")
-ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g} %"))
+       title=f"Trait plein : parc +{r_puces:.0%}/an ; pointillé : parc stable (renouvellement seul)")
+ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda val, _: f"{val:g} %"))
 ax.legend(fontsize=8, ncol=2)
-fig.tight_layout(); fig.savefig(F / "gpu_2_part_production.png"); plt.close(fig)
+fig.tight_layout(); fig.savefig(F / "gpu_3_part_production.png"); plt.close(fig)
 
-# C. années de réserves selon le rythme des GPU (réserves figées)
-fig, axs = plt.subplots(1, 2, figsize=(13, 4.6), sharey=True)
+# D. années avant épuisement
+noms_col = ["sans GPU"] + list(SCEN)
 sans_decouv = set(m.loc[m.croissance_reserves.isna(), "metal"])
 ordre = tab_f[list(SCEN)[-1]].astype(float).sort_values(ascending=False).index
-y = np.arange(len(ordre))
+yy = np.arange(len(ordre))
+fig, axs = plt.subplots(1, 2, figsize=(13.5, 5), sharey=True)
 for ax, tab, titre in [(axs[0], tab_f, "Réserves connues aujourd'hui"), (axs[1], tab_d, "Avec découvertes (tendance 2000-2025)")]:
-    for k, (nom_s, coul) in enumerate(zip(SCEN, ["#9aa4ad", "#8fb6f0", "#4f8ee6", "#1c4fa3"])):
-        v = tab.loc[ordre, nom_s].astype(float)
-        manque = np.array([mt in sans_decouv for mt in ordre]) if tab is tab_d else np.zeros(len(ordre), bool)
-        v = v.fillna(300)              # pas d'épuisement en 300 ans
-        v[manque] = 0                  # pas de donnée sur les découvertes : pas de barre
-        ax.barh(y + (k - 1.5) * .2, v.clip(upper=300), height=.2, color=coul, label=nom_s)
+    for k, (nom_s, coul) in enumerate(zip(noms_col, ["#d9dde1"] + COUL)):
+        val = tab.loc[ordre, nom_s].astype(float).fillna(300)
+        if tab is tab_d:
+            val[np.array([mt in sans_decouv for mt in ordre])] = 0
+        ax.barh(yy + (k - 2) * .16, val.clip(upper=300), height=.16, color=coul, label=nom_s)
     if tab is tab_d:
-        for yi, mt in zip(y, ordre):
+        for yi, mt in zip(yy, ordre):
             if mt in sans_decouv:
                 ax.text(5, yi, "pas de donnée sur les découvertes", va="center", fontsize=8, color="#555")
-    ax.set_yticks(y); ax.set_yticklabels(ordre)
+    ax.set_yticks(yy); ax.set_yticklabels(ordre)
     ax.set(xlim=(0, 310), xlabel="années avant épuisement (barre à 300 = plus de 300 ans)", title=titre)
-axs[0].legend(fontsize=8, title="croissance des GPU", title_fontsize=8, loc="upper right")
-fig.tight_layout(); fig.savefig(F / "gpu_3_epuisement.png"); plt.close(fig)
+axs[0].legend(fontsize=7.5, title=f"parc de puces (durée de vie {DUREE} ans)", title_fontsize=8, loc="upper right")
+fig.tight_layout(); fig.savefig(F / "gpu_4_epuisement.png"); plt.close(fig)
 
 (R / "gpu_minerais.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
 print("\nFigures dans figures/gpu_*.png, chiffres dans resultats/gpu_minerais.json")
