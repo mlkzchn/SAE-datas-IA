@@ -339,5 +339,24 @@ for ax, tab, titre in [(axs[0], tab_f, "Réserves connues aujourd'hui"), (axs[1]
 axs[0].legend(fontsize=7.5, title=f"parc de puces (durée de vie {DUREE} ans)", title_fontsize=8, loc="upper right")
 fig.tight_layout(); fig.savefig(F / "gpu_4_epuisement.png"); plt.close(fig)
 
+# E. l'essentiel : les quatre métaux sensibles aux GPU, une barre par scénario
+SENSIBLES = [("Palladium", tab_f, "réserves connues"), ("Cuivre", tab_d, "avec découvertes"),
+             ("Argent", tab_d, "avec découvertes"), ("Nickel", tab_d, "avec découvertes")]
+cols = ["sans GPU", NOMS[0], NOMS[4], NOMS[1], NOMS[2], NOMS[3]]
+etiq = ["sans GPU", "1. parc stable", "5. courbe en S", "2. +15 %/an", f"3. +{r_recent:.0%}/an (récent)", f"4. +{r_puces:.0%}/an (historique)"]
+coul5 = ["#d9dde1", "#9aa4ad", "#c27a2a", "#8fb6f0", "#4f8ee6", "#1c4fa3"]
+fig, axs = plt.subplots(1, 4, figsize=(15, 4.6), sharey=True)
+for ax, (mt, tab, quoi) in zip(axs, SENSIBLES):
+    vals = [tab.loc[mt, c] for c in cols]
+    hauteur = [150 if pd.isna(v_) else min(float(v_), 150) for v_ in vals]
+    ax.barh(range(len(cols))[::-1], hauteur, color=coul5)
+    for yi, v_ in zip(range(len(cols))[::-1], vals):
+        txt = " plus de 300 ans" if pd.isna(v_) else f" {int(v_)} ans (vers {2025 + int(v_)})"
+        ax.text(min(150, 150 if pd.isna(v_) else float(v_)), yi, txt, va="center", fontsize=8)
+    ax.set(xlim=(0, 230), title=f"{mt} ({quoi})", xlabel="années avant épuisement")
+    ax.set_yticks(range(len(cols))[::-1]); ax.set_yticklabels(etiq)
+fig.suptitle("Dans combien d'années les réserves seraient épuisées, selon la croissance des puces d'IA", y=1.0)
+fig.tight_layout(); fig.savefig(F / "gpu_5_epuisement_essentiel.png", bbox_inches="tight"); plt.close(fig)
+
 (R / "gpu_minerais.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
 print("\nFigures dans figures/gpu_*.png, chiffres dans resultats/gpu_minerais.json")

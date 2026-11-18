@@ -255,9 +255,71 @@ pour τ = 5 ans, **environ 200 M** si elle ralentit lentement (τ = 8 ans).
 Avec la courbe en S (τ = 5 ans), la part des GPU se stabilise autour de **3,6 % du palladium** et **0,23 % du cuivre**
 de 2024 (τ = 3 ans : 1,4 % et 0,09 % ; τ = 8 ans : 11,5 % et 0,75 % en 2040, et encore en hausse).
 
-### 5.5 Années avant épuisement
+### 5.5 Dans combien d'années les réserves seraient-elles épuisées ?
 
-Production, réserves et tendances utilisées :
+#### Ce que mesure ce chiffre
+
+Pour chaque métal, on additionne année après année tout ce qui est extrait dans le monde (le reste de l'économie
+**plus** les puces d'IA), et on cherche **l'année où ce total dépasse les réserves**. Le résultat est un nombre
+d'années à partir de 2025.
+
+Ce n'est **pas une date de pénurie** : c'est un indicateur de tension. Il dit « à ce rythme, les réserves connues ne
+suffiraient plus vers telle année ». Dans la réalité, on trouve de nouveaux gisements, on recycle, les prix montent et
+la demande s'adapte.
+
+#### Deux façons de compter les réserves
+
+- **Réserves connues aujourd'hui** (réserves figées) : on suppose qu'on ne découvre plus rien. C'est la vision la plus
+  pessimiste.
+- **Avec découvertes** : les réserves continuent d'augmenter au même rythme qu'entre 2000 et 2025 (mesuré dans les
+  anciennes éditions de l'USGS). C'est la vision la plus réaliste pour les métaux dont les réserves ont beaucoup
+  augmenté (cuivre, argent, nickel).
+
+Pour le **palladium**, on n'a pas l'évolution des réserves : on utilise donc les réserves connues.
+
+#### L'essentiel : les quatre métaux sur lesquels les GPU ont un effet
+
+![Années avant épuisement des quatre métaux sensibles](figures/gpu_5_epuisement_essentiel.png)
+
+| Scénario de croissance des puces | Palladium | Cuivre | Argent | Nickel |
+| --- | --- | --- | --- | --- |
+| **Sans GPU** (référence) | plus de 300 ans | plus de 300 ans | plus de 300 ans | 83 ans (vers 2108) |
+| 1. Parc stable (on ne fait que remplacer) | plus de 300 ans | plus de 300 ans | plus de 300 ans | 83 ans |
+| 5. Courbe en S (la croissance ralentit puis s'arrête) | plus de 300 ans | plus de 300 ans | plus de 300 ans | 83 ans |
+| 2. Ralentissement fort (+15 %/an) | 65 ans (vers 2090) | 99 ans (vers 2124) | 98 ans (vers 2123) | 81 ans |
+| 3. **Rythme récent mesuré (+24 %/an)** | **44 ans (vers 2069)** | **57 ans (vers 2082)** | **56 ans (vers 2081)** | **62 ans (vers 2087)** |
+| 4. Rythme historique mesuré (+60 %/an) | 21 ans (vers 2046) | 24 ans (vers 2049) | 24 ans (vers 2049) | 29 ans (vers 2054) |
+
+Palladium : réserves connues ; cuivre, argent, nickel : avec découvertes. Durée de vie des puces : 5 ans.
+
+**Comment le lire** :
+- **Si les puces d'IA arrêtent de se multiplier** (parc stable ou courbe en S), elles ne raccourcissent pas les réserves :
+  on reste au même niveau que sans GPU.
+- **Si elles continuent au rythme récent** (+24 % par an, mesuré entre 2024 et 2025), le palladium passe de plus de
+  300 ans à **44 ans**, et le cuivre et l'argent de plus de 300 ans à **environ 57 ans**.
+- **Au rythme historique** (+60 % par an), tout tombe à **20 à 30 ans**. C'est une borne haute : ce rythme ferait
+  demander aux puces toute la production mondiale de palladium vers 2036, ce qui est impossible.
+- **Conclusion** : les GPU ne menacent ces métaux que si leur croissance continue longtemps. Tout dépend donc de
+  jusqu'où ira la croissance des puces.
+
+#### Les métaux sur lesquels les GPU ne changent presque rien
+
+| Métal | Sans GPU | Avec GPU au rythme récent (+24 %/an) | Avec GPU au rythme historique (+60 %/an) |
+| --- | --- | --- | --- |
+| Étain | 20 ans (réserves connues), 15 ans (avec découvertes) | 20 / 15 ans | 17 / 14 ans |
+| Zinc | 17 / 19 ans | 17 / 19 ans | 17 / 19 ans |
+| Or | 18 / 22 ans | 18 / 22 ans | 17 / 20 ans |
+| Plomb | 18 / 26 ans | 18 / 26 ans | 18 / 26 ans |
+| Cobalt | 19 / 27 ans | 19 / 27 ans | 19 / 27 ans |
+| Antimoine | 21 ans (réserves connues) | 21 ans | 21 ans |
+
+Ces métaux ont **déjà des réserves courtes sans les GPU** (15 à 27 ans), à cause du reste de l'économie (batteries,
+construction, électronique…). Les puces d'IA n'en prennent qu'une part infime : elles ne changent pas le résultat.
+Pour l'étain, les réserves annoncées ont baissé depuis 2000, d'où moins d'années « avec découvertes ».
+
+#### Le détail complet
+
+Données utilisées pour chaque métal :
 
 | Métal | Réserves (t) | Années au rythme constant | Croissance de l'extraction | Croissance des réserves |
 | --- | --- | --- | --- | --- |
@@ -272,7 +334,9 @@ Production, réserves et tendances utilisées :
 | Zinc | 240 000 000 | 18 | +1,6 %/an | +0,9 %/an |
 | Cobalt | 12 000 000 | 39 | +7,0 %/an | +2,6 %/an |
 
-**Réserves connues aujourd'hui** (durée de vie 5 ans, années avant épuisement) :
+« Années au rythme constant » = réserves / production de 2025 : le calcul le plus simple, sans croissance.
+
+**Réserves connues aujourd'hui** (années avant épuisement, durée de vie des puces 5 ans) :
 
 | Métal | Sans GPU | 1. Parc stable | 2. +15 %/an | 3. +24 %/an | 4. +60 %/an | 5. Courbe en S |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -287,7 +351,7 @@ Production, réserves et tendances utilisées :
 | Plomb | 18 | 18 | 18 | 18 | 18 | 18 |
 | Zinc | 17 | 17 | 17 | 17 | 17 | 17 |
 
-**Avec découvertes** (durée de vie 5 ans) :
+**Avec découvertes** (durée de vie des puces 5 ans) :
 
 | Métal | Sans GPU | 1. Parc stable | 2. +15 %/an | 3. +24 %/an | 4. +60 %/an | 5. Courbe en S |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -301,11 +365,18 @@ Production, réserves et tendances utilisées :
 | Étain | 15 | 15 | 15 | 15 | 14 | 15 |
 | Palladium, antimoine | pas de donnée sur l'évolution des réserves | | | | | |
 
-**Sensibilité** :
-- **Durée de vie** (3, 5, 9 ans) : à +60 %/an, résultats identiques ; à +24 %/an, un an d'écart (cuivre 56 à 58 ans,
-  palladium 43 à 45) ; à +15 %/an, quelques années (cuivre 97 à 102, palladium 64 à 67).
-- **Vitesse de la courbe en S** (τ = 3, 5, 8 ans) : aucun métal ne s'épuise plus vite qu'aujourd'hui sans GPU, même
-  avec τ = 8 ans.
+Pourquoi le cuivre a 30 ans en réserves figées mais plus de 300 ans avec découvertes : ses réserves annoncées ont
+presque triplé depuis 2000 (+4,3 %/an), plus vite que l'extraction (+2,4 %/an). Si cela continue, on ne les épuise
+jamais, sauf si les puces font exploser la demande.
+
+#### Est-ce que ces résultats sont solides ?
+
+- **Durée de vie des puces** (3, 5 ou 9 ans) : presque aucun effet. À +24 %/an, un an d'écart (cuivre 56 à 58 ans,
+  palladium 43 à 45 ans) ; à +60 %/an, résultats identiques.
+- **Vitesse de la courbe en S** (τ = 3, 5 ou 8 ans) : dans tous les cas, aucun métal ne s'épuise plus vite que sans
+  GPU.
+- **Ce qui change vraiment le résultat, c'est le rythme de croissance des puces** : c'est pour ça qu'on donne une
+  fourchette de cinq scénarios plutôt qu'un seul chiffre.
 
 ## 6. Ce qu'on peut en conclure
 
@@ -352,6 +423,7 @@ Production, réserves et tendances utilisées :
 | `figures/gpu_2_ventes_projetees.png` | Puces à produire selon les 5 scénarios, renouvellement compris (bande : durée de vie 3 à 9 ans) |
 | `figures/gpu_3_part_production.png` | Part de la production mondiale 2024 par métal, et projection du palladium et du cuivre selon les 5 scénarios |
 | `figures/gpu_4_epuisement.png` | Années avant épuisement de chaque métal selon les 5 scénarios, sans et avec découvertes |
+| `figures/gpu_5_epuisement_essentiel.png` | L'essentiel : années avant épuisement du palladium, du cuivre, de l'argent et du nickel, une barre par scénario |
 
 ## Pour aller plus loin (séance 4)
 
