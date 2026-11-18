@@ -1,0 +1,182 @@
+{
+  "cuivre_par_mw": {
+    "bas": 8,
+    "retenu": 20,
+    "haut": 40
+  },
+  "epoch": {
+    "supercalculateurs": 482,
+    "mw_2024": 1082,
+    "puces_2024": 846372,
+    "kw_par_puce_mediane": 0.84,
+    "croissance_puissance_2019_2024": 0.508,
+    "intervalle_95": [
+      0.495,
+      0.52
+    ],
+    "doublement_ans": 1.69,
+    "croissance_puces_2014_2024": 0.596,
+    "robustesse": {
+      "2010-2024": {
+        "croissance": 0.46,
+        "r2": 0.97,
+        "sites": 401
+      },
+      "2013-2024": {
+        "croissance": 0.466,
+        "r2": 0.97,
+        "sites": 398
+      },
+      "2016-2024": {
+        "croissance": 0.479,
+        "r2": 0.98,
+        "sites": 393
+      },
+      "2019-2024": {
+        "croissance": 0.508,
+        "r2": 0.97,
+        "sites": 333
+      },
+      "2022-2025": {
+        "croissance": 0.804,
+        "r2": 0.92,
+        "sites": 169
+      }
+    }
+  },
+  "puces": [
+    {
+      "metal": "Cuivre",
+      "g_par_carte": 1377.492,
+      "tonnes_2024": 1165.87,
+      "production_mondiale_2024_t": 23000000,
+      "part_production": 5.069003964133387e-05,
+      "annee_1_pourcent": 2035
+    },
+    {
+      "metal": "Étain",
+      "g_par_carte": 20.276,
+      "tonnes_2024": 17.16,
+      "production_mondiale_2024_t": 300000,
+      "part_production": 5.720268893811601e-05,
+      "annee_1_pourcent": 2035
+    },
+    {
+      "metal": "Nickel",
+      "g_par_carte": 11.062,
+      "tonnes_2024": 9.36,
+      "production_mondiale_2024_t": 3700000,
+      "part_production": 2.530462669797081e-06,
+      "annee_1_pourcent": 2042
+    },
+    {
+      "metal": "Argent",
+      "g_par_carte": 0.553,
+      "tonnes_2024": 0.47,
+      "production_mondiale_2024_t": 25200,
+      "part_production": 1.8586399651000002e-05,
+      "annee_1_pourcent": 2037
+    },
+    {
+      "metal": "Or",
+      "g_par_carte": 0.043,
+      "tonnes_2024": 0.04,
+      "production_mondiale_2024_t": 3300,
+      "part_production": 1.0919301648363636e-05,
+      "annee_1_pourcent": 2039
+    },
+    {
+      "metal": "Palladium",
+      "g_par_carte": 0.201,
+      "tonnes_2024": 0.17,
+      "production_mondiale_2024_t": 217,
+      "part_production": 0.0007827899611410138,
+      "annee_1_pourcent": 2029
+    },
+    {
+      "metal": "Cobalt",
+      "g_par_carte": 0.016,
+      "tonnes_2024": 0.01,
+      "production_mondiale_2024_t": 290000,
+      "part_production": 4.7112567748965515e-08,
+      "annee_1_pourcent": 2050
+    },
+    {
+      "metal": "Zinc",
+      "g_par_carte": 1.178,
+      "tonnes_2024": 1.0,
+      "production_mondiale_2024_t": 12000000,
+      "part_production": 8.309262752479999e-08,
+      "annee_1_pourcent": 2049
+    }
+  ],
+  "construction": {
+    "cuivre_cartes_t_par_mw": 1.64,
+    "batiment_sur_cartes": 12.2,
+    "infra": {
+      "bas": {
+        "t_par_mw": 8,
+        "tonnes_2024": 8656,
+        "part_production": 0.00037636771459339136,
+        "annee_1_pourcent": 2032,
+        "annee_10_pourcent": 2038
+      },
+      "retenu": {
+        "t_par_mw": 20,
+        "tonnes_2024": 21641,
+        "part_production": 0.0009409192864834783,
+        "annee_1_pourcent": 2030,
+        "annee_10_pourcent": 2035
+      },
+      "haut": {
+        "t_par_mw": 40,
+        "tonnes_2024": 43282,
+        "part_production": 0.0018818385729669567,
+        "annee_1_pourcent": 2028,
+        "annee_10_pourcent": 2034
+      }
+    }
+  },
+  "reserves": {
+    "production_2025_t": 23000000.0,
+    "reserves_t": 980000000.0,
+    "annees_rythme_constant": 42.6,
+    "croissance_extraction_2000_2024": 0.024,
+    "croissance_reserves_2000_2025": 0.0432,
+    "extrait_2000_2024_sur_reserves_1999": 1.3,
+    "scenarios": [
+      {
+        "croissance_ia": "sans l'IA",
+        "taux": 0.0,
+        "reserves_figees": 30,
+        "avec_decouvertes": null,
+        "avec_decouvertes_8t": null,
+        "avec_decouvertes_40t": null
+      },
+      {
+        "croissance_ia": "+15 %/an",
+        "taux": 0.15,
+        "reserves_figees": 30,
+        "avec_decouvertes": 88,
+        "avec_decouvertes_8t": 97,
+        "avec_decouvertes_40t": 80
+      },
+      {
+        "croissance_ia": "+30 %/an",
+        "taux": 0.3,
+        "reserves_figees": 27,
+        "avec_decouvertes": 41,
+        "avec_decouvertes_8t": 45,
+        "avec_decouvertes_40t": 38
+      },
+      {
+        "croissance_ia": "+51%/an (rythme Epoch AI)",
+        "taux": 0.508,
+        "reserves_figees": 21,
+        "avec_decouvertes": 26,
+        "avec_decouvertes_8t": 28,
+        "avec_decouvertes_40t": 24
+      }
+    ]
+  }
+}

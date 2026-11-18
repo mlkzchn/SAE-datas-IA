@@ -56,3 +56,7 @@ Global (20 à 40 t) et le contrôle déduit de l'AIE (11 à 24 t). Toutes les so
 
 Premiers pré-traitements d'Epoch AI (Quentin) : `Data.py` (filtrage des colonnes), `Calcul.py` (statistiques
 descriptives), `graph.py` (nombre de supercalculateurs par pays).
+
+Analyse du cuivre : `cuivre.py` (rythme d'Epoch AI, métaux des puces, cuivre du bâtiment, années de réserves), à lancer
+depuis la racine avec `python code/cuivre.py`. Explication complète, relations et limites dans `ANALYSE_CUIVRE.md` ;
+figures dans `figures/cuivre_*.png`, chiffres dans `resultats/cuivre.json`.
