@@ -1,0 +1,495 @@
+{
+  "epoch": {
+    "supercalculateurs": 482,
+    "puces_2024": 846372,
+    "croissance_puces_2014_2024": 0.596,
+    "r2": 0.88,
+    "robustesse": {
+      "2012-2024": {
+        "croissance": 0.484,
+        "r2": 0.78
+      },
+      "2014-2024": {
+        "croissance": 0.596,
+        "r2": 0.88
+      },
+      "2016-2024": {
+        "croissance": 0.558,
+        "r2": 0.85
+      },
+      "2018-2024": {
+        "croissance": 0.596,
+        "r2": 0.95
+      },
+      "2020-2024": {
+        "croissance": 0.583,
+        "r2": 0.91
+      }
+    },
+    "controle_cumul_2016_2024": 0.433
+  },
+  "metaux": [
+    {
+      "element": "Pd",
+      "metal": "Palladium",
+      "g_par_carte": 0.2007,
+      "tonnes_puces_2024": 0.17,
+      "production_2024_t": 217.0,
+      "part_production_2024": 0.0007827899611410138,
+      "annee_1_pourcent": 2029,
+      "annee_10_pourcent": 2034,
+      "annee_100_pourcent": 2039,
+      "production_2025_t": 190.0,
+      "reserves_t": 76000.0,
+      "reserves_au_moins": true,
+      "annees_rythme_constant": 400,
+      "croissance_extraction": -0.029,
+      "annees_extraction": "2020-2024",
+      "croissance_reserves": NaN
+    },
+    {
+      "element": "Sn",
+      "metal": "Étain",
+      "g_par_carte": 20.2757,
+      "tonnes_puces_2024": 17.161,
+      "production_2024_t": 294000.0,
+      "part_production_2024": 5.83700907531796e-05,
+      "annee_1_pourcent": 2035,
+      "annee_10_pourcent": 2040,
+      "annee_100_pourcent": 2045,
+      "production_2025_t": 290000.0,
+      "reserves_t": 6000000.0,
+      "reserves_au_moins": true,
+      "annees_rythme_constant": 21,
+      "croissance_extraction": 0.0076,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": -0.0224
+    },
+    {
+      "element": "Cu",
+      "metal": "Cuivre",
+      "g_par_carte": 1377.4923,
+      "tonnes_puces_2024": 1165.871,
+      "production_2024_t": 23000000.0,
+      "part_production_2024": 5.069003964133387e-05,
+      "annee_1_pourcent": 2035,
+      "annee_10_pourcent": 2040,
+      "annee_100_pourcent": 2045,
+      "production_2025_t": 23000000.0,
+      "reserves_t": 980000000.0,
+      "reserves_au_moins": false,
+      "annees_rythme_constant": 43,
+      "croissance_extraction": 0.024,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": 0.0432
+    },
+    {
+      "element": "Ag",
+      "metal": "Argent",
+      "g_par_carte": 0.5534,
+      "tonnes_puces_2024": 0.468,
+      "production_2024_t": 25300.0,
+      "part_production_2024": 1.8512935620758893e-05,
+      "annee_1_pourcent": 2037,
+      "annee_10_pourcent": 2042,
+      "annee_100_pourcent": 2047,
+      "production_2025_t": 26000.0,
+      "reserves_t": 610000.0,
+      "reserves_au_moins": false,
+      "annees_rythme_constant": 23,
+      "croissance_extraction": 0.0162,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": 0.0385
+    },
+    {
+      "element": "Au",
+      "metal": "Or",
+      "g_par_carte": 0.0426,
+      "tonnes_puces_2024": 0.036,
+      "production_2024_t": 3280.0,
+      "part_production_2024": 1.098588275597561e-05,
+      "annee_1_pourcent": 2039,
+      "annee_10_pourcent": 2044,
+      "annee_100_pourcent": 2048,
+      "production_2025_t": 3300.0,
+      "reserves_t": 66000.0,
+      "reserves_au_moins": false,
+      "annees_rythme_constant": 20,
+      "croissance_extraction": 0.0145,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": 0.0116
+    },
+    {
+      "element": "Ni",
+      "metal": "Nickel",
+      "g_par_carte": 11.0622,
+      "tonnes_puces_2024": 9.363,
+      "production_2024_t": 3710000.0,
+      "part_production_2024": 2.523642015700593e-06,
+      "annee_1_pourcent": 2042,
+      "annee_10_pourcent": 2047,
+      "annee_100_pourcent": 2052,
+      "production_2025_t": 3900000.0,
+      "reserves_t": 140000000.0,
+      "reserves_au_moins": true,
+      "annees_rythme_constant": 36,
+      "croissance_extraction": 0.0425,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": 0.0373
+    },
+    {
+      "element": "Sb",
+      "metal": "Antimoine",
+      "g_par_carte": 0.085,
+      "tonnes_puces_2024": 0.072,
+      "production_2024_t": 119000.0,
+      "part_production_2024": 6.04834500887395e-07,
+      "annee_1_pourcent": 2045,
+      "annee_10_pourcent": 2050,
+      "annee_100_pourcent": 2055,
+      "production_2025_t": 110000.0,
+      "reserves_t": 2000000.0,
+      "reserves_au_moins": true,
+      "annees_rythme_constant": 18,
+      "croissance_extraction": -0.012,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": NaN
+    },
+    {
+      "element": "Pb",
+      "metal": "Plomb",
+      "g_par_carte": 0.6554,
+      "tonnes_puces_2024": 0.555,
+      "production_2024_t": 4600000.0,
+      "part_production_2024": 1.2058896663e-07,
+      "annee_1_pourcent": 2048,
+      "annee_10_pourcent": 2053,
+      "annee_100_pourcent": 2058,
+      "production_2025_t": 4500000.0,
+      "reserves_t": 95000000.0,
+      "reserves_au_moins": false,
+      "annees_rythme_constant": 21,
+      "croissance_extraction": 0.0184,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": 0.0173
+    },
+    {
+      "element": "Zn",
+      "metal": "Zinc",
+      "g_par_carte": 1.1781,
+      "tonnes_puces_2024": 0.997,
+      "production_2024_t": 11900000.0,
+      "part_production_2024": 8.379088489895797e-08,
+      "annee_1_pourcent": 2049,
+      "annee_10_pourcent": 2054,
+      "annee_100_pourcent": 2059,
+      "production_2025_t": 13000000.0,
+      "reserves_t": 240000000.0,
+      "reserves_au_moins": false,
+      "annees_rythme_constant": 18,
+      "croissance_extraction": 0.0161,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": 0.0085
+    },
+    {
+      "element": "Co",
+      "metal": "Cobalt",
+      "g_par_carte": 0.0161,
+      "tonnes_puces_2024": 0.014,
+      "production_2024_t": 302000.0,
+      "part_production_2024": 4.524054518940397e-08,
+      "annee_1_pourcent": 2050,
+      "annee_10_pourcent": 2055,
+      "annee_100_pourcent": 2060,
+      "production_2025_t": 310000.0,
+      "reserves_t": 12000000.0,
+      "reserves_au_moins": false,
+      "annees_rythme_constant": 39,
+      "croissance_extraction": 0.0702,
+      "annees_extraction": "2000-2024",
+      "croissance_reserves": 0.0264
+    }
+  ],
+  "modele": [
+    {
+      "metal": "Palladium",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 78.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 44.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 26.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Étain",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": 118.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 29.0,
+      "avec_decouvertes": 54.0
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 24.0,
+      "avec_decouvertes": 29.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 117.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 54.0
+    },
+    {
+      "metal": "Argent",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 29.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 59.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 34.0
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "sans GPU",
+      "taux_gpu": 0.0,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+15 %/an",
+      "taux_gpu": 0.15,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+30 %/an",
+      "taux_gpu": 0.3,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "+60%/an (rythme Epoch AI)",
+      "taux_gpu": 0.596,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    }
+  ]
+}
