@@ -95,24 +95,41 @@ def part_retiree(age, duree):
 
 
 def projeter(r_parc, duree, fin=2025 + 300):
-    """Ventes futures quand le parc en service grandit de r_parc par an.
-    ventes(t) = (parc(t) - parc(t-1)) + puces retirées en t ;  parc(t) = parc(t-1) x (1 + r_parc)."""
+    """Ventes futures quand le parc en service grandit de r_parc(t) l'année t.
+    ventes(t) = (parc(t) - parc(t-1)) + puces retirées en t ;  parc(t) = parc(t-1) x (1 + r_parc(t))."""
     s = dict(passe)
     parc = sum(x * (1 - sum(part_retiree(k, duree) for k in range(1, 2025 - a + 1))) for a, x in s.items())
     parc_2025 = parc
     for t in range(2026, fin + 1):
         retirees = sum(x * part_retiree(t - a, duree) for a, x in s.items() if 0 < t - a <= 40)
-        nouveau = parc * (1 + r_parc)
+        nouveau = parc * (1 + r_parc(t))
         s[t] = max(nouveau - parc + retirees, 0.0)
         parc = nouveau
     return s, parc_2025
 
 
-SCEN = {"parc stable (renouvellement seul)": 0.0, "+15 %/an": .15, "+30 %/an": .30,
-        f"+{r_puces:.0%}/an (rythme des supercalculateurs)": r_puces}
-proj = {(nom, L): projeter(r, L) for nom, r in SCEN.items() for L in DUREES}
-parc25 = {L: proj[(list(SCEN)[0], L)][1] for L in DUREES}
-plancher = {L: float(np.mean([proj[(list(SCEN)[0], L)][0][t] for t in range(2026, 2061)])) for L in DUREES}   # moyenne 2026-2060
+# Les cinq scénarios de croissance du parc de puces
+r_recent = float(ventes.loc[2025] / ventes.loc[2024] - 1)          # ventes 2024 -> 2025 (mesuré)
+TAU, TAUS = 5, [3, 5, 8]                                           # courbe en S : vitesse du ralentissement (ans)
+
+
+def courbe_s(tau):
+    """Croissance qui part du rythme historique et diminue chaque année : r(t) = r0 x exp(-(t - 2025) / tau)."""
+    return lambda t: r_puces * math.exp(-(t - 2025) / tau)
+
+
+SCEN = {"1. parc stable (renouvellement seul)": lambda t: 0.0,
+        "2. ralentissement fort (+15 %/an)": lambda t: .15,
+        f"3. rythme récent (+{r_recent:.0%}/an, ventes 2024-2025)": lambda t: r_recent,
+        f"4. rythme historique (+{r_puces:.0%}/an, supercalculateurs)": lambda t: r_puces,
+        f"5. courbe en S (+{r_puces:.0%}/an qui ralentit, tau = {TAU} ans)": courbe_s(TAU)}
+NOMS = list(SCEN)
+proj = {(nom, L): projeter(f, L) for nom, f in SCEN.items() for L in DUREES}
+proj_tau = {tau: projeter(courbe_s(tau), DUREE)[0] for tau in TAUS}
+res["scenarios"] = {"noms": NOMS, "rythme_recent": round(r_recent, 3), "rythme_historique": round(r_puces, 3), "tau_retenu": TAU,
+                    "taus_testes": TAUS, "croissance_courbe_s": {t: round(courbe_s(TAU)(t), 3) for t in (2026, 2030, 2035, 2040)}}
+parc25 = {L: proj[(NOMS[0], L)][1] for L in DUREES}
+plancher = {L: float(np.mean([proj[(NOMS[0], L)][0][t] for t in range(2026, 2061)])) for L in DUREES}   # moyenne 2026-2060
 res["parc"] = {"duree_de_vie_retenue": DUREE, "durees_testees": DUREES, "ecart_type": ECART_TYPE,
                "parc_fin_2025": {L: round(x) for L, x in parc25.items()},
                "ventes_moyennes_2026_2060_si_parc_stable": {L: round(x) for L, x in plancher.items()}}
@@ -154,7 +171,6 @@ def premiere_annee(serie, seuil):
     return next((t for t in sorted(serie) if serie[t] >= seuil), None)
 
 
-principal = proj[(list(SCEN)[-1], DUREE)][0]
 lignes = []
 for el, (nom, col, mat, det, nom_hist) in METAUX.items():
     grammes = float(comp.get(el, 0))
@@ -170,15 +186,18 @@ for el, (nom, col, mat, det, nom_hist) in METAUX.items():
         hc = hist[hist.minerai == nom_hist].sort_values("annee_donnees")
         h_res, _ = taux(pd.Series(hc.reserves.values, index=hc.annee_donnees.values))
     t24 = grammes * float(ventes.loc[2024]) / 1e6
-    part = {t: grammes * principal[t] / 1e6 / prod24 for t in principal if t >= 2024}
+    seuils = {}
+    for nom_s in NOMS:     # première année où la part atteint 1 %, 10 %, 100 % de la production de 2024
+        sp = proj[(nom_s, DUREE)][0]
+        part = {t: grammes * sp[t] / 1e6 / prod24 for t in sp if t >= 2024}
+        seuils[nom_s] = {f"{int(q * 100)} %": premiere_annee(part, q) for q in (.01, .10, 1.0)}
     lignes.append({
         "element": el, "metal": nom, "g_par_carte": round(grammes, 4),
         "tonnes_ventes_2024": round(t24, 2), "part_production_2024": t24 / prod24,
         "part_2024_intervalle_90": [grammes * ventes_tout.loc[2024, "Number of Units (5th percentile)"] / 1e6 / prod24,
                                     grammes * ventes_tout.loc[2024, "Number of Units (95th percentile)"] / 1e6 / prod24],
         "part_supercalculateurs_seuls_2024": grammes * float(clusters.loc[2024]) / 1e6 / prod24,
-        "annee_1_pourcent": premiere_annee(part, .01), "annee_10_pourcent": premiere_annee(part, .10),
-        "annee_100_pourcent": premiere_annee(part, 1.0),
+        "annees_seuils": seuils,
         "part_plancher_parc_stable": grammes * plancher[DUREE] / 1e6 / prod24,
         "production_2024_t": prod24, "production_2025_t": prod25, "reserves_t": reserves, "reserves_au_moins": au_moins,
         "annees_rythme_constant": round(reserves / prod25), "croissance_extraction": round(g_ext, 4),
@@ -186,7 +205,9 @@ for el, (nom, col, mat, det, nom_hist) in METAUX.items():
 m = pd.DataFrame(lignes).sort_values("part_production_2024", ascending=False)
 print("\n3. Parts de la production mondiale :")
 print(m[["metal", "g_par_carte", "tonnes_ventes_2024", "part_production_2024", "part_supercalculateurs_seuls_2024",
-         "annee_1_pourcent", "annee_10_pourcent", "annee_100_pourcent", "part_plancher_parc_stable"]].to_string(index=False))
+         "part_plancher_parc_stable"]].to_string(index=False))
+for nom_s in NOMS:
+    print("  ", nom_s, {r_.metal: r_.annees_seuils[nom_s] for _, r_ in m.head(4).iterrows()})
 
 # =====================================================================================
 # 4. Modèle d'épuisement : extraction du reste du monde + GPU, contre les réserves
@@ -228,8 +249,15 @@ tab_f.insert(0, "sans GPU", [sans[k][0] for k in tab_f.index])
 tab_d.insert(0, "sans GPU", [sans[k][1] for k in tab_d.index])
 print(f"\n4. Années avant épuisement (durée de vie {DUREE} ans) — réserves figées :\n", tab_f.to_string())
 print("Avec découvertes :\n", tab_d.to_string())
-sens = modele[modele.scenario == list(SCEN)[-1]].pivot(index="metal", columns="duree_de_vie", values="avec_decouvertes")
-print("Sensibilité à la durée de vie (rythme maximal, avec découvertes) :\n", sens.to_string())
+for nom_s in NOMS[1:]:
+    t_ = modele[modele.scenario == nom_s].pivot(index="metal", columns="duree_de_vie", values=["reserves_figees", "avec_decouvertes"])
+    print(f"Sensibilité à la durée de vie — {nom_s} :\n", t_.to_string())
+sens_tau = pd.DataFrame([{"metal": x.metal, "tau": tau, "reserves_figees": annees_epuisement(x, proj_tau[tau]),
+                          "avec_decouvertes": None if x.croissance_reserves is None else annees_epuisement(x, proj_tau[tau], x.croissance_reserves)}
+                         for _, x in m.iterrows() for tau in TAUS])
+print("Sensibilité de la courbe en S à tau (durée de vie 5 ans) :\n",
+      sens_tau.pivot(index="metal", columns="tau", values=["reserves_figees", "avec_decouvertes"]).to_string())
+res["sensibilite_tau"] = sens_tau.to_dict(orient="records")
 
 res["metaux"] = m.to_dict(orient="records")
 res["modele"] = modele.to_dict(orient="records")
@@ -238,7 +266,7 @@ res["sans_gpu"] = {k: {"reserves_figees": a, "avec_decouvertes": b} for k, (a, b
 # =====================================================================================
 # Figures
 # =====================================================================================
-COUL = ["#9aa4ad", "#8fb6f0", "#4f8ee6", "#1c4fa3"]
+COUL = ["#9aa4ad", "#8fb6f0", "#4f8ee6", "#1c4fa3", "#c27a2a"]
 
 # A. combien de puces : supercalculateurs et ventes
 fig, ax = plt.subplots(figsize=(8.5, 4))
@@ -278,29 +306,30 @@ ax.set(xscale="log", xlim=(1e-6, 10), xlabel="% de la production mondiale 2024 (
        title="Métaux des puces d'IA vendues en 2024")
 ax = axs[1]
 ans = np.arange(2024, 2046)
-for _, rr in m.head(6).iterrows():
-    l, = ax.plot(ans, [rr.g_par_carte * principal[t] / 1e6 / rr.production_2024_t * 100 for t in ans], lw=1.6, label=rr.metal)
-    stable = proj[(list(SCEN)[0], DUREE)][0]
-    ax.plot(ans, [rr.g_par_carte * stable[t] / 1e6 / rr.production_2024_t * 100 for t in ans], lw=1, ls=":", color=l.get_color())
+pdl, cu = m.set_index("metal").loc["Palladium"], m.set_index("metal").loc["Cuivre"]
+for nom_s, coul in zip(NOMS, COUL):
+    sp = proj[(nom_s, DUREE)][0]
+    ax.plot(ans, [pdl.g_par_carte * sp[t] / 1e6 / pdl.production_2024_t * 100 for t in ans], color=coul, lw=2, label=nom_s)
+    ax.plot(ans, [cu.g_par_carte * sp[t] / 1e6 / cu.production_2024_t * 100 for t in ans], color=coul, lw=1, ls=":")
 ax.axhline(100, color="black", lw=.8, ls="--"); ax.text(2024.5, 130, "toute la production mondiale de 2024", fontsize=8)
 ax.set(yscale="log", ylim=(1e-3, 1e3), xlabel="année", ylabel="% de la production mondiale de 2024",
-       title=f"Trait plein : parc +{r_puces:.0%}/an ; pointillé : parc stable (renouvellement seul)")
+       title="Palladium (trait plein) et cuivre (pointillé) selon les 5 scénarios")
 ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda val, _: f"{val:g} %"))
-ax.legend(fontsize=8, ncol=2)
+ax.legend(fontsize=7, loc="lower right")
 fig.tight_layout(); fig.savefig(F / "gpu_3_part_production.png"); plt.close(fig)
 
 # D. années avant épuisement
-noms_col = ["sans GPU"] + list(SCEN)
+noms_col = ["sans GPU"] + NOMS
 sans_decouv = set(m.loc[m.croissance_reserves.isna(), "metal"])
-ordre = tab_f[list(SCEN)[-1]].astype(float).sort_values(ascending=False).index
+ordre = tab_f[NOMS[3]].astype(float).sort_values(ascending=False).index
 yy = np.arange(len(ordre))
-fig, axs = plt.subplots(1, 2, figsize=(13.5, 5), sharey=True)
+fig, axs = plt.subplots(1, 2, figsize=(14, 6.5), sharey=True)
 for ax, tab, titre in [(axs[0], tab_f, "Réserves connues aujourd'hui"), (axs[1], tab_d, "Avec découvertes (tendance 2000-2025)")]:
     for k, (nom_s, coul) in enumerate(zip(noms_col, ["#d9dde1"] + COUL)):
         val = tab.loc[ordre, nom_s].astype(float).fillna(300)
         if tab is tab_d:
             val[np.array([mt in sans_decouv for mt in ordre])] = 0
-        ax.barh(yy + (k - 2) * .16, val.clip(upper=300), height=.16, color=coul, label=nom_s)
+        ax.barh(yy + (2.5 - k) * .13, val.clip(upper=300), height=.13, color=coul, label=nom_s)
     if tab is tab_d:
         for yi, mt in zip(yy, ordre):
             if mt in sans_decouv:

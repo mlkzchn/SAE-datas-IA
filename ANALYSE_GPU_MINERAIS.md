@@ -60,6 +60,7 @@ les ventes** et **le rythme dans les supercalculateurs** (10 ans de recul).
 | **Régression log-linéaire** : droite ajustée sur le logarithme d'une quantité en fonction de l'année ; la pente b donne la croissance annuelle `exp(b) − 1` | Supercalculateurs (puces), Our World in Data (extraction), anciennes éditions USGS (réserves) | Rythme des puces, croissance de l'extraction, croissance des réserves |
 | **Robustesse** : la même régression sur plusieurs périodes, et un contrôle sur les ventes | Supercalculateurs, ventes | Vérifier que le rythme ne dépend pas de la période |
 | **Modèle stock-flux** (parc de puces avec durée de vie) | Ventes, rythme, durée de vie | Le nombre de puces à produire chaque année, remplacements compris |
+| **Cinq scénarios de croissance du parc**, dont une **courbe en S** (croissance qui diminue chaque année) | Ventes, supercalculateurs | Une fourchette de résultats plutôt qu'un seul chiffre extrapolé |
 | **Calcul direct** (multiplication, division) | Falk × puces, puis USGS | Tonnes de métal, part de la production mondiale |
 | **Modèle de projection** (simulation année par année) | Tout ensemble | Années avant que l'extraction cumulée dépasse les réserves, selon le rythme et la durée de vie |
 
@@ -107,13 +108,28 @@ Dans tous les extraits : `import numpy as np, pandas as pd`, et les fichiers son
    La part d'une génération retirée à l'âge k est `F(k) − F(k − 1)`, où F est la fonction de répartition de la loi
    normale.
 3. **Parc fin 2025** = somme des ventes passées × part encore en service.
-4. **Projection** : le parc grandit de r par an (scénarios : 0, 15 %, 30 %, 60 %) et :
+4. **Projection** : le parc grandit de r(t) l'année t et :
    ```
+   parc(t)             = parc(t − 1) × (1 + r(t))
    puces à produire(t) = parc(t) − parc(t − 1)   +   puces retirées en t
                          (agrandissement)             (remplacement)
    ```
-5. Attendu : parc fin 2025 environ **21 millions** de puces (19 à 22 selon L) ; si le parc arrête de grandir, il faut
+5. **Les cinq scénarios** pour r(t) :
+
+   | Scénario | r(t) | D'où vient l'hypothèse |
+   | --- | --- | --- |
+   | 1. Parc stable | 0 | Cas limite : on ne fait que remplacer les puces usées |
+   | 2. Ralentissement fort | +15 %/an | Hypothèse : croissance d'un marché déjà installé |
+   | 3. Rythme récent | **+24 %/an** | **Mesuré** : ventes 2024 → 2025 (étape A) |
+   | 4. Rythme historique | **+60 %/an** | **Mesuré** : supercalculateurs 2014-2024 (étape B) ; borne haute « si rien ne change » |
+   | 5. Courbe en S | `0,60 × exp(−(t − 2025) / τ)`, τ = 5 ans (3 et 8 testés) | Hypothèse : la croissance part du rythme historique puis ralentit ; +49 % en 2026, +22 % en 2030, +8 % en 2035, +3 % en 2040 |
+
+6. Attendu : parc fin 2025 environ **21 millions** de puces (19 à 22 selon L) ; si le parc arrête de grandir, il faut
    quand même produire en moyenne **3,7 millions de puces par an** pour le renouveler (2,1 à 4,7 selon L).
+
+Remarque : dans les scénarios 1 à 3, les puces à produire baissent d'abord en 2026. Les puces à remplacer cette
+année-là sont celles installées vers 2021, peu nombreuses ; les grosses générations de 2024-2025 ne seront à remplacer
+que vers 2029-2030.
 
 ### Étape D : composition de l'A100 (`composition/composition_a100_total.csv`)
 
@@ -145,7 +161,7 @@ Dans tous les extraits : `import numpy as np, pandas as pd`, et les fichiers son
 
 ### Étape G : le modèle de projection (tout ensemble)
 
-Pour chaque métal, chaque rythme du parc r et chaque durée de vie L :
+Pour chaque métal, chaque scénario et chaque durée de vie L :
 
 ```python
 def annees_epuisement(P0, R0, g_ext, gpu, h_res=0.0):
@@ -182,7 +198,7 @@ Rythme des supercalculateurs (puces par an) :
 | 2020-2024 | +58 % | 0,91 |
 
 Contrôles sur les ventes : +84 %/an pour NVIDIA seule (2022-2025), mais seulement **+24 % entre 2024 et 2025** : le
-rythme ralentit peut-être déjà, d'où l'intérêt des scénarios à +15 % et +30 %.
+rythme ralentit peut-être déjà. C'est pourquoi on ne garde pas un seul rythme, mais cinq scénarios (étape C).
 
 ### 5.2 Le parc et le renouvellement
 
@@ -196,26 +212,50 @@ rythme ralentit peut-être déjà, d'où l'intérêt des scénarios à +15 % et 
 s'usent, soit près de la moitié des ventes de 2024. Le renouvellement crée un **plancher** de demande en métaux.
 
 Tant que le parc grandit vite, le remplacement pèse peu par rapport à l'agrandissement : c'est pourquoi la durée de vie
-change peu les résultats à +60 %/an (tableau 5.4).
+change peu les résultats (section 5.5).
 
-### 5.3 Part de la production mondiale
+### 5.3 Les puces à produire selon les cinq scénarios
 
-| Métal | Tonnes (ventes 2024) | Part 2024 (intervalle) | Supercalculateurs seuls | Parc stable (plancher) | 1 % vers | 10 % vers | 100 % vers |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **Palladium** | 1,55 | **0,72 %** (0,53 à 0,97) | 0,08 % | 0,34 % | **2026** | **2031** | **2036** |
-| Étain | 157 | 0,053 % | 0,006 % | 0,025 % | 2032 | 2036 | 2041 |
-| Cuivre | 10 653 | 0,046 % | 0,005 % | 0,022 % | 2032 | 2037 | 2042 |
-| Argent | 4,3 | 0,017 % | 0,002 % | 0,008 % | 2034 | 2039 | 2044 |
-| Or | 0,33 | 0,010 % | 0,001 % | 0,005 % | 2035 | 2040 | 2045 |
-| Nickel | 86 | 0,002 % | 0,0003 % | 0,001 % | 2038 | 2043 | 2048 |
-| Antimoine | 0,66 | 0,0006 % | < 0,0001 % | 0,0003 % | 2041 | 2046 | 2051 |
-| Plomb | 5,1 | 0,0001 % | < 0,0001 % | < 0,0001 % | 2045 | 2050 | 2055 |
-| Zinc | 9,1 | < 0,0001 % | < 0,0001 % | < 0,0001 % | 2046 | 2050 | 2055 |
-| Cobalt | 0,12 | < 0,0001 % | < 0,0001 % | < 0,0001 % | 2047 | 2052 | 2057 |
+| Scénario | Puces à produire en 2030 | en 2040 | Ce qui se passe |
+| --- | --- | --- | --- |
+| 1. Parc stable | 5,0 M | 3,7 M | On ne fait que remplacer : plancher constant |
+| 2. Ralentissement fort (+15 %/an) | 11 M | 43 M | Croissance lente mais continue |
+| 3. Rythme récent (+24 %/an) | 18 M | 150 M | ×16 en 15 ans |
+| 4. Rythme historique (+60 %/an) | 91 M | environ 9,7 milliards | Explose : impossible à tenir, c'est une borne haute |
+| 5. Courbe en S (τ = 5 ans) | 24 M | 39 M | Se stabilise vers **42 M par an** (le parc a été multiplié par environ 11) |
 
-Les années « 1 %, 10 %, 100 % » supposent un parc qui grandit de 60 % par an avec une durée de vie de 5 ans.
+Courbe en S selon τ : plateau d'environ **15 M** de puces par an si la croissance ralentit vite (τ = 3 ans), **42 M**
+pour τ = 5 ans, **environ 200 M** si elle ralentit lentement (τ = 8 ans).
 
-### 5.4 Années avant épuisement
+### 5.4 Part de la production mondiale
+
+| Métal | Tonnes (ventes 2024) | Part 2024 (intervalle) | Supercalculateurs seuls | Parc stable (plancher) |
+| --- | --- | --- | --- | --- |
+| **Palladium** | 1,55 | **0,72 %** (0,53 à 0,97) | 0,08 % | 0,34 % |
+| Étain | 157 | 0,053 % | 0,006 % | 0,025 % |
+| Cuivre | 10 653 | 0,046 % | 0,005 % | 0,022 % |
+| Argent | 4,3 | 0,017 % | 0,002 % | 0,008 % |
+| Or | 0,33 | 0,010 % | 0,001 % | 0,005 % |
+| Nickel | 86 | 0,002 % | 0,0003 % | 0,001 % |
+| Antimoine | 0,66 | 0,0006 % | < 0,0001 % | 0,0003 % |
+| Plomb | 5,1 | 0,0001 % | < 0,0001 % | < 0,0001 % |
+| Zinc | 9,1 | < 0,0001 % | < 0,0001 % | < 0,0001 % |
+| Cobalt | 0,12 | < 0,0001 % | < 0,0001 % | < 0,0001 % |
+
+**Année où la part des GPU atteindrait 1 %, 10 % ou 100 % de la production de 2024** (durée de vie 5 ans) :
+
+| Scénario | Palladium (1 % / 10 % / 100 %) | Cuivre (1 % / 10 % / 100 %) |
+| --- | --- | --- |
+| 1. Parc stable | jamais | jamais |
+| 2. +15 %/an | 2030 / 2047 / 2064 | 2050 / 2067 / 2083 |
+| 3. +24 %/an | 2029 / 2039 / 2050 | 2041 / 2052 / 2062 |
+| 4. +60 %/an | 2026 / 2031 / 2036 | 2032 / 2037 / 2042 |
+| 5. Courbe en S | 2026 / jamais / jamais | jamais |
+
+Avec la courbe en S (τ = 5 ans), la part des GPU se stabilise autour de **3,6 % du palladium** et **0,23 % du cuivre**
+de 2024 (τ = 3 ans : 1,4 % et 0,09 % ; τ = 8 ans : 11,5 % et 0,75 % en 2040, et encore en hausse).
+
+### 5.5 Années avant épuisement
 
 Production, réserves et tendances utilisées :
 
@@ -232,54 +272,58 @@ Production, réserves et tendances utilisées :
 | Zinc | 240 000 000 | 18 | +1,6 %/an | +0,9 %/an |
 | Cobalt | 12 000 000 | 39 | +7,0 %/an | +2,6 %/an |
 
-**Réserves connues aujourd'hui** (durée de vie 5 ans) :
+**Réserves connues aujourd'hui** (durée de vie 5 ans, années avant épuisement) :
 
-| Métal | Sans GPU | Parc stable | Parc +15 %/an | Parc +30 %/an | Parc +60 %/an |
-| --- | --- | --- | --- | --- | --- |
-| **Palladium** | plus de 300 | plus de 300 | 65 | 36 | **21** |
-| **Cuivre** | 30 | 30 | 30 | 28 | **21** |
-| Nickel | 22 | 22 | 22 | 22 | 22 |
-| Antimoine | 21 | 21 | 21 | 21 | 21 |
-| Argent | 20 | 20 | 20 | 20 | 19 |
-| Étain | 20 | 20 | 20 | 19 | 17 |
-| Cobalt | 19 | 19 | 19 | 19 | 19 |
-| Or | 18 | 18 | 18 | 18 | 17 |
-| Plomb | 18 | 18 | 18 | 18 | 18 |
-| Zinc | 17 | 17 | 17 | 17 | 17 |
+| Métal | Sans GPU | 1. Parc stable | 2. +15 %/an | 3. +24 %/an | 4. +60 %/an | 5. Courbe en S |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Palladium** | plus de 300 | plus de 300 | 65 | **44** | **21** | plus de 300 |
+| **Cuivre** | 30 | 30 | 30 | 29 | **21** | 30 |
+| Étain | 20 | 20 | 20 | 20 | 17 | 20 |
+| Argent | 20 | 20 | 20 | 20 | 19 | 20 |
+| Or | 18 | 18 | 18 | 18 | 17 | 18 |
+| Nickel | 22 | 22 | 22 | 22 | 22 | 22 |
+| Antimoine | 21 | 21 | 21 | 21 | 21 | 21 |
+| Cobalt | 19 | 19 | 19 | 19 | 19 | 19 |
+| Plomb | 18 | 18 | 18 | 18 | 18 | 18 |
+| Zinc | 17 | 17 | 17 | 17 | 17 | 17 |
 
 **Avec découvertes** (durée de vie 5 ans) :
 
-| Métal | Sans GPU | Parc stable | Parc +15 %/an | Parc +30 %/an | Parc +60 %/an |
-| --- | --- | --- | --- | --- | --- |
-| **Cuivre** | plus de 300 | plus de 300 | 99 | 45 | **24** |
-| **Argent** | plus de 300 | plus de 300 | 98 | 44 | **24** |
-| **Nickel** | 83 | 83 | 81 | 51 | **29** |
-| Cobalt | 27 | 27 | 27 | 27 | 27 |
-| Plomb | 26 | 26 | 26 | 26 | 26 |
-| Or | 22 | 22 | 22 | 22 | 20 |
-| Zinc | 19 | 19 | 19 | 19 | 19 |
-| Étain | 15 | 15 | 15 | 15 | 14 |
-| Palladium, antimoine | pas de donnée sur l'évolution des réserves | | | | |
+| Métal | Sans GPU | 1. Parc stable | 2. +15 %/an | 3. +24 %/an | 4. +60 %/an | 5. Courbe en S |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Cuivre** | plus de 300 | plus de 300 | 99 | **57** | **24** | plus de 300 |
+| **Argent** | plus de 300 | plus de 300 | 98 | **56** | **24** | plus de 300 |
+| **Nickel** | 83 | 83 | 81 | **62** | **29** | 83 |
+| Cobalt | 27 | 27 | 27 | 27 | 27 | 27 |
+| Plomb | 26 | 26 | 26 | 26 | 26 | 26 |
+| Or | 22 | 22 | 22 | 22 | 20 | 22 |
+| Zinc | 19 | 19 | 19 | 19 | 19 | 19 |
+| Étain | 15 | 15 | 15 | 15 | 14 | 15 |
+| Palladium, antimoine | pas de donnée sur l'évolution des réserves | | | | | |
 
-**Sensibilité à la durée de vie** : à +60 %/an, les résultats sont identiques pour 3, 5 et 9 ans (cuivre 24 ans,
-palladium 21 ans). À +15 %/an, l'écart est de quelques années (cuivre 97 à 102 ans, palladium 64 à 67 ans).
+**Sensibilité** :
+- **Durée de vie** (3, 5, 9 ans) : à +60 %/an, résultats identiques ; à +24 %/an, un an d'écart (cuivre 56 à 58 ans,
+  palladium 43 à 45) ; à +15 %/an, quelques années (cuivre 97 à 102, palladium 64 à 67).
+- **Vitesse de la courbe en S** (τ = 3, 5, 8 ans) : aucun métal ne s'épuise plus vite qu'aujourd'hui sans GPU, même
+  avec τ = 8 ans.
 
 ## 6. Ce qu'on peut en conclure
 
 - **En comptant toutes les puces vendues**, les GPU demandent déjà **0,7 % du palladium** extrait dans le monde (2024),
-  et environ 0,05 % du cuivre et de l'étain. C'est 9 fois plus que les seuls supercalculateurs recensés.
+  et environ 0,05 % du cuivre et de l'étain : 9 fois plus que les seuls supercalculateurs recensés.
 - **Le renouvellement crée un plancher** : même si le parc arrête de grandir, il faut produire environ 3,7 millions de
   puces par an pour remplacer les puces usées (0,34 % du palladium mondial).
-- **Le problème reste le rythme** : si le parc grandit de 60 % par an, les GPU prendraient 1 % du palladium mondial dès
-  2026, 10 % vers 2031, et 1 % du cuivre et de l'étain vers 2032.
-- **Les métaux les plus touchés** :
-  - **palladium** : plus de 300 ans de réserves sans les GPU, environ **21 ans** au rythme actuel ;
-  - **cuivre** et **argent** (avec découvertes) : plus de 300 ans sans les GPU, environ **24 ans** au rythme actuel ;
-  - **nickel** : 83 ans sans les GPU, environ **29 ans** au rythme actuel.
-- **Pour les autres métaux** (zinc, plomb, or, étain, cobalt), les GPU ne changent presque rien : leurs réserves sont
-  déjà tendues pour d'autres raisons (15 à 27 ans).
-- **Si la croissance ralentit**, l'effet diminue vite : à +15 %/an, le cuivre et l'argent tiennent encore environ 100 ans.
-- **+60 % par an ne peut pas durer** : les ventes n'ont augmenté que de 24 % entre 2024 et 2025.
+- **Tout dépend du rythme**, d'où la fourchette des cinq scénarios :
+  - **si la croissance ralentit et sature** (courbe en S), les GPU prennent durablement quelques pour cent du
+    palladium (environ 3,6 %) mais **ne raccourcissent pas les réserves** ;
+  - **au rythme récent** (+24 %/an), le palladium tomberait de plus de 300 ans à **44 ans**, le cuivre et l'argent
+    (avec découvertes) de plus de 300 ans à **environ 57 ans**, le nickel de 83 à **62 ans** ;
+  - **au rythme historique** (+60 %/an), à **environ 20 à 30 ans** pour ces quatre métaux. Ce scénario est une borne
+    haute : il demanderait toute la production mondiale de palladium vers 2036.
+- **Les métaux les plus sensibles aux GPU** sont le **palladium**, le **cuivre**, l'**argent** et le **nickel**. Pour
+  les autres (zinc, plomb, or, étain, cobalt), les GPU ne changent presque rien : leurs réserves sont déjà tendues
+  pour d'autres raisons (15 à 27 ans).
+- **La vraie question n'est donc pas la quantité d'aujourd'hui, mais jusqu'où la croissance des puces va aller.**
 
 ## 7. Limites
 
@@ -288,8 +332,11 @@ palladium 21 ans). À +15 %/an, l'écart est de quelques années (cuivre 97 à 1
 - **Seule la carte est comptée** : pas le serveur autour (carte mère, alimentation, châssis, réseau).
 - **Métaux propres aux puces absents** : le gallium, le germanium et l'indium ne sont pas dans la mesure de Falk et al.
 - **Le cuivre de la carte est surtout dans le radiateur**, pas dans la puce elle-même.
-- **Ventes** : estimations d'Epoch AI (intervalle à 90 % d'environ ×2) ; ce sont des puces livrées, pas forcément déjà
-  installées ; les années avant 2022 sont reconstituées avec le rythme des supercalculateurs.
+- **Ventes** : estimations d'Epoch AI (intervalle à 90 % d'environ ×2), pour les principaux fabricants seulement
+  (NVIDIA, Google, Amazon, AMD, Huawei) ; ce sont des puces livrées, pas forcément installées ; avant 2022, les ventes
+  sont reconstituées avec le rythme des supercalculateurs.
+- **Scénarios** : les scénarios 3 et 4 viennent des données ; les scénarios 2 et 5 (y compris τ) sont des hypothèses,
+  testées sur plusieurs valeurs.
 - **Durée de vie** : hypothèse d'Epoch AI (5 ans), testée de 3 à 9 ans.
 - **Palladium** : réserves de tous les platinoïdes (borne haute, donc résultat optimiste) ; production connue seulement
   sur 2020-2024.
@@ -302,13 +349,12 @@ palladium 21 ans). À +15 %/an, l'écart est de quelques années (cuivre 97 à 1
 | Fichier | Contenu |
 | --- | --- |
 | `figures/gpu_1_rythme_puces.png` | Puces des supercalculateurs et puces vendues par an (échelle log), avec la tendance |
-| `figures/gpu_2_ventes_projetees.png` | Puces à produire selon le rythme du parc, renouvellement compris (bande : durée de vie 3 à 9 ans) |
-| `figures/gpu_3_part_production.png` | Part de la production mondiale 2024, et projection (parc +60 %/an et parc stable) |
-| `figures/gpu_4_epuisement.png` | Années avant épuisement de chaque métal selon le rythme du parc, sans et avec découvertes |
+| `figures/gpu_2_ventes_projetees.png` | Puces à produire selon les 5 scénarios, renouvellement compris (bande : durée de vie 3 à 9 ans) |
+| `figures/gpu_3_part_production.png` | Part de la production mondiale 2024 par métal, et projection du palladium et du cuivre selon les 5 scénarios |
+| `figures/gpu_4_epuisement.png` | Années avant épuisement de chaque métal selon les 5 scénarios, sans et avec découvertes |
 
 ## Pour aller plus loin (séance 4)
 
 - **Valider le modèle sur le passé** : apprendre la croissance de l'extraction sur 1980-2004, prédire 2005-2024 et
   comparer à la réalité (Our World in Data).
-- **Scénario de ralentissement** : une croissance du parc qui baisse chaque année (courbe en S) au lieu d'un taux
-  constant.
+- **Puces plus lourdes** : ajuster les métaux par puce selon la puissance des puces récentes (test de sensibilité).

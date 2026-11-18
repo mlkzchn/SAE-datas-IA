@@ -66,6 +66,29 @@
     "controle_croissance_nvidia_2022_2025": 0.843,
     "controle_ventes_2024_2025": 0.239
   },
+  "scenarios": {
+    "noms": [
+      "1. parc stable (renouvellement seul)",
+      "2. ralentissement fort (+15 %/an)",
+      "3. rythme récent (+24%/an, ventes 2024-2025)",
+      "4. rythme historique (+60%/an, supercalculateurs)",
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)"
+    ],
+    "rythme_recent": 0.239,
+    "rythme_historique": 0.596,
+    "tau_retenu": 5,
+    "taus_testes": [
+      3,
+      5,
+      8
+    ],
+    "croissance_courbe_s": {
+      "2026": 0.488,
+      "2030": 0.219,
+      "2035": 0.081,
+      "2040": 0.03
+    }
+  },
   "parc": {
     "duree_de_vie_retenue": 5,
     "durees_testees": [
@@ -85,6 +108,188 @@
       "9": 2085440
     }
   },
+  "sensibilite_tau": [
+    {
+      "metal": "Palladium",
+      "tau": 3,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "tau": 5,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "tau": 8,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Étain",
+      "tau": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "tau": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "tau": 8,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Cuivre",
+      "tau": 3,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Cuivre",
+      "tau": 5,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Cuivre",
+      "tau": 8,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "tau": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "tau": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "tau": 8,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Or",
+      "tau": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "tau": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "tau": 8,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Nickel",
+      "tau": 3,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "tau": 5,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "tau": 8,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Antimoine",
+      "tau": 3,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "tau": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "tau": 8,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Plomb",
+      "tau": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "tau": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "tau": 8,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Zinc",
+      "tau": 3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "tau": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "tau": 8,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Cobalt",
+      "tau": 3,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "tau": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "tau": 8,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    }
+  ],
   "metaux": [
     {
       "element": "Pd",
@@ -97,9 +302,33 @@
         0.00967538942966636
       ],
       "part_supercalculateurs_seuls_2024": 0.0007827899611410138,
-      "annee_1_pourcent": 2026,
-      "annee_10_pourcent": 2031,
-      "annee_100_pourcent": 2036,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2030,
+          "10 %": 2047,
+          "100 %": 2064
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2029,
+          "10 %": 2039,
+          "100 %": 2050
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2026,
+          "10 %": 2031,
+          "100 %": 2036
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": 2026,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 0.0034152100997690833,
       "production_2024_t": 217.0,
       "production_2025_t": 190.0,
@@ -120,9 +349,33 @@
         0.0007214621892426695
       ],
       "part_supercalculateurs_seuls_2024": 5.83700907531796e-05,
-      "annee_1_pourcent": 2032,
-      "annee_10_pourcent": 2036,
-      "annee_100_pourcent": 2041,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2049,
+          "10 %": 2066,
+          "100 %": 2082
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2040,
+          "10 %": 2051,
+          "100 %": 2062
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2032,
+          "10 %": 2036,
+          "100 %": 2041
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 0.0002546610628145067,
       "production_2024_t": 294000.0,
       "production_2025_t": 290000.0,
@@ -143,9 +396,33 @@
         0.0006265357223286878
       ],
       "part_supercalculateurs_seuls_2024": 5.069003964133387e-05,
-      "annee_1_pourcent": 2032,
-      "annee_10_pourcent": 2037,
-      "annee_100_pourcent": 2042,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2050,
+          "10 %": 2067,
+          "100 %": 2083
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2041,
+          "10 %": 2052,
+          "100 %": 2062
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2032,
+          "10 %": 2037,
+          "100 %": 2042
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 0.00022115400546072266,
       "production_2024_t": 23000000.0,
       "production_2025_t": 23000000.0,
@@ -166,9 +443,33 @@
         0.00022882237957688538
       ],
       "part_supercalculateurs_seuls_2024": 1.8512935620758893e-05,
-      "annee_1_pourcent": 2034,
-      "annee_10_pourcent": 2039,
-      "annee_100_pourcent": 2044,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2057,
+          "10 %": 2074,
+          "100 %": 2090
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2046,
+          "10 %": 2056,
+          "100 %": 2067
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2034,
+          "10 %": 2039,
+          "100 %": 2044
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 8.076951397822153e-05,
       "production_2024_t": 25300.0,
       "production_2025_t": 26000.0,
@@ -189,9 +490,33 @@
         0.00013578699161878051
       ],
       "part_supercalculateurs_seuls_2024": 1.098588275597561e-05,
-      "annee_1_pourcent": 2035,
-      "annee_10_pourcent": 2040,
-      "annee_100_pourcent": 2045,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2061,
+          "10 %": 2078,
+          "100 %": 2094
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2048,
+          "10 %": 2059,
+          "100 %": 2070
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2035,
+          "10 %": 2040,
+          "100 %": 2045
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 4.7929967942356036e-05,
       "production_2024_t": 3280.0,
       "production_2025_t": 3300.0,
@@ -212,9 +537,33 @@
         3.119255546836636e-05
       ],
       "part_supercalculateurs_seuls_2024": 2.523642015700593e-06,
-      "annee_1_pourcent": 2038,
-      "annee_10_pourcent": 2043,
-      "annee_100_pourcent": 2048,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2072,
+          "10 %": 2088,
+          "100 %": 2105
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2055,
+          "10 %": 2066,
+          "100 %": 2076
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2038,
+          "10 %": 2043,
+          "100 %": 2048
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 1.1010319661814962e-05,
       "production_2024_t": 3710000.0,
       "production_2025_t": 3900000.0,
@@ -235,9 +584,33 @@
         7.475835954836975e-06
       ],
       "part_supercalculateurs_seuls_2024": 6.04834500887395e-07,
-      "annee_1_pourcent": 2041,
-      "annee_10_pourcent": 2046,
-      "annee_100_pourcent": 2051,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2082,
+          "10 %": 2098,
+          "100 %": 2115
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2062,
+          "10 %": 2072,
+          "100 %": 2083
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2041,
+          "10 %": 2046,
+          "100 %": 2051
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 2.638813728664201e-06,
       "production_2024_t": 119000.0,
       "production_2025_t": 110000.0,
@@ -258,9 +631,33 @@
         1.4904958813799999e-06
       ],
       "part_supercalculateurs_seuls_2024": 1.2058896663e-07,
-      "annee_1_pourcent": 2045,
-      "annee_10_pourcent": 2050,
-      "annee_100_pourcent": 2055,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2094,
+          "10 %": 2110,
+          "100 %": 2126
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2069,
+          "10 %": 2080,
+          "100 %": 2091
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2045,
+          "10 %": 2050,
+          "100 %": 2055
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 5.261138711528567e-07,
       "production_2024_t": 4600000.0,
       "production_2025_t": 4500000.0,
@@ -281,9 +678,33 @@
         1.03566663127879e-06
       ],
       "part_supercalculateurs_seuls_2024": 8.379088489895797e-08,
-      "annee_1_pourcent": 2046,
-      "annee_10_pourcent": 2050,
-      "annee_100_pourcent": 2055,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2096,
+          "10 %": 2113,
+          "100 %": 2129
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2071,
+          "10 %": 2082,
+          "100 %": 2092
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2046,
+          "10 %": 2050,
+          "100 %": 2055
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 3.655686590032289e-07,
       "production_2024_t": 11900000.0,
       "production_2025_t": 13000000.0,
@@ -304,9 +725,33 @@
         5.59179236381457e-07
       ],
       "part_supercalculateurs_seuls_2024": 4.524054518940397e-08,
-      "annee_1_pourcent": 2047,
-      "annee_10_pourcent": 2052,
-      "annee_100_pourcent": 2057,
+      "annees_seuils": {
+        "1. parc stable (renouvellement seul)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        },
+        "2. ralentissement fort (+15 %/an)": {
+          "1 %": 2101,
+          "10 %": 2117,
+          "100 %": 2133
+        },
+        "3. rythme récent (+24%/an, ventes 2024-2025)": {
+          "1 %": 2074,
+          "10 %": 2084,
+          "100 %": 2095
+        },
+        "4. rythme historique (+60%/an, supercalculateurs)": {
+          "1 %": 2047,
+          "10 %": 2052,
+          "100 %": 2057
+        },
+        "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": {
+          "1 %": null,
+          "10 %": null,
+          "100 %": null
+        }
+      },
       "part_plancher_parc_stable": 1.9737857473887425e-07,
       "production_2024_t": 302000.0,
       "production_2025_t": 310000.0,
@@ -320,840 +765,1050 @@
   "modele": [
     {
       "metal": "Palladium",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": NaN,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": NaN,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": NaN,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 64.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 65.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 67.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 36.0,
+      "reserves_figees": 43.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 36.0,
+      "reserves_figees": 44.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 37.0,
+      "reserves_figees": 45.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Palladium",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
+      "metal": "Palladium",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "reserves_figees": NaN,
+      "avec_decouvertes": NaN
+    },
+    {
       "metal": "Étain",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 19.0,
+      "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 19.0,
+      "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 19.0,
+      "reserves_figees": 20.0,
       "avec_decouvertes": 15.0
     },
     {
       "metal": "Étain",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 17.0,
       "avec_decouvertes": 14.0
     },
     {
       "metal": "Étain",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 17.0,
       "avec_decouvertes": 14.0
     },
     {
       "metal": "Étain",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 14.0
     },
     {
+      "metal": "Étain",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
+      "metal": "Étain",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": 15.0
+    },
+    {
       "metal": "Cuivre",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 30.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Cuivre",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 30.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Cuivre",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 30.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Cuivre",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 30.0,
       "avec_decouvertes": 97.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 30.0,
       "avec_decouvertes": 99.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 30.0,
       "avec_decouvertes": 102.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 28.0,
-      "avec_decouvertes": 44.0
+      "reserves_figees": 29.0,
+      "avec_decouvertes": 56.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 28.0,
-      "avec_decouvertes": 45.0
+      "reserves_figees": 29.0,
+      "avec_decouvertes": 57.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 29.0,
-      "avec_decouvertes": 46.0
+      "avec_decouvertes": 58.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 20.0,
       "avec_decouvertes": 24.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 21.0,
       "avec_decouvertes": 24.0
     },
     {
       "metal": "Cuivre",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": 24.0
     },
     {
+      "metal": "Cuivre",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "reserves_figees": 30.0,
+      "avec_decouvertes": NaN
+    },
+    {
       "metal": "Argent",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 20.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Argent",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 20.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Argent",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 20.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Argent",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 20.0,
       "avec_decouvertes": 96.0
     },
     {
       "metal": "Argent",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 20.0,
       "avec_decouvertes": 98.0
     },
     {
       "metal": "Argent",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 20.0,
       "avec_decouvertes": 101.0
     },
     {
       "metal": "Argent",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
       "reserves_figees": 20.0,
-      "avec_decouvertes": 44.0
+      "avec_decouvertes": 55.0
     },
     {
       "metal": "Argent",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
       "reserves_figees": 20.0,
-      "avec_decouvertes": 44.0
+      "avec_decouvertes": 56.0
     },
     {
       "metal": "Argent",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 20.0,
-      "avec_decouvertes": 45.0
+      "avec_decouvertes": 57.0
     },
     {
       "metal": "Argent",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 19.0,
       "avec_decouvertes": 24.0
     },
     {
       "metal": "Argent",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 19.0,
       "avec_decouvertes": 24.0
     },
     {
       "metal": "Argent",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 24.0
     },
     {
+      "metal": "Argent",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Argent",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "reserves_figees": 20.0,
+      "avec_decouvertes": NaN
+    },
+    {
       "metal": "Or",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 22.0
     },
     {
       "metal": "Or",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 17.0,
       "avec_decouvertes": 20.0
     },
     {
       "metal": "Or",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 17.0,
       "avec_decouvertes": 20.0
     },
     {
       "metal": "Or",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 20.0
     },
     {
+      "metal": "Or",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
+      "metal": "Or",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 22.0
+    },
+    {
       "metal": "Nickel",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 22.0,
       "avec_decouvertes": 83.0
     },
     {
       "metal": "Nickel",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 22.0,
       "avec_decouvertes": 83.0
     },
     {
       "metal": "Nickel",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 22.0,
       "avec_decouvertes": 83.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 22.0,
       "avec_decouvertes": 81.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 22.0,
       "avec_decouvertes": 81.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 22.0,
       "avec_decouvertes": 82.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
       "reserves_figees": 22.0,
-      "avec_decouvertes": 51.0
+      "avec_decouvertes": 61.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
       "reserves_figees": 22.0,
-      "avec_decouvertes": 51.0
+      "avec_decouvertes": 62.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 22.0,
-      "avec_decouvertes": 52.0
+      "avec_decouvertes": 63.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 22.0,
       "avec_decouvertes": 29.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 22.0,
       "avec_decouvertes": 29.0
     },
     {
       "metal": "Nickel",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
       "reserves_figees": 22.0,
       "avec_decouvertes": 29.0
     },
     {
+      "metal": "Nickel",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
+      "metal": "Nickel",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "reserves_figees": 22.0,
+      "avec_decouvertes": 83.0
+    },
+    {
       "metal": "Antimoine",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Antimoine",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 21.0,
+      "avec_decouvertes": NaN
+    },
+    {
+      "metal": "Antimoine",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
       "reserves_figees": 21.0,
       "avec_decouvertes": NaN
     },
     {
       "metal": "Plomb",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Plomb",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 18.0,
+      "avec_decouvertes": 26.0
+    },
+    {
+      "metal": "Plomb",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
       "reserves_figees": 18.0,
       "avec_decouvertes": 26.0
     },
     {
       "metal": "Zinc",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Zinc",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 17.0,
+      "avec_decouvertes": 19.0
+    },
+    {
+      "metal": "Zinc",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
       "reserves_figees": 17.0,
       "avec_decouvertes": 19.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "parc stable (renouvellement seul)",
+      "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+15 %/an",
+      "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+30 %/an",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
     },
     {
       "metal": "Cobalt",
-      "scenario": "+60%/an (rythme des supercalculateurs)",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 9,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "reserves_figees": 19.0,
+      "avec_decouvertes": 27.0
+    },
+    {
+      "metal": "Cobalt",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
       "reserves_figees": 19.0,
       "avec_decouvertes": 27.0
