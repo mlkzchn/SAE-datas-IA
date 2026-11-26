@@ -309,6 +309,69 @@ res["modele"] = modele.to_dict(orient="records")
 res["sans_gpu"] = sans
 
 # =====================================================================================
+# 4 bis. Validation sur le passé : la même méthode, appliquée comme si on était en 2004 ou en 2009
+# =====================================================================================
+
+
+def serie_extraction(el):
+    """Extraction mondiale annuelle (t) : Our World in Data ; platinoïdes : éditions USGS interpolées (1999-2024)."""
+    nom, col, _, _, nom_hist = METAUX[el]
+    if el != "Pd":
+        return monde[col].dropna().astype(float)
+    hc = hist[hist.minerai == nom_hist]
+    return pd.Series(hc.production.values.astype(float), index=hc.annee_donnees.values).reindex(range(1999, 2025)).interpolate()
+
+
+def prolonger(s, debut, fin, jusqua):
+    """Comme le modèle : croissance par régression log-linéaire sur [debut, fin], appliquée au niveau de l'année fin."""
+    g, _ = taux(s.loc[debut:fin])
+    return {t: s.loc[fin] * (1 + g) ** (t - fin) for t in range(fin + 1, jusqua + 1)}
+
+
+# Test 1 : en 2004, tendance 1980-2004 ; extraction cumulée 2005-2024 prédite contre réelle (naïf : niveau 2004 constant)
+val_ext = []
+for el, (nom, *_) in METAUX.items():
+    if el == "Pd":    # pas d'extraction de platinoïdes avant 1999 dans nos données
+        continue
+    s = serie_extraction(el)
+    pred, vrai = sum(prolonger(s, 1980, 2004, 2024).values()), float(s.loc[2005:2024].sum())
+    val_ext.append({"metal": nom, "predit_t": round(pred), "reel_t": round(vrai), "erreur_modele": pred / vrai - 1,
+                    "erreur_naive_constante": 20 * s.loc[2004] / vrai - 1})
+val_ext = pd.DataFrame(val_ext)
+
+# Test 2 : en 2009, bilan annuel (réserves 2009 + ajouts moyens 1999-2009 - extraction prolongée, tendance 1985-2009)
+# contre les réserves publiées en 2014, 2019, 2024 (naïf : l'ancienne méthode, tendance des réserves 1999-2009)
+val_res, traj_val = [], {}
+for el, (nom, col, _, _, nom_hist) in METAUX.items():
+    if not nom_hist:
+        continue
+    hc = hist[hist.minerai == nom_hist].sort_values("annee_donnees")
+    Rh = pd.Series(hc.reserves.values * np.where(hc.unite == "milliers de t", 1000, 1), index=hc.annee_donnees.values)
+    am = pd.Series(hc.au_moins.values.astype(bool), index=hc.annee_donnees.values)
+    s = serie_extraction(el)
+    ajouts = (Rh[2009] - Rh[1999] + s.loc[2000:2009].sum()) / 10
+    ext = prolonger(s, 1999 if el == "Pd" else 1985, 2009, 2024)
+    h, _ = taux(Rh.loc[1999:2009])
+    k = (Rh[2009] - Rh[1999] + s.loc[2000:2009].sum()) / s.loc[2000:2009].sum()   # ajouts / extraction 1999-2009
+    r, rp, traj, trajp = Rh[2009], Rh[2009], {2009: Rh[2009]}, {2009: Rh[2009]}
+    for t in range(2010, 2025):
+        r += ajouts - ext[t]
+        rp += (k - 1) * ext[t]       # variante : ajouts proportionnels à l'extraction
+        traj[t], trajp[t] = r, rp
+    traj_val[nom] = (Rh, traj, {t: Rh[2009] * (1 + h) ** (t - 2009) for t in range(2009, 2025)})
+    for y in (2014, 2019, 2024):
+        val_res.append({"metal": nom, "annee": y, "predit_t": round(traj[y]), "reel_t": Rh[y], "erreur_bilan": traj[y] / Rh[y] - 1,
+                        "erreur_ajouts_proportionnels": trajp[y] / Rh[y] - 1,
+                        "erreur_tendance_reserves": Rh[2009] * (1 + h) ** (y - 2009) / Rh[y] - 1, "reel_au_moins": bool(am[y])})
+val_res = pd.DataFrame(val_res)
+print("\n4 bis. Validation — extraction cumulée 2005-2024 prédite en 2004 :")
+print(val_ext.round(3).to_string(index=False))
+print("Validation — réserves prédites en 2009 :")
+print(val_res.round(3).to_string(index=False))
+res["validation_extraction"] = val_ext.to_dict(orient="records")
+res["validation_reserves"] = val_res.to_dict(orient="records")
+
+# =====================================================================================
 # Figures
 # =====================================================================================
 COUL = ["#9aa4ad", "#8fb6f0", "#4f8ee6", "#1c4fa3", "#c27a2a"]
@@ -423,6 +486,47 @@ for ax, (mt, _, _) in zip(axs, SENSIBLES):
 axs[0].legend(fontsize=6.5, loc="lower left")
 fig.suptitle(f"Réserves restantes : passé (USGS) et bilan annuel futur, ajouts au rythme moyen 1999-2025 (durée de vie {DUREE} ans)", y=1.0)
 fig.tight_layout(); fig.savefig(F / "gpu_6_bilan_reserves.png", bbox_inches="tight"); plt.close(fig)
+
+# G. validation sur le passé
+fig, axs = plt.subplots(2, 2, figsize=(14, 9))
+ax = axs[0, 0]
+sc = serie_extraction("Cu")
+ax.plot(sc.loc[1980:2024].index, sc.loc[1980:2024] / 1e6, "o-", ms=3, color="black", label="extraction réelle (Our World in Data)")
+pc = prolonger(sc, 1980, 2004, 2024)
+ax.plot(list(pc), np.array(list(pc.values())) / 1e6, color="#c27a2a", lw=2, label="prédite en 2004 (tendance 1980-2004)")
+ax.plot([2004, 2024], [sc.loc[2004] / 1e6] * 2, color="#9aa4ad", ls="--", label="naïf : niveau de 2004 constant")
+ax.axvspan(1980, 2004, color="#eee"); ax.text(1981, ax.get_ylim()[1] * .92, "données d'apprentissage", fontsize=8)
+ax.set(ylabel="millions de t par an", title="Test 1 — extraction de cuivre prédite en 2004"); ax.legend(fontsize=8)
+ax = axs[0, 1]
+Rh, tb, tt = traj_val["Cuivre"]
+ax.plot(Rh.index, Rh.values / 1e6, "o-", color="black", label="réserves publiées (USGS)")
+ax.plot(list(tb), np.array(list(tb.values())) / 1e6, color="#c27a2a", lw=2, label="bilan, ajouts constants (hypothèse du modèle)")
+kc = val_res[(val_res.metal == "Cuivre")]
+ax.plot(list(tt), np.array(list(tt.values())) / 1e6, color="#9aa4ad", ls="--", label="ancienne méthode : tendance des réserves")
+ax.scatter(kc.annee, kc.reel_t * (1 + kc.erreur_ajouts_proportionnels) / 1e6, marker="s", color="#2a6fdb", zorder=3,
+           label="bilan, ajouts proportionnels à l'extraction")
+ax.axvspan(1999, 2009, color="#eee")
+ax.set(ylabel="millions de t", title="Test 2 — réserves de cuivre prédites en 2009"); ax.legend(fontsize=8)
+ax = axs[1, 0]
+v = val_ext.set_index("metal").sort_values("erreur_modele")
+yy = np.arange(len(v))
+ax.barh(yy + .2, v.erreur_modele * 100, height=.4, color="#c27a2a", label="tendance (méthode du modèle)")
+ax.barh(yy - .2, v.erreur_naive_constante * 100, height=.4, color="#9aa4ad", label="naïf : niveau constant")
+ax.set_yticks(yy); ax.set_yticklabels(v.index); ax.axvline(0, color="black", lw=.8)
+ax.set(xlabel="erreur sur l'extraction cumulée 2005-2024 (%)", title="Test 1 — tous les métaux"); ax.legend(fontsize=8)
+ax = axs[1, 1]
+v = val_res[val_res.annee == 2024].set_index("metal").sort_values("erreur_bilan")
+yy = np.arange(len(v))
+for dy, c_, coul, lab in [(.27, "erreur_bilan", "#c27a2a", "bilan, ajouts constants (modèle)"),
+                          (0, "erreur_ajouts_proportionnels", "#2a6fdb", "bilan, ajouts proportionnels"),
+                          (-.27, "erreur_tendance_reserves", "#9aa4ad", "tendance des réserves")]:
+    ax.barh(yy + dy, v[c_] * 100, height=.27, color=coul, label=lab)
+ax.set_yticks(yy); ax.set_yticklabels([m_ + (" (≥)" if v.loc[m_, "reel_au_moins"] else "") for m_ in v.index])
+ax.axvline(0, color="black", lw=.8)
+ax.set(xlabel="erreur sur les réserves de 2024 (%)", title="Test 2 — tous les métaux (≥ : réserve publiée = minimum)")
+ax.legend(fontsize=8)
+fig.suptitle("Validation sur le passé : la méthode appliquée avant de connaître la réponse", y=1.0)
+fig.tight_layout(); fig.savefig(F / "gpu_7_validation.png", bbox_inches="tight"); plt.close(fig)
 
 (R / "gpu_minerais.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
 print("\nFigures dans figures/gpu_*.png, chiffres dans resultats/gpu_minerais.json")

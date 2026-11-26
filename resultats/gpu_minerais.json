@@ -2695,5 +2695,342 @@
       "avec_ajouts": 26,
       "avec_ajouts_recents": 37
     }
-  }
+  },
+  "validation_extraction": [
+    {
+      "metal": "Cuivre",
+      "predit_t": 409633220,
+      "reel_t": 373300000,
+      "erreur_modele": 0.09732981589414935,
+      "erreur_naive_constante": -0.2124296812215376
+    },
+    {
+      "metal": "Étain",
+      "predit_t": 6666850,
+      "reel_t": 5876000,
+      "erreur_modele": 0.13458980370405738,
+      "erreur_naive_constante": 0.014295439074200056
+    },
+    {
+      "metal": "Nickel",
+      "predit_t": 37176674,
+      "reel_t": 46400000,
+      "erreur_modele": -0.19877857071276783,
+      "erreur_naive_constante": -0.4181034482758621
+    },
+    {
+      "metal": "Zinc",
+      "predit_t": 231692959,
+      "reel_t": 248500000,
+      "erreur_modele": -0.06763396734536298,
+      "erreur_naive_constante": -0.22736418511066403
+    },
+    {
+      "metal": "Plomb",
+      "predit_t": 59232175,
+      "reel_t": 87430000,
+      "erreur_modele": -0.3225188730009071,
+      "erreur_naive_constante": -0.27942353883106485
+    },
+    {
+      "metal": "Argent",
+      "predit_t": 506942,
+      "reel_t": 490076,
+      "erreur_modele": 0.03441599594600242,
+      "erreur_naive_constante": -0.18380006366359503
+    },
+    {
+      "metal": "Antimoine",
+      "predit_t": 4820281,
+      "reel_t": 3049100,
+      "erreur_modele": 0.5808864635985882,
+      "erreur_naive_constante": -0.06857761306615062
+    },
+    {
+      "metal": "Or",
+      "predit_t": 69018,
+      "reel_t": 57830,
+      "erreur_modele": 0.1934660443446199,
+      "erreur_naive_constante": -0.1630641535535189
+    },
+    {
+      "metal": "Cobalt",
+      "predit_t": 1320939,
+      "reel_t": 2597800,
+      "erreur_modele": -0.49151634904974373,
+      "erreur_naive_constante": -0.53576102856263
+    }
+  ],
+  "validation_reserves": [
+    {
+      "metal": "Cuivre",
+      "annee": 2014,
+      "predit_t": 625003478,
+      "reel_t": 700000000,
+      "erreur_bilan": -0.10713788837540694,
+      "erreur_ajouts_proportionnels": -0.056427064031276175,
+      "erreur_tendance_reserves": -0.027805541660562372,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Cuivre",
+      "annee": 2019,
+      "predit_t": 694721009,
+      "reel_t": 870000000,
+      "erreur_bilan": -0.2014701046488021,
+      "erreur_ajouts_proportionnels": -0.07827721176851554,
+      "erreur_tendance_reserves": -0.014198782961479028,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Cuivre",
+      "annee": 2024,
+      "predit_t": 746501777,
+      "reel_t": 980000000,
+      "erreur_bilan": -0.2382634931231551,
+      "erreur_ajouts_proportionnels": -0.012431510231015186,
+      "erreur_tendance_reserves": 0.10290967962875319,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Étain",
+      "annee": 2014,
+      "predit_t": 4642275,
+      "reel_t": 4800000,
+      "erreur_bilan": -0.032859428203975694,
+      "erreur_ajouts_proportionnels": -0.03712032341055693,
+      "erreur_tendance_reserves": -0.005063323673812903,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Étain",
+      "annee": 2019,
+      "predit_t": 3556106,
+      "reel_t": 4700000,
+      "erreur_bilan": -0.24338180845633306,
+      "erreur_ajouts_proportionnels": -0.24602766820686783,
+      "erreur_tendance_reserves": -0.13346228239844382,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Étain",
+      "annee": 2024,
+      "predit_t": 2328365,
+      "reel_t": 4200000,
+      "erreur_bilan": -0.4456274738725936,
+      "erreur_ajouts_proportionnels": -0.43920843654526076,
+      "erreur_tendance_reserves": -0.17303964565095298,
+      "reel_au_moins": true
+    },
+    {
+      "metal": "Nickel",
+      "annee": 2014,
+      "predit_t": 83085238,
+      "reel_t": 81000000,
+      "erreur_bilan": 0.02574367748127626,
+      "erreur_ajouts_proportionnels": 0.039680519930292535,
+      "erreur_tendance_reserves": 0.0889892393110987,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Nickel",
+      "annee": 2019,
+      "predit_t": 94015343,
+      "reel_t": 89000000,
+      "erreur_bilan": 0.056352164675335326,
+      "erreur_ajouts_proportionnels": 0.11704617698747843,
+      "erreur_tendance_reserves": 0.23131411822176484,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Nickel",
+      "annee": 2024,
+      "predit_t": 103616455,
+      "reel_t": 130000000,
+      "erreur_bilan": -0.2029503495504137,
+      "erreur_ajouts_proportionnels": -0.10070532102201513,
+      "erreur_tendance_reserves": 0.04728714302307879,
+      "reel_au_moins": true
+    },
+    {
+      "metal": "Zinc",
+      "annee": 2014,
+      "predit_t": 193054222,
+      "reel_t": 230000000,
+      "erreur_bilan": -0.16063381724832515,
+      "erreur_ajouts_proportionnels": -0.10353178608975988,
+      "erreur_tendance_reserves": -0.10784491123029605,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Zinc",
+      "annee": 2019,
+      "predit_t": 178413673,
+      "reel_t": 250000000,
+      "erreur_bilan": -0.2863453079649322,
+      "erreur_ajouts_proportionnels": -0.14743832690744374,
+      "erreur_tendance_reserves": -0.15789473684209643,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Zinc",
+      "annee": 2024,
+      "predit_t": 155126979,
+      "reel_t": 230000000,
+      "erreur_bilan": -0.3255348742689881,
+      "erreur_ajouts_proportionnels": -0.03933575648980825,
+      "erreur_tendance_reserves": -0.0608893802424072,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Plomb",
+      "annee": 2014,
+      "predit_t": 84392780,
+      "reel_t": 87000000,
+      "erreur_bilan": -0.029968048996436236,
+      "erreur_ajouts_proportionnels": 0.004941718470391709,
+      "erreur_tendance_reserves": 0.008861147942423653,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Plomb",
+      "annee": 2019,
+      "predit_t": 89444113,
+      "reel_t": 90000000,
+      "erreur_bilan": -0.006176521771235066,
+      "erreur_ajouts_proportionnels": 0.06678379405418866,
+      "erreur_tendance_reserves": 0.0835069444444303,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Plomb",
+      "annee": 2024,
+      "predit_t": 94147897,
+      "reel_t": 96000000,
+      "erreur_bilan": -0.019292743149331604,
+      "erreur_ajouts_proportionnels": 0.09108884663842254,
+      "erreur_tendance_reserves": 0.12856488766409302,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Argent",
+      "annee": 2014,
+      "predit_t": 441418,
+      "reel_t": 530000,
+      "erreur_bilan": -0.16713607461838542,
+      "erreur_ajouts_proportionnels": -0.11100750800040327,
+      "erreur_tendance_reserves": -0.09794067220047109,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Argent",
+      "annee": 2019,
+      "predit_t": 470398,
+      "reel_t": 560000,
+      "erreur_bilan": -0.16000293674584276,
+      "erreur_ajouts_proportionnels": -0.018204115554397493,
+      "erreur_tendance_reserves": 0.020408163265275503,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Argent",
+      "annee": 2024,
+      "predit_t": 485635,
+      "reel_t": 640000,
+      "erreur_bilan": -0.24119486899675546,
+      "erreur_ajouts_proportionnels": -0.005150178870252264,
+      "erreur_tendance_reserves": 0.0671684011913749,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Palladium",
+      "annee": 2014,
+      "predit_t": 70818,
+      "reel_t": 66000,
+      "erreur_bilan": 0.07299337462169464,
+      "erreur_ajouts_proportionnels": 0.07575757575757569,
+      "erreur_tendance_reserves": 0.07575757575757569,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Palladium",
+      "annee": 2019,
+      "predit_t": 70316,
+      "reel_t": 69000,
+      "erreur_bilan": 0.019071772028036227,
+      "erreur_ajouts_proportionnels": 0.02898550724637672,
+      "erreur_tendance_reserves": 0.02898550724637672,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Palladium",
+      "annee": 2024,
+      "predit_t": 69445,
+      "reel_t": 81000,
+      "erreur_bilan": -0.14265238851024342,
+      "erreur_ajouts_proportionnels": -0.12345679012345678,
+      "erreur_tendance_reserves": -0.12345679012345678,
+      "reel_au_moins": true
+    },
+    {
+      "metal": "Or",
+      "annee": 2014,
+      "predit_t": 45279,
+      "reel_t": 55000,
+      "erreur_bilan": -0.1767376909164491,
+      "erreur_ajouts_proportionnels": -0.1646980595261598,
+      "erreur_tendance_reserves": -0.16307593189909475,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Or",
+      "annee": 2019,
+      "predit_t": 42480,
+      "reel_t": 50000,
+      "erreur_bilan": -0.15040183120415185,
+      "erreur_ajouts_proportionnels": -0.10408442716403166,
+      "erreur_tendance_reserves": -0.09836734693877869,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Or",
+      "annee": 2024,
+      "predit_t": 38512,
+      "reel_t": 64000,
+      "erreur_bilan": -0.3982451301925922,
+      "erreur_ajouts_proportionnels": -0.3194485518794644,
+      "erreur_tendance_reserves": -0.3101247716706529,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Cobalt",
+      "annee": 2014,
+      "predit_t": 7516076,
+      "reel_t": 7200000,
+      "erreur_bilan": 0.04389943572658539,
+      "erreur_ajouts_proportionnels": 0.12516835388122893,
+      "erreur_tendance_reserves": 0.11013846316907938,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Cobalt",
+      "annee": 2019,
+      "predit_t": 8358255,
+      "reel_t": 7000000,
+      "erreur_bilan": 0.19403639990024568,
+      "erreur_ajouts_proportionnels": 0.4073422386528802,
+      "erreur_tendance_reserves": 0.3828571428571401,
+      "reel_au_moins": false
+    },
+    {
+      "metal": "Cobalt",
+      "annee": 2024,
+      "predit_t": 9114281,
+      "reel_t": 11000000,
+      "erreur_bilan": -0.1714290013012344,
+      "erreur_ajouts_proportionnels": 0.08107651795553084,
+      "erreur_tendance_reserves": 0.06573292464231417,
+      "reel_au_moins": false
+    }
+  ]
 }

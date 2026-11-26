@@ -71,6 +71,7 @@ les ventes** et **le rythme dans les supercalculateurs** (10 ans de recul).
 | **Modèle stock-flux** (parc de puces avec durée de vie) | Ventes, rythme, durée de vie | Le nombre de puces à produire chaque année, remplacements compris |
 | **Cinq scénarios de croissance du parc**, dont une **courbe en S** (croissance qui diminue chaque année) | Ventes, supercalculateurs | Une fourchette de résultats plutôt qu'un seul chiffre extrapolé |
 | **Calcul direct** (multiplication, division) | Falk × puces, puis USGS | Tonnes de métal, part de la production mondiale |
+| **Validation sur le passé** : la même méthode appliquée en 2004 (extraction) et en 2009 (réserves), comparée à la réalité | Our World in Data, anciennes éditions USGS | L'erreur de la méthode sur 15 à 20 ans, et laquelle des hypothèses sur les ajouts colle le mieux |
 | **Bilan annuel des réserves** (simulation année par année) : réserves(t) = réserves(t−1) + ajouts − extraction | Tout ensemble | Courbe des réserves dans le temps et année où elles tombent à zéro, selon le rythme des puces et la durée de vie |
 
 ## 4. Ce qu'il faut faire sur chaque base
@@ -469,6 +470,71 @@ réserves, au lieu du palladium seul (190 t), ce qui doublait la durée.
 - **Ce qui change vraiment le résultat, c'est le rythme de croissance des puces** : c'est pour ça qu'on donne une
   fourchette de cinq scénarios plutôt qu'un seul chiffre.
 
+### 5.6 Validation sur le passé : la méthode aurait-elle bien prédit ?
+
+On applique la méthode **comme si on était dans le passé**, sans regarder la suite, puis on compare à ce qui s'est
+vraiment passé. Les puces ne peuvent pas être testées (ventes connues seulement depuis 2022) : on teste les deux autres
+pièces du modèle, l'extraction et les réserves.
+
+![Validation sur le passé](figures/gpu_7_validation.png)
+
+#### Test 1 : l'extraction, prédite en 2004
+
+Comme dans le modèle : croissance par régression log-linéaire sur 25 ans (1980-2004), appliquée au niveau de 2004.
+On compare l'extraction cumulée 2005-2024 prédite à la réelle (Our World in Data). Comparaison naïve : niveau de 2004
+constant.
+
+| Métal | Erreur de la méthode | Erreur naïve (niveau constant) |
+| --- | --- | --- |
+| Argent | +3 % | −18 % |
+| Zinc | −7 % | −23 % |
+| Cuivre | +10 % | −21 % |
+| Étain | +13 % | +1 % |
+| Or | +19 % | −16 % |
+| Nickel | −20 % | −42 % |
+| Plomb | −32 % | −28 % |
+| Cobalt | −49 % | −54 % |
+| Antimoine | +58 % | −7 % |
+
+(Palladium : pas d'extraction des platinoïdes avant 1999 dans nos données.)
+
+Ce qu'on en retient :
+- Pour le **cuivre, l'argent et le zinc**, la méthode se trompe de **moins de 10 %** sur 20 ans, nettement mieux que
+  le niveau constant.
+- En moyenne, l'erreur est d'environ **±20 à 25 %** sur 20 ans : c'est l'incertitude à garder en tête sur
+  l'extraction du reste de l'économie.
+- **Le cobalt** montre la limite : la tendance de 1980-2004 ne pouvait pas prévoir le boom des batteries. Une tendance
+  ne voit pas venir un choc de demande. C'est exactement pour ça que les puces sont traitées par des scénarios et non
+  par une tendance.
+
+#### Test 2 : les réserves, prédites en 2009
+
+Comme dans le modèle : on part des réserves de 2009, on ajoute chaque année les ajouts moyens de 1999-2009 et on
+retire l'extraction prolongée (tendance 1985-2009). On compare aux réserves publiées par l'USGS en 2014, 2019 et 2024.
+Deux comparaisons : des ajouts **proportionnels à l'extraction** (même rapport ajouts / extraction qu'en 1999-2009) et
+l'ancienne méthode (tendance des réserves).
+
+Erreur moyenne (en valeur absolue, 9 métaux) :
+
+| Horizon | Bilan, ajouts constants (hypothèse du modèle) | Bilan, ajouts proportionnels | Tendance des réserves |
+| --- | --- | --- | --- |
+| 2014 (5 ans) | 9 % | 8 % | 8 % |
+| 2019 (10 ans) | 15 % | 14 % | 13 % |
+| 2024 (15 ans) | 24 % | 14 % | 12 % |
+
+En 2024, métal par métal : cuivre −24 % (ajouts constants) contre −1 % (proportionnels) ; argent −24 % contre −1 % ;
+zinc −33 % contre −4 % ; or −40 % contre −32 % ; étain −45 % contre −44 % (réserve de 2024 publiée comme un minimum).
+
+Ce qu'on en retient :
+- **L'hypothèse du modèle (ajouts constants) est pessimiste** : elle sous-estime presque toujours les réserves. Quand
+  l'extraction augmente, on cherche plus et des gisements deviennent rentables, donc on ajoute plus. Pour le cuivre,
+  les ajouts sont passés d'environ 35 Mt par an (1999-2009) à environ 50 Mt par an (2009-2019).
+- **Les ajouts proportionnels à l'extraction collent beaucoup mieux** pour le cuivre, l'argent et le zinc.
+- La tendance des réserves prédit bien leur niveau à 15 ans, mais on ne peut pas l'utiliser pour l'épuisement : elle
+  compte l'extraction deux fois (section 5.5). Les ajouts proportionnels sont la façon cohérente d'en tenir compte.
+- **Conséquence pour la section 5.5** : les années avant épuisement avec ajouts constants sont plutôt une **estimation
+  basse** pour le cuivre, l'argent et le zinc.
+
 ## 6. Ce qu'on peut en conclure
 
 - **En comptant toutes les puces vendues**, les GPU demandent déjà **0,7 % du palladium** extrait dans le monde (2024),
@@ -486,6 +552,9 @@ réserves, au lieu du palladium seul (190 t), ce qui doublait la durée.
   parce qu'on en ajoutait plus qu'on n'en extrayait. Mais l'extraction augmente chaque année, alors que les ajouts
   restent à peu près constants : avec le bilan annuel, elles montent encore quelques années puis baissent. Celles de
   l'étain baissent déjà.
+- **La validation sur le passé** (section 5.6) montre que la méthode prédit bien l'extraction du cuivre, de l'argent et
+  du zinc (moins de 10 % d'erreur sur 20 ans), mais que les ajouts constants sous-estiment les réserves (−24 % pour le
+  cuivre en 15 ans) : les années avant épuisement sont plutôt une **estimation basse**.
 - **Les métaux les plus sensibles aux GPU** sont le **palladium**, le **cuivre**, l'**argent** et l'**étain**. Pour
   les autres (or, plomb, zinc, nickel, cobalt), les GPU changent peu de chose au rythme récent : leurs réserves sont
   déjà limitées pour d'autres raisons (26 à 50 ans).
@@ -526,11 +595,12 @@ réserves, au lieu du palladium seul (190 t), ce qui doublait la durée.
 | `figures/gpu_4_epuisement.png` | Années avant épuisement de chaque métal selon les 5 scénarios, sans ajouts et avec ajouts moyens |
 | `figures/gpu_5_epuisement_essentiel.png` | L'essentiel : années avant épuisement du palladium, du cuivre, de l'argent et de l'étain, une barre par scénario |
 | `figures/gpu_6_bilan_reserves.png` | Évolution des réserves de ces quatre métaux : passé (éditions USGS) et bilan annuel futur selon les 5 scénarios |
+| `figures/gpu_7_validation.png` | Validation sur le passé : extraction prédite en 2004 et réserves prédites en 2009, contre la réalité |
 
 Tableau : `resultats/reserves_ajouts.csv` (évolution des réserves par période : réserves, extraction, ajouts).
 
 ## Pour aller plus loin (séance 4)
 
-- **Valider le modèle sur le passé** : apprendre la croissance de l'extraction sur 1980-2004, prédire 2005-2024 et
-  comparer à la réalité (Our World in Data).
+- **Ajouts proportionnels à l'extraction** : la validation (section 5.6) montre qu'ils collent mieux au passé que des
+  ajouts constants ; on pourrait les prendre comme hypothèse principale.
 - **Puces plus lourdes** : ajuster les métaux par puce selon la puissance des puces récentes (test de sensibilité).
