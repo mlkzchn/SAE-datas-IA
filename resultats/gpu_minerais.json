@@ -112,182 +112,182 @@
     {
       "metal": "Palladium",
       "tau": 3,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 133,
+      "avec_ajouts": 240.0
     },
     {
       "metal": "Palladium",
       "tau": 5,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 132,
+      "avec_ajouts": 239.0
     },
     {
       "metal": "Palladium",
       "tau": 8,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 128,
+      "avec_ajouts": 233.0
     },
     {
       "metal": "Étain",
       "tau": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 48.0
     },
     {
       "metal": "Étain",
       "tau": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 47.0
     },
     {
       "metal": "Étain",
       "tau": 8,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 47.0
     },
     {
       "metal": "Cuivre",
       "tau": 3,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0
     },
     {
       "metal": "Cuivre",
       "tau": 5,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0
     },
     {
       "metal": "Cuivre",
       "tau": 8,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 67.0
     },
     {
       "metal": "Argent",
       "tau": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0
     },
     {
       "metal": "Argent",
       "tau": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0
     },
     {
       "metal": "Argent",
       "tau": 8,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0
     },
     {
       "metal": "Or",
       "tau": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0
     },
     {
       "metal": "Or",
       "tau": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0
     },
     {
       "metal": "Or",
       "tau": 8,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0
     },
     {
       "metal": "Nickel",
       "tau": 3,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0
     },
     {
       "metal": "Nickel",
       "tau": 5,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0
     },
     {
       "metal": "Nickel",
       "tau": 8,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0
     },
     {
       "metal": "Antimoine",
       "tau": 3,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN
     },
     {
       "metal": "Antimoine",
       "tau": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN
     },
     {
       "metal": "Antimoine",
       "tau": 8,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN
     },
     {
       "metal": "Plomb",
       "tau": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0
     },
     {
       "metal": "Plomb",
       "tau": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0
     },
     {
       "metal": "Plomb",
       "tau": 8,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0
     },
     {
       "metal": "Zinc",
       "tau": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0
     },
     {
       "metal": "Zinc",
       "tau": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0
     },
     {
       "metal": "Zinc",
       "tau": 8,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0
     },
     {
       "metal": "Cobalt",
       "tau": 3,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0
     },
     {
       "metal": "Cobalt",
       "tau": 5,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0
     },
     {
       "metal": "Cobalt",
       "tau": 8,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0
     }
   ],
   "metaux": [
@@ -334,9 +334,12 @@
       "production_2025_t": 190.0,
       "reserves_t": 76000.0,
       "reserves_au_moins": true,
-      "annees_rythme_constant": 400,
-      "croissance_extraction": -0.029,
-      "croissance_reserves": NaN
+      "extraction_bilan_2025_t": 360.0,
+      "annees_rythme_constant": 211,
+      "croissance_extraction": 0.0066,
+      "croissance_reserves": 0.0029,
+      "ajouts_moyens_t_an": 559.8846153846154,
+      "ajouts_recents_t_an": 1539.1666666666667
     },
     {
       "element": "Sn",
@@ -381,9 +384,12 @@
       "production_2025_t": 290000.0,
       "reserves_t": 6000000.0,
       "reserves_au_moins": true,
+      "extraction_bilan_2025_t": 290000.0,
       "annees_rythme_constant": 21,
       "croissance_extraction": 0.0076,
-      "croissance_reserves": -0.0224
+      "croissance_reserves": -0.0224,
+      "ajouts_moyens_t_an": 222269.23076923078,
+      "ajouts_recents_t_an": 511833.3333333333
     },
     {
       "element": "Cu",
@@ -428,9 +434,12 @@
       "production_2025_t": 23000000.0,
       "reserves_t": 980000000.0,
       "reserves_au_moins": false,
+      "extraction_bilan_2025_t": 23000000.0,
       "annees_rythme_constant": 43,
       "croissance_extraction": 0.024,
-      "croissance_reserves": 0.0432
+      "croissance_reserves": 0.0432,
+      "ajouts_moyens_t_an": 42515384.615384616,
+      "ajouts_recents_t_an": 40383333.333333336
     },
     {
       "element": "Ag",
@@ -475,9 +484,12 @@
       "production_2025_t": 26000.0,
       "reserves_t": 610000.0,
       "reserves_au_moins": false,
+      "extraction_bilan_2025_t": 26000.0,
       "annees_rythme_constant": 23,
       "croissance_extraction": 0.0162,
-      "croissance_reserves": 0.0385
+      "croissance_reserves": 0.0385,
+      "ajouts_moyens_t_an": 36172.153846153844,
+      "ajouts_recents_t_an": 33462.666666666664
     },
     {
       "element": "Au",
@@ -522,9 +534,12 @@
       "production_2025_t": 3300.0,
       "reserves_t": 66000.0,
       "reserves_au_moins": false,
+      "extraction_bilan_2025_t": 3300.0,
       "annees_rythme_constant": 20,
       "croissance_extraction": 0.0145,
-      "croissance_reserves": 0.0116
+      "croissance_reserves": 0.0116,
+      "ajouts_moyens_t_an": 3493.4615384615386,
+      "ajouts_recents_t_an": 5838.333333333333
     },
     {
       "element": "Ni",
@@ -569,9 +584,12 @@
       "production_2025_t": 3900000.0,
       "reserves_t": 140000000.0,
       "reserves_au_moins": true,
+      "extraction_bilan_2025_t": 3900000.0,
       "annees_rythme_constant": 36,
       "croissance_extraction": 0.0425,
-      "croissance_reserves": 0.0373
+      "croissance_reserves": 0.0373,
+      "ajouts_moyens_t_an": 5808076.923076923,
+      "ajouts_recents_t_an": 11810000.0
     },
     {
       "element": "Sb",
@@ -616,9 +634,12 @@
       "production_2025_t": 110000.0,
       "reserves_t": 2000000.0,
       "reserves_au_moins": true,
+      "extraction_bilan_2025_t": 110000.0,
       "annees_rythme_constant": 18,
       "croissance_extraction": -0.012,
-      "croissance_reserves": NaN
+      "croissance_reserves": NaN,
+      "ajouts_moyens_t_an": NaN,
+      "ajouts_recents_t_an": NaN
     },
     {
       "element": "Pb",
@@ -663,9 +684,12 @@
       "production_2025_t": 4500000.0,
       "reserves_t": 95000000.0,
       "reserves_au_moins": false,
+      "extraction_bilan_2025_t": 4500000.0,
       "annees_rythme_constant": 21,
       "croissance_extraction": 0.0184,
-      "croissance_reserves": 0.0173
+      "croissance_reserves": 0.0173,
+      "ajouts_moyens_t_an": 5325000.0,
+      "ajouts_recents_t_an": 5260000.0
     },
     {
       "element": "Zn",
@@ -710,9 +734,12 @@
       "production_2025_t": 13000000.0,
       "reserves_t": 240000000.0,
       "reserves_au_moins": false,
+      "extraction_bilan_2025_t": 13000000.0,
       "annees_rythme_constant": 18,
       "croissance_extraction": 0.0161,
-      "croissance_reserves": 0.0085
+      "croissance_reserves": 0.0085,
+      "ajouts_moyens_t_an": 13737692.307692308,
+      "ajouts_recents_t_an": 10716666.666666666
     },
     {
       "element": "Co",
@@ -757,9 +784,662 @@
       "production_2025_t": 310000.0,
       "reserves_t": 12000000.0,
       "reserves_au_moins": false,
+      "extraction_bilan_2025_t": 310000.0,
       "annees_rythme_constant": 39,
       "croissance_extraction": 0.0702,
-      "croissance_reserves": 0.0264
+      "croissance_reserves": 0.0264,
+      "ajouts_moyens_t_an": 410042.3076923077,
+      "ajouts_recents_t_an": 1057000.0
+    }
+  ],
+  "ajouts_historiques": [
+    {
+      "minerai": "Cuivre",
+      "periode": "1999-2004",
+      "reserves_debut_t": 340000000,
+      "reserves_fin_t": 470000000.0,
+      "variation_t": 130000000.0,
+      "extraction_t": 69100000,
+      "ajouts_t": 199100000,
+      "ajouts_par_an_t": 39820000,
+      "ajouts_sur_extraction": 2.88,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cuivre",
+      "periode": "2004-2009",
+      "reserves_debut_t": 470000000,
+      "reserves_fin_t": 540000000.0,
+      "variation_t": 70000000.0,
+      "extraction_t": 77200000,
+      "ajouts_t": 147200000,
+      "ajouts_par_an_t": 29440000,
+      "ajouts_sur_extraction": 1.91,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cuivre",
+      "periode": "2009-2014",
+      "reserves_debut_t": 540000000,
+      "reserves_fin_t": 700000000.0,
+      "variation_t": 160000000.0,
+      "extraction_t": 85900000,
+      "ajouts_t": 245900000,
+      "ajouts_par_an_t": 49180000,
+      "ajouts_sur_extraction": 2.86,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cuivre",
+      "periode": "2014-2019",
+      "reserves_debut_t": 700000000,
+      "reserves_fin_t": 870000000.0,
+      "variation_t": 170000000.0,
+      "extraction_t": 100900000,
+      "ajouts_t": 270900000,
+      "ajouts_par_an_t": 54180000,
+      "ajouts_sur_extraction": 2.68,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cuivre",
+      "periode": "2019-2024",
+      "reserves_debut_t": 870000000,
+      "reserves_fin_t": 980000000.0,
+      "variation_t": 110000000.0,
+      "extraction_t": 109300000,
+      "ajouts_t": 219300000,
+      "ajouts_par_an_t": 43860000,
+      "ajouts_sur_extraction": 2.01,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cuivre",
+      "periode": "2024-2025",
+      "reserves_debut_t": 980000000,
+      "reserves_fin_t": 980000000.0,
+      "variation_t": 0.0,
+      "extraction_t": 23000000,
+      "ajouts_t": 23000000,
+      "ajouts_par_an_t": 23000000,
+      "ajouts_sur_extraction": 1.0,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Étain",
+      "periode": "1999-2004",
+      "reserves_debut_t": 7700000,
+      "reserves_fin_t": 6100000.0,
+      "variation_t": -1600000.0,
+      "extraction_t": 1313000,
+      "ajouts_t": -287000,
+      "ajouts_par_an_t": -57400,
+      "ajouts_sur_extraction": -0.22,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Étain",
+      "periode": "2004-2009",
+      "reserves_debut_t": 6100000,
+      "reserves_fin_t": 5600000.0,
+      "variation_t": -500000.0,
+      "extraction_t": 1385000,
+      "ajouts_t": 885000,
+      "ajouts_par_an_t": 177000,
+      "ajouts_sur_extraction": 0.64,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Étain",
+      "periode": "2009-2014",
+      "reserves_debut_t": 5600000,
+      "reserves_fin_t": 4800000.0,
+      "variation_t": -800000.0,
+      "extraction_t": 1432000,
+      "ajouts_t": 632000,
+      "ajouts_par_an_t": 126400,
+      "ajouts_sur_extraction": 0.44,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Étain",
+      "periode": "2014-2019",
+      "reserves_debut_t": 4800000,
+      "reserves_fin_t": 4700000.0,
+      "variation_t": -100000.0,
+      "extraction_t": 1578000,
+      "ajouts_t": 1478000,
+      "ajouts_par_an_t": 295600,
+      "ajouts_sur_extraction": 0.94,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Étain",
+      "periode": "2019-2024",
+      "reserves_debut_t": 4700000,
+      "reserves_fin_t": 4200000.0,
+      "variation_t": -500000.0,
+      "extraction_t": 1481000,
+      "ajouts_t": 981000,
+      "ajouts_par_an_t": 196200,
+      "ajouts_sur_extraction": 0.66,
+      "fin_au_moins": true
+    },
+    {
+      "minerai": "Étain",
+      "periode": "2024-2025",
+      "reserves_debut_t": 4200000,
+      "reserves_fin_t": 6000000.0,
+      "variation_t": 1800000.0,
+      "extraction_t": 290000,
+      "ajouts_t": 2090000,
+      "ajouts_par_an_t": 2090000,
+      "ajouts_sur_extraction": 7.21,
+      "fin_au_moins": true
+    },
+    {
+      "minerai": "Nickel",
+      "periode": "1999-2004",
+      "reserves_debut_t": 46000000,
+      "reserves_fin_t": 62000000.0,
+      "variation_t": 16000000.0,
+      "extraction_t": 6710000,
+      "ajouts_t": 22710000,
+      "ajouts_par_an_t": 4542000,
+      "ajouts_sur_extraction": 3.38,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Nickel",
+      "periode": "2004-2009",
+      "reserves_debut_t": 62000000,
+      "reserves_fin_t": 71000000.0,
+      "variation_t": 9000000.0,
+      "extraction_t": 7810000,
+      "ajouts_t": 16810000,
+      "ajouts_par_an_t": 3362000,
+      "ajouts_sur_extraction": 2.15,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Nickel",
+      "periode": "2009-2014",
+      "reserves_debut_t": 71000000,
+      "reserves_fin_t": 81000000.0,
+      "variation_t": 10000000.0,
+      "extraction_t": 11360000,
+      "ajouts_t": 21360000,
+      "ajouts_par_an_t": 4272000,
+      "ajouts_sur_extraction": 1.88,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Nickel",
+      "periode": "2014-2019",
+      "reserves_debut_t": 81000000,
+      "reserves_fin_t": 89000000.0,
+      "variation_t": 8000000.0,
+      "extraction_t": 11270000,
+      "ajouts_t": 19270000,
+      "ajouts_par_an_t": 3854000,
+      "ajouts_sur_extraction": 1.71,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Nickel",
+      "periode": "2019-2024",
+      "reserves_debut_t": 89000000,
+      "reserves_fin_t": 130000000.0,
+      "variation_t": 41000000.0,
+      "extraction_t": 15960000,
+      "ajouts_t": 56960000,
+      "ajouts_par_an_t": 11392000,
+      "ajouts_sur_extraction": 3.57,
+      "fin_au_moins": true
+    },
+    {
+      "minerai": "Nickel",
+      "periode": "2024-2025",
+      "reserves_debut_t": 130000000,
+      "reserves_fin_t": 140000000.0,
+      "variation_t": 10000000.0,
+      "extraction_t": 3900000,
+      "ajouts_t": 13900000,
+      "ajouts_par_an_t": 13900000,
+      "ajouts_sur_extraction": 3.56,
+      "fin_au_moins": true
+    },
+    {
+      "minerai": "Zinc",
+      "periode": "1999-2004",
+      "reserves_debut_t": 190000000,
+      "reserves_fin_t": 220000000.0,
+      "variation_t": 30000000.0,
+      "extraction_t": 45680000,
+      "ajouts_t": 75680000,
+      "ajouts_par_an_t": 15136000,
+      "ajouts_sur_extraction": 1.66,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Zinc",
+      "periode": "2004-2009",
+      "reserves_debut_t": 220000000,
+      "reserves_fin_t": 200000000.0,
+      "variation_t": -20000000.0,
+      "extraction_t": 54900000,
+      "ajouts_t": 34900000,
+      "ajouts_par_an_t": 6980000,
+      "ajouts_sur_extraction": 0.64,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Zinc",
+      "periode": "2009-2014",
+      "reserves_debut_t": 200000000,
+      "reserves_fin_t": 230000000.0,
+      "variation_t": 30000000.0,
+      "extraction_t": 64800000,
+      "ajouts_t": 94800000,
+      "ajouts_par_an_t": 18960000,
+      "ajouts_sur_extraction": 1.46,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Zinc",
+      "periode": "2014-2019",
+      "reserves_debut_t": 230000000,
+      "reserves_fin_t": 250000000.0,
+      "variation_t": 20000000.0,
+      "extraction_t": 67500000,
+      "ajouts_t": 87500000,
+      "ajouts_par_an_t": 17500000,
+      "ajouts_sur_extraction": 1.3,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Zinc",
+      "periode": "2019-2024",
+      "reserves_debut_t": 250000000,
+      "reserves_fin_t": 230000000.0,
+      "variation_t": -20000000.0,
+      "extraction_t": 61300000,
+      "ajouts_t": 41300000,
+      "ajouts_par_an_t": 8260000,
+      "ajouts_sur_extraction": 0.67,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Zinc",
+      "periode": "2024-2025",
+      "reserves_debut_t": 230000000,
+      "reserves_fin_t": 240000000.0,
+      "variation_t": 10000000.0,
+      "extraction_t": 13000000,
+      "ajouts_t": 23000000,
+      "ajouts_par_an_t": 23000000,
+      "ajouts_sur_extraction": 1.77,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Plomb",
+      "periode": "1999-2004",
+      "reserves_debut_t": 64000000,
+      "reserves_fin_t": 67000000.0,
+      "variation_t": 3000000.0,
+      "extraction_t": 15520000,
+      "ajouts_t": 18520000,
+      "ajouts_par_an_t": 3704000,
+      "ajouts_sur_extraction": 1.19,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Plomb",
+      "periode": "2004-2009",
+      "reserves_debut_t": 67000000,
+      "reserves_fin_t": 79000000.0,
+      "variation_t": 12000000.0,
+      "extraction_t": 18470000,
+      "ajouts_t": 30470000,
+      "ajouts_par_an_t": 6094000,
+      "ajouts_sur_extraction": 1.65,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Plomb",
+      "periode": "2009-2014",
+      "reserves_debut_t": 79000000,
+      "reserves_fin_t": 87000000.0,
+      "variation_t": 8000000.0,
+      "extraction_t": 23550000,
+      "ajouts_t": 31550000,
+      "ajouts_par_an_t": 6310000,
+      "ajouts_sur_extraction": 1.34,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Plomb",
+      "periode": "2014-2019",
+      "reserves_debut_t": 87000000,
+      "reserves_fin_t": 90000000.0,
+      "variation_t": 3000000.0,
+      "extraction_t": 23350000,
+      "ajouts_t": 26350000,
+      "ajouts_par_an_t": 5270000,
+      "ajouts_sur_extraction": 1.13,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Plomb",
+      "periode": "2019-2024",
+      "reserves_debut_t": 90000000,
+      "reserves_fin_t": 96000000.0,
+      "variation_t": 6000000.0,
+      "extraction_t": 22060000,
+      "ajouts_t": 28060000,
+      "ajouts_par_an_t": 5612000,
+      "ajouts_sur_extraction": 1.27,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Plomb",
+      "periode": "2024-2025",
+      "reserves_debut_t": 96000000,
+      "reserves_fin_t": 95000000.0,
+      "variation_t": -1000000.0,
+      "extraction_t": 4500000,
+      "ajouts_t": 3500000,
+      "ajouts_par_an_t": 3500000,
+      "ajouts_sur_extraction": 0.78,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Argent",
+      "periode": "1999-2004",
+      "reserves_debut_t": 280000,
+      "reserves_fin_t": 270000.0,
+      "variation_t": -10000.0,
+      "extraction_t": 94400,
+      "ajouts_t": 84400,
+      "ajouts_par_an_t": 16880,
+      "ajouts_sur_extraction": 0.89,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Argent",
+      "periode": "2004-2009",
+      "reserves_debut_t": 270000,
+      "reserves_fin_t": 400000.0,
+      "variation_t": 130000.0,
+      "extraction_t": 105300,
+      "ajouts_t": 235300,
+      "ajouts_par_an_t": 47060,
+      "ajouts_sur_extraction": 2.23,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Argent",
+      "periode": "2009-2014",
+      "reserves_debut_t": 400000,
+      "reserves_fin_t": 530000.0,
+      "variation_t": 130000.0,
+      "extraction_t": 125600,
+      "ajouts_t": 255600,
+      "ajouts_par_an_t": 51120,
+      "ajouts_sur_extraction": 2.04,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Argent",
+      "periode": "2014-2019",
+      "reserves_debut_t": 530000,
+      "reserves_fin_t": 560000.0,
+      "variation_t": 30000.0,
+      "extraction_t": 134400,
+      "ajouts_t": 164400,
+      "ajouts_par_an_t": 32880,
+      "ajouts_sur_extraction": 1.22,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Argent",
+      "periode": "2019-2024",
+      "reserves_debut_t": 560000,
+      "reserves_fin_t": 640000.0,
+      "variation_t": 80000.0,
+      "extraction_t": 124776,
+      "ajouts_t": 204776,
+      "ajouts_par_an_t": 40955,
+      "ajouts_sur_extraction": 1.64,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Argent",
+      "periode": "2024-2025",
+      "reserves_debut_t": 640000,
+      "reserves_fin_t": 610000.0,
+      "variation_t": -30000.0,
+      "extraction_t": 26000,
+      "ajouts_t": -4000,
+      "ajouts_par_an_t": -4000,
+      "ajouts_sur_extraction": -0.15,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Platinoïdes",
+      "periode": "1999-2004",
+      "reserves_debut_t": 71000,
+      "reserves_fin_t": 71000.0,
+      "variation_t": 0.0,
+      "extraction_t": 1708,
+      "ajouts_t": 1708,
+      "ajouts_par_an_t": 342,
+      "ajouts_sur_extraction": 1.0,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Platinoïdes",
+      "periode": "2004-2009",
+      "reserves_debut_t": 71000,
+      "reserves_fin_t": 71000.0,
+      "variation_t": 0.0,
+      "extraction_t": 1952,
+      "ajouts_t": 1952,
+      "ajouts_par_an_t": 390,
+      "ajouts_sur_extraction": 1.0,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Platinoïdes",
+      "periode": "2009-2014",
+      "reserves_debut_t": 71000,
+      "reserves_fin_t": 66000.0,
+      "variation_t": -5000.0,
+      "extraction_t": 1810,
+      "ajouts_t": -3190,
+      "ajouts_par_an_t": -638,
+      "ajouts_sur_extraction": -1.76,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Platinoïdes",
+      "periode": "2014-2019",
+      "reserves_debut_t": 66000,
+      "reserves_fin_t": 69000.0,
+      "variation_t": 3000.0,
+      "extraction_t": 1852,
+      "ajouts_t": 4852,
+      "ajouts_par_an_t": 970,
+      "ajouts_sur_extraction": 2.62,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Platinoïdes",
+      "periode": "2019-2024",
+      "reserves_debut_t": 69000,
+      "reserves_fin_t": 81000.0,
+      "variation_t": 12000.0,
+      "extraction_t": 1875,
+      "ajouts_t": 13875,
+      "ajouts_par_an_t": 2775,
+      "ajouts_sur_extraction": 7.4,
+      "fin_au_moins": true
+    },
+    {
+      "minerai": "Platinoïdes",
+      "periode": "2024-2025",
+      "reserves_debut_t": 81000,
+      "reserves_fin_t": 76000.0,
+      "variation_t": -5000.0,
+      "extraction_t": 360,
+      "ajouts_t": -4640,
+      "ajouts_par_an_t": -4640,
+      "ajouts_sur_extraction": -12.89,
+      "fin_au_moins": true
+    },
+    {
+      "minerai": "Or",
+      "periode": "1999-2004",
+      "reserves_debut_t": 49000,
+      "reserves_fin_t": 42000.0,
+      "variation_t": -7000.0,
+      "extraction_t": 12700,
+      "ajouts_t": 5700,
+      "ajouts_par_an_t": 1140,
+      "ajouts_sur_extraction": 0.45,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Or",
+      "periode": "2004-2009",
+      "reserves_debut_t": 42000,
+      "reserves_fin_t": 47000.0,
+      "variation_t": 5000.0,
+      "extraction_t": 11980,
+      "ajouts_t": 16980,
+      "ajouts_par_an_t": 3396,
+      "ajouts_sur_extraction": 1.42,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Or",
+      "periode": "2009-2014",
+      "reserves_debut_t": 47000,
+      "reserves_fin_t": 55000.0,
+      "variation_t": 8000.0,
+      "extraction_t": 14010,
+      "ajouts_t": 22010,
+      "ajouts_par_an_t": 4402,
+      "ajouts_sur_extraction": 1.57,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Or",
+      "periode": "2014-2019",
+      "reserves_debut_t": 55000,
+      "reserves_fin_t": 50000.0,
+      "variation_t": -5000.0,
+      "extraction_t": 16110,
+      "ajouts_t": 11110,
+      "ajouts_par_an_t": 2222,
+      "ajouts_sur_extraction": 0.69,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Or",
+      "periode": "2019-2024",
+      "reserves_debut_t": 50000,
+      "reserves_fin_t": 64000.0,
+      "variation_t": 14000.0,
+      "extraction_t": 15730,
+      "ajouts_t": 29730,
+      "ajouts_par_an_t": 5946,
+      "ajouts_sur_extraction": 1.89,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Or",
+      "periode": "2024-2025",
+      "reserves_debut_t": 64000,
+      "reserves_fin_t": 66000.0,
+      "variation_t": 2000.0,
+      "extraction_t": 3300,
+      "ajouts_t": 5300,
+      "ajouts_par_an_t": 5300,
+      "ajouts_sur_extraction": 1.61,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cobalt",
+      "periode": "1999-2004",
+      "reserves_debut_t": 4500000,
+      "reserves_fin_t": 7000000.0,
+      "variation_t": 2500000.0,
+      "extraction_t": 253300,
+      "ajouts_t": 2753300,
+      "ajouts_par_an_t": 550660,
+      "ajouts_sur_extraction": 10.87,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cobalt",
+      "periode": "2004-2009",
+      "reserves_debut_t": 7000000,
+      "reserves_fin_t": 6600000.0,
+      "variation_t": -400000.0,
+      "extraction_t": 370000,
+      "ajouts_t": -30000,
+      "ajouts_par_an_t": -6000,
+      "ajouts_sur_extraction": -0.08,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cobalt",
+      "periode": "2009-2014",
+      "reserves_debut_t": 6600000,
+      "reserves_fin_t": 7200000.0,
+      "variation_t": 600000.0,
+      "extraction_t": 526800,
+      "ajouts_t": 1126800,
+      "ajouts_par_an_t": 225360,
+      "ajouts_sur_extraction": 2.14,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cobalt",
+      "periode": "2014-2019",
+      "reserves_debut_t": 7200000,
+      "reserves_fin_t": 7000000.0,
+      "variation_t": -200000.0,
+      "extraction_t": 669000,
+      "ajouts_t": 469000,
+      "ajouts_par_an_t": 93800,
+      "ajouts_sur_extraction": 0.7,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cobalt",
+      "periode": "2019-2024",
+      "reserves_debut_t": 7000000,
+      "reserves_fin_t": 11000000.0,
+      "variation_t": 4000000.0,
+      "extraction_t": 1032000,
+      "ajouts_t": 5032000,
+      "ajouts_par_an_t": 1006400,
+      "ajouts_sur_extraction": 4.88,
+      "fin_au_moins": false
+    },
+    {
+      "minerai": "Cobalt",
+      "periode": "2024-2025",
+      "reserves_debut_t": 11000000,
+      "reserves_fin_t": 12000000.0,
+      "variation_t": 1000000.0,
+      "extraction_t": 310000,
+      "ajouts_t": 1310000,
+      "ajouts_par_an_t": 1310000,
+      "ajouts_sur_extraction": 4.23,
+      "fin_au_moins": false
     }
   ],
   "modele": [
@@ -767,1093 +1447,1253 @@
       "metal": "Palladium",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 133,
+      "avec_ajouts": 241.0,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Palladium",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 133,
+      "avec_ajouts": 240.0,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Palladium",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 133,
+      "avec_ajouts": 241.0,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Palladium",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 64.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 61,
+      "avec_ajouts": 65.0,
+      "avec_ajouts_recents": 70.0
     },
     {
       "metal": "Palladium",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 65.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 63,
+      "avec_ajouts": 67.0,
+      "avec_ajouts_recents": 71.0
     },
     {
       "metal": "Palladium",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 67.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 65,
+      "avec_ajouts": 69.0,
+      "avec_ajouts_recents": 73.0
     },
     {
       "metal": "Palladium",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 43.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 42,
+      "avec_ajouts": 44.0,
+      "avec_ajouts_recents": 46.0
     },
     {
       "metal": "Palladium",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 44.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 43,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 47.0
     },
     {
       "metal": "Palladium",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 45.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 44,
+      "avec_ajouts": 46.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Palladium",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": 21.0,
+      "avec_ajouts_recents": 22.0
     },
     {
       "metal": "Palladium",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": 21.0,
+      "avec_ajouts_recents": 22.0
     },
     {
       "metal": "Palladium",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": 21.0,
+      "avec_ajouts_recents": 22.0
     },
     {
       "metal": "Palladium",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 132,
+      "avec_ajouts": 239.0,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Palladium",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 132,
+      "avec_ajouts": 239.0,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Palladium",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": NaN,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 132,
+      "avec_ajouts": 240.0,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Étain",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 48.0,
+      "avec_ajouts_recents": 154.0
     },
     {
       "metal": "Étain",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 48.0,
+      "avec_ajouts_recents": 154.0
     },
     {
       "metal": "Étain",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 48.0,
+      "avec_ajouts_recents": 154.0
     },
     {
       "metal": "Étain",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 69.0
     },
     {
       "metal": "Étain",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 71.0
     },
     {
       "metal": "Étain",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 46.0,
+      "avec_ajouts_recents": 73.0
     },
     {
       "metal": "Étain",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 37.0,
+      "avec_ajouts_recents": 46.0
     },
     {
       "metal": "Étain",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 47.0
     },
     {
       "metal": "Étain",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Étain",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 14.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 20.0,
+      "avec_ajouts_recents": 22.0
     },
     {
       "metal": "Étain",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 14.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 20.0,
+      "avec_ajouts_recents": 22.0
     },
     {
       "metal": "Étain",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 14.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 20.0,
+      "avec_ajouts_recents": 22.0
     },
     {
       "metal": "Étain",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 47.0,
+      "avec_ajouts_recents": 154.0
     },
     {
       "metal": "Étain",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 47.0,
+      "avec_ajouts_recents": 154.0
     },
     {
       "metal": "Étain",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 15.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 48.0,
+      "avec_ajouts_recents": 154.0
     },
     {
       "metal": "Cuivre",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0,
+      "avec_ajouts_recents": 66.0
     },
     {
       "metal": "Cuivre",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0,
+      "avec_ajouts_recents": 66.0
     },
     {
       "metal": "Cuivre",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0,
+      "avec_ajouts_recents": 66.0
     },
     {
       "metal": "Cuivre",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": 97.0
+      "sans_ajouts": 30,
+      "avec_ajouts": 62.0,
+      "avec_ajouts_recents": 61.0
     },
     {
       "metal": "Cuivre",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": 99.0
+      "sans_ajouts": 30,
+      "avec_ajouts": 63.0,
+      "avec_ajouts_recents": 61.0
     },
     {
       "metal": "Cuivre",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": 102.0
+      "sans_ajouts": 30,
+      "avec_ajouts": 63.0,
+      "avec_ajouts_recents": 62.0
     },
     {
       "metal": "Cuivre",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 29.0,
-      "avec_decouvertes": 56.0
+      "sans_ajouts": 29,
+      "avec_ajouts": 47.0,
+      "avec_ajouts_recents": 46.0
     },
     {
       "metal": "Cuivre",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 29.0,
-      "avec_decouvertes": 57.0
+      "sans_ajouts": 29,
+      "avec_ajouts": 47.0,
+      "avec_ajouts_recents": 47.0
     },
     {
       "metal": "Cuivre",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 29.0,
-      "avec_decouvertes": 58.0
+      "sans_ajouts": 29,
+      "avec_ajouts": 48.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Cuivre",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 24.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 23.0,
+      "avec_ajouts_recents": 23.0
     },
     {
       "metal": "Cuivre",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": 24.0
+      "sans_ajouts": 21,
+      "avec_ajouts": 23.0,
+      "avec_ajouts_recents": 23.0
     },
     {
       "metal": "Cuivre",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": 24.0
+      "sans_ajouts": 21,
+      "avec_ajouts": 23.0,
+      "avec_ajouts_recents": 23.0
     },
     {
       "metal": "Cuivre",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0,
+      "avec_ajouts_recents": 65.0
     },
     {
       "metal": "Cuivre",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0,
+      "avec_ajouts_recents": 66.0
     },
     {
       "metal": "Cuivre",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 30.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 30,
+      "avec_ajouts": 68.0,
+      "avec_ajouts_recents": 66.0
     },
     {
       "metal": "Argent",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0,
+      "avec_ajouts_recents": 60.0
     },
     {
       "metal": "Argent",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0,
+      "avec_ajouts_recents": 60.0
     },
     {
       "metal": "Argent",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0,
+      "avec_ajouts_recents": 60.0
     },
     {
       "metal": "Argent",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 96.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 61.0,
+      "avec_ajouts_recents": 57.0
     },
     {
       "metal": "Argent",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 98.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 61.0,
+      "avec_ajouts_recents": 58.0
     },
     {
       "metal": "Argent",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 101.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 62.0,
+      "avec_ajouts_recents": 58.0
     },
     {
       "metal": "Argent",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 55.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 47.0,
+      "avec_ajouts_recents": 46.0
     },
     {
       "metal": "Argent",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 56.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 48.0,
+      "avec_ajouts_recents": 47.0
     },
     {
       "metal": "Argent",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": 57.0
+      "sans_ajouts": 20,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Argent",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 24.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 24.0,
+      "avec_ajouts_recents": 24.0
     },
     {
       "metal": "Argent",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 24.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 24.0,
+      "avec_ajouts_recents": 24.0
     },
     {
       "metal": "Argent",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 24.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 24.0,
+      "avec_ajouts_recents": 24.0
     },
     {
       "metal": "Argent",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0,
+      "avec_ajouts_recents": 60.0
     },
     {
       "metal": "Argent",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0,
+      "avec_ajouts_recents": 60.0
     },
     {
       "metal": "Argent",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 20.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 20,
+      "avec_ajouts": 64.0,
+      "avec_ajouts_recents": 60.0
     },
     {
       "metal": "Or",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0,
+      "avec_ajouts_recents": 87.0
     },
     {
       "metal": "Or",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0,
+      "avec_ajouts_recents": 87.0
     },
     {
       "metal": "Or",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0,
+      "avec_ajouts_recents": 87.0
     },
     {
       "metal": "Or",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 74.0
     },
     {
       "metal": "Or",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 75.0
     },
     {
       "metal": "Or",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 76.0
     },
     {
       "metal": "Or",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 44.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Or",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 44.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Or",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 54.0
     },
     {
       "metal": "Or",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 20.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 24.0,
+      "avec_ajouts_recents": 25.0
     },
     {
       "metal": "Or",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 20.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 24.0,
+      "avec_ajouts_recents": 25.0
     },
     {
       "metal": "Or",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 20.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 24.0,
+      "avec_ajouts_recents": 25.0
     },
     {
       "metal": "Or",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0,
+      "avec_ajouts_recents": 87.0
     },
     {
       "metal": "Or",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0,
+      "avec_ajouts_recents": 87.0
     },
     {
       "metal": "Or",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 22.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 50.0,
+      "avec_ajouts_recents": 87.0
     },
     {
       "metal": "Nickel",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 81.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 81.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 82.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 61.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 52.0
     },
     {
       "metal": "Nickel",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 62.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 52.0
     },
     {
       "metal": "Nickel",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 63.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 52.0
     },
     {
       "metal": "Nickel",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 29.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 28.0,
+      "avec_ajouts_recents": 30.0
     },
     {
       "metal": "Nickel",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 29.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 28.0,
+      "avec_ajouts_recents": 30.0
     },
     {
       "metal": "Nickel",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 29.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 28.0,
+      "avec_ajouts_recents": 30.0
     },
     {
       "metal": "Nickel",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Nickel",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 22.0,
-      "avec_decouvertes": 83.0
+      "sans_ajouts": 22,
+      "avec_ajouts": 38.0,
+      "avec_ajouts_recents": 53.0
     },
     {
       "metal": "Antimoine",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Antimoine",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 21.0,
-      "avec_decouvertes": NaN
+      "sans_ajouts": 21,
+      "avec_ajouts": NaN,
+      "avec_ajouts_recents": NaN
     },
     {
       "metal": "Plomb",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 33.0,
+      "avec_ajouts_recents": 33.0
     },
     {
       "metal": "Plomb",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 33.0,
+      "avec_ajouts_recents": 33.0
     },
     {
       "metal": "Plomb",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 33.0,
+      "avec_ajouts_recents": 33.0
     },
     {
       "metal": "Plomb",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Plomb",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 18.0,
-      "avec_decouvertes": 26.0
+      "sans_ajouts": 18,
+      "avec_ajouts": 49.0,
+      "avec_ajouts_recents": 48.0
     },
     {
       "metal": "Zinc",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 33.0,
+      "avec_ajouts_recents": 31.0
     },
     {
       "metal": "Zinc",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 33.0,
+      "avec_ajouts_recents": 31.0
     },
     {
       "metal": "Zinc",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 33.0,
+      "avec_ajouts_recents": 31.0
     },
     {
       "metal": "Zinc",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Zinc",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 17.0,
-      "avec_decouvertes": 19.0
+      "sans_ajouts": 17,
+      "avec_ajouts": 45.0,
+      "avec_ajouts_recents": 36.0
     },
     {
       "metal": "Cobalt",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 3,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 5,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "1. parc stable (renouvellement seul)",
       "duree_de_vie": 9,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 3,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 5,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "2. ralentissement fort (+15 %/an)",
       "duree_de_vie": 9,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 3,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 5,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
       "duree_de_vie": 9,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 3,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 35.0
     },
     {
       "metal": "Cobalt",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 5,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 35.0
     },
     {
       "metal": "Cobalt",
       "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
       "duree_de_vie": 9,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 35.0
     },
     {
       "metal": "Cobalt",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 3,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 5,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     },
     {
       "metal": "Cobalt",
       "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
       "duree_de_vie": 9,
-      "reserves_figees": 19.0,
-      "avec_decouvertes": 27.0
+      "sans_ajouts": 19,
+      "avec_ajouts": 26.0,
+      "avec_ajouts_recents": 37.0
     }
   ],
   "sans_gpu": {
     "Palladium": {
-      "reserves_figees": null,
-      "avec_decouvertes": null
+      "sans_ajouts": 133,
+      "avec_ajouts": 240,
+      "avec_ajouts_recents": null
     },
     "Étain": {
-      "reserves_figees": 20,
-      "avec_decouvertes": 15
+      "sans_ajouts": 20,
+      "avec_ajouts": 48,
+      "avec_ajouts_recents": 154
     },
     "Cuivre": {
-      "reserves_figees": 30,
-      "avec_decouvertes": null
+      "sans_ajouts": 30,
+      "avec_ajouts": 68,
+      "avec_ajouts_recents": 66
     },
     "Argent": {
-      "reserves_figees": 20,
-      "avec_decouvertes": null
+      "sans_ajouts": 20,
+      "avec_ajouts": 64,
+      "avec_ajouts_recents": 60
     },
     "Or": {
-      "reserves_figees": 18,
-      "avec_decouvertes": 22
+      "sans_ajouts": 18,
+      "avec_ajouts": 50,
+      "avec_ajouts_recents": 87
     },
     "Nickel": {
-      "reserves_figees": 22,
-      "avec_decouvertes": 83
+      "sans_ajouts": 22,
+      "avec_ajouts": 38,
+      "avec_ajouts_recents": 53
     },
     "Antimoine": {
-      "reserves_figees": 21,
-      "avec_decouvertes": null
+      "sans_ajouts": 21,
+      "avec_ajouts": null,
+      "avec_ajouts_recents": null
     },
     "Plomb": {
-      "reserves_figees": 18,
-      "avec_decouvertes": 26
+      "sans_ajouts": 18,
+      "avec_ajouts": 49,
+      "avec_ajouts_recents": 48
     },
     "Zinc": {
-      "reserves_figees": 17,
-      "avec_decouvertes": 19
+      "sans_ajouts": 17,
+      "avec_ajouts": 45,
+      "avec_ajouts_recents": 36
     },
     "Cobalt": {
-      "reserves_figees": 19,
-      "avec_decouvertes": 27
+      "sans_ajouts": 19,
+      "avec_ajouts": 26,
+      "avec_ajouts_recents": 37
     }
   }
 }

@@ -154,7 +154,7 @@ METAUX = {  # élément : (nom, colonne Our World in Data, matière USGS, détai
     "Pb": ("Plomb", "production_lead_mine_tonnes", "Lead", "Mine production: rounded", "Plomb"),
     "Ag": ("Argent", "production_silver_mine_tonnes", "Silver", "Mine production: rounded", "Argent"),
     "Pd": ("Palladium", "production_platinum_group_metals_mine__palladium_tonnes", "Palladium",
-           "Mine production: Palladium, rounded", None),
+           "Mine production: Palladium, rounded", "Platinoïdes"),
     "Sb": ("Antimoine", "production_antimony_mine_tonnes", "Antimony", "Mine production: rounded", None),
     "Au": ("Or", "production_gold_mine_tonnes", "Gold", "Mine production: rounded", "Or"),
     "Co": ("Cobalt", "production_cobalt_mine_tonnes", "Cobalt", "Mine production: rounded", "Cobalt"),
@@ -171,20 +171,53 @@ def premiere_annee(serie, seuil):
     return next((t for t in sorted(serie) if serie[t] >= seuil), None)
 
 
-lignes = []
+def ajouts_historiques(nom_hist, col, reserves_2025, ext_2025, au_moins_2025):
+    """Les réserves USGS sont des réserves RESTANTES : chaque édition a déjà retiré ce qui a été extrait.
+    Ajouts bruts entre deux éditions = réserves(fin) - réserves(début) + extraction cumulée entre les deux
+    (découvertes et réévaluations dues aux prix et aux techniques). Dernier point : 2025, d'après USGS 2026."""
+    hc = hist[hist.minerai == nom_hist].sort_values("annee_donnees")
+    k = np.where(hc.unite == "milliers de t", 1000, 1)
+    an = list(hc.annee_donnees) + [2025]
+    rv = list(hc.reserves * k) + [reserves_2025]
+    pr = list(hc.production * k) + [ext_2025]
+    am = list(hc.au_moins.astype(bool)) + [au_moins_2025]
+    out = []
+    for i in range(1, len(an)):
+        a, b = an[i - 1], an[i]
+        if col:      # extraction annuelle d'Our World in Data (USGS et BGS, chiffres révisés) ; 2025 : USGS 2026
+            ext = float(monde[col].loc[a + 1:min(b, 2024)].sum()) + (ext_2025 if b == 2025 else 0)
+        else:        # platinoïdes : platine + palladium, seulement dans les éditions USGS ; interpolation linéaire
+            ext = (b - a) * (pr[i - 1] + pr[i]) / 2
+        aj = rv[i] - rv[i - 1] + ext
+        out.append({"minerai": nom_hist, "periode": f"{a}-{b}", "reserves_debut_t": rv[i - 1], "reserves_fin_t": rv[i],
+                    "variation_t": rv[i] - rv[i - 1], "extraction_t": round(ext), "ajouts_t": round(aj),
+                    "ajouts_par_an_t": round(aj / (b - a)), "ajouts_sur_extraction": round(aj / ext, 2),
+                    "fin_au_moins": bool(am[i])})
+    return out
+
+
+lignes, table_ajouts = [], []
 for el, (nom, col, mat, det, nom_hist) in METAUX.items():
     grammes = float(comp.get(el, 0))
     prod24, _ = usgs(mat, "Production", det, 2024)
     prod25, _ = usgs(mat, "Production", det, 2025)
-    if el == "Pd":   # pas de réserves séparées : tous les platinoïdes (borne haute)
+    if el == "Pd":   # pas de réserves de palladium seul : bilan sur tous les platinoïdes (réserves, ajouts, extraction)
         reserves, au_moins = usgs("Platinum-Group Metals", "Reserves", "PGM reserves: rounded", 2025)
+        ext25 = prod25 + usgs("Platinum", "Production", "Mine production: Platinum, rounded", 2025)[0]
+        hc = hist[hist.minerai == nom_hist].sort_values("annee_donnees")
+        g_ext, _ = taux(pd.Series(hc.production.values, index=hc.annee_donnees.values))   # OWID : palladium depuis 2020 seulement
     else:
         reserves, au_moins = usgs(mat, "Reserves", "Reserves: rounded", 2025)
-    g_ext, _ = taux(monde[col].dropna().loc[2000:2024])
-    h_res = None
+        ext25 = prod25
+        g_ext, _ = taux(monde[col].dropna().loc[2000:2024])
+    h_res, aj_moy, aj_rec = None, None, None
     if nom_hist:
         hc = hist[hist.minerai == nom_hist].sort_values("annee_donnees")
         h_res, _ = taux(pd.Series(hc.reserves.values, index=hc.annee_donnees.values))
+        ta = ajouts_historiques(nom_hist, None if el == "Pd" else col, reserves, ext25, au_moins)
+        table_ajouts += ta
+        aj_moy = sum(t_["ajouts_t"] for t_ in ta) / (2025 - 1999)                                 # moyenne 1999-2025
+        aj_rec = sum(t_["ajouts_t"] for t_ in ta if int(t_["periode"][:4]) >= 2019) / (2025 - 2019)  # 2019-2025
     t24 = grammes * float(ventes.loc[2024]) / 1e6
     seuils = {}
     for nom_s in NOMS:     # première année où la part atteint 1 %, 10 %, 100 % de la production de 2024
@@ -200,8 +233,9 @@ for el, (nom, col, mat, det, nom_hist) in METAUX.items():
         "annees_seuils": seuils,
         "part_plancher_parc_stable": grammes * plancher[DUREE] / 1e6 / prod24,
         "production_2024_t": prod24, "production_2025_t": prod25, "reserves_t": reserves, "reserves_au_moins": au_moins,
-        "annees_rythme_constant": round(reserves / prod25), "croissance_extraction": round(g_ext, 4),
-        "croissance_reserves": None if h_res is None else round(h_res, 4)})
+        "extraction_bilan_2025_t": ext25, "annees_rythme_constant": round(reserves / ext25),
+        "croissance_extraction": round(g_ext, 4), "croissance_reserves": None if h_res is None else round(h_res, 4),
+        "ajouts_moyens_t_an": aj_moy, "ajouts_recents_t_an": aj_rec})
 m = pd.DataFrame(lignes).sort_values("part_production_2024", ascending=False)
 print("\n3. Parts de la production mondiale :")
 print(m[["metal", "g_par_carte", "tonnes_ventes_2024", "part_production_2024", "part_supercalculateurs_seuls_2024",
@@ -209,59 +243,70 @@ print(m[["metal", "g_par_carte", "tonnes_ventes_2024", "part_production_2024", "
 for nom_s in NOMS:
     print("  ", nom_s, {r_.metal: r_.annees_seuils[nom_s] for _, r_ in m.head(4).iterrows()})
 
+table_ajouts = pd.DataFrame(table_ajouts)
+table_ajouts.to_csv(R / "reserves_ajouts.csv", index=False)
+print("\n3 bis. Ajouts bruts aux réserves (réserves fin - réserves début + extraction) :")
+print(table_ajouts[["minerai", "periode", "variation_t", "extraction_t", "ajouts_par_an_t", "ajouts_sur_extraction"]].to_string(index=False))
+print(m[["metal", "extraction_bilan_2025_t", "ajouts_moyens_t_an", "ajouts_recents_t_an", "croissance_extraction"]].to_string(index=False))
+
 # =====================================================================================
-# 4. Modèle d'épuisement : extraction du reste du monde + GPU, contre les réserves
+# 4. Bilan annuel des réserves : R(t) = R(t-1) + ajouts - extraction (reste du monde + GPU)
 # =====================================================================================
+SANS_PUCE = {t: 0.0 for t in range(2025, 2400)}
 
 
-def annees_epuisement(x, ventes_proj, h_res=0.0, horizon=300):
-    """Première année n (n = 1 pour 2026) où l'extraction cumulée dépasse les réserves.
-    extraction(n) = (production 2025 - GPU 2025) x (1 + croissance de l'extraction)^n  +  GPU(2025 + n)
-    réserves(n)   = réserves 2025 x (1 + croissance des réserves)^n"""
+def bilan(x, ventes_proj, ajouts=0.0, horizon=300):
+    """Bilan annuel des réserves restantes, en tonnes, à partir de celles de fin 2025 (USGS 2026) :
+        R(2025 + n) = R(2025 + n - 1) + ajouts - extraction(n)
+        extraction(n) = (extraction 2025 - GPU 2025) x (1 + croissance de l'extraction)^n + GPU(2025 + n)
+    Rend la première année n (n = 1 pour 2026) où R <= 0, ou None si pas avant l'horizon, et la trajectoire de R."""
     gpu = lambda t: x.g_par_carte * ventes_proj[t] / 1e6
-    reste = x.production_2025_t - gpu(2025)
-    cumul = 0.0
+    reste = x.extraction_bilan_2025_t - gpu(2025)
+    traj = [x.reserves_t]
     for n in range(1, horizon + 1):
-        cumul += reste * (1 + x.croissance_extraction) ** n + gpu(2025 + n)
-        if cumul >= x.reserves_t * (1 + h_res) ** n:
-            return n
-    return None
+        traj.append(traj[-1] + ajouts - reste * (1 + x.croissance_extraction) ** n - gpu(2025 + n))
+        if traj[-1] <= 0:
+            return n, traj
+    return None, traj
 
 
-modele = []
-for _, x in m.iterrows():
-    for nom_s in SCEN:
-        for L in DUREES:
-            s_proj = proj[(nom_s, L)][0]
-            modele.append({"metal": x.metal, "scenario": nom_s, "duree_de_vie": L,
-                           "reserves_figees": annees_epuisement(x, s_proj),
-                           "avec_decouvertes": None if x.croissance_reserves is None else
-                           annees_epuisement(x, s_proj, x.croissance_reserves)})
-modele = pd.DataFrame(modele)
-# référence : sans aucune puce
-sans = {x.metal: (annees_epuisement(x, {t: 0.0 for t in range(2025, 2400)}),
-                  None if x.croissance_reserves is None else annees_epuisement(x, {t: 0.0 for t in range(2025, 2400)}, x.croissance_reserves))
+def annees(x, ventes_proj, ajouts):
+    """Années avant épuisement ; ajouts : 'aucun', 'moyens' (1999-2025) ou 'recents' (2019-2025)."""
+    if ajouts == "aucun":
+        return bilan(x, ventes_proj)[0]
+    a = x.ajouts_moyens_t_an if ajouts == "moyens" else x.ajouts_recents_t_an
+    return None if pd.isna(a) else bilan(x, ventes_proj, a)[0]
+
+
+modele = pd.DataFrame([{"metal": x.metal, "scenario": nom_s, "duree_de_vie": L,
+                        "sans_ajouts": annees(x, proj[(nom_s, L)][0], "aucun"),
+                        "avec_ajouts": annees(x, proj[(nom_s, L)][0], "moyens"),
+                        "avec_ajouts_recents": annees(x, proj[(nom_s, L)][0], "recents")}
+                       for _, x in m.iterrows() for nom_s in SCEN for L in DUREES])
+sans = {x.metal: {q: annees(x, SANS_PUCE, a) for q, a in
+                  [("sans_ajouts", "aucun"), ("avec_ajouts", "moyens"), ("avec_ajouts_recents", "recents")]}
         for _, x in m.iterrows()}
 cinq = modele[modele.duree_de_vie == DUREE]
-tab_f = cinq.pivot(index="metal", columns="scenario", values="reserves_figees")[list(SCEN)]
-tab_d = cinq.pivot(index="metal", columns="scenario", values="avec_decouvertes")[list(SCEN)]
-tab_f.insert(0, "sans GPU", [sans[k][0] for k in tab_f.index])
-tab_d.insert(0, "sans GPU", [sans[k][1] for k in tab_d.index])
-print(f"\n4. Années avant épuisement (durée de vie {DUREE} ans) — réserves figées :\n", tab_f.to_string())
-print("Avec découvertes :\n", tab_d.to_string())
+tabs = {}
+for q in ["sans_ajouts", "avec_ajouts", "avec_ajouts_recents"]:
+    tabs[q] = cinq.pivot(index="metal", columns="scenario", values=q)[list(SCEN)]
+    tabs[q].insert(0, "sans GPU", [sans[k][q] for k in tabs[q].index])
+    print(f"\n4. Années avant épuisement (durée de vie {DUREE} ans) — {q} :\n", tabs[q].to_string())
+tab_f, tab_d = tabs["sans_ajouts"], tabs["avec_ajouts"]
 for nom_s in NOMS[1:]:
-    t_ = modele[modele.scenario == nom_s].pivot(index="metal", columns="duree_de_vie", values=["reserves_figees", "avec_decouvertes"])
+    t_ = modele[modele.scenario == nom_s].pivot(index="metal", columns="duree_de_vie", values=["sans_ajouts", "avec_ajouts"])
     print(f"Sensibilité à la durée de vie — {nom_s} :\n", t_.to_string())
-sens_tau = pd.DataFrame([{"metal": x.metal, "tau": tau, "reserves_figees": annees_epuisement(x, proj_tau[tau]),
-                          "avec_decouvertes": None if x.croissance_reserves is None else annees_epuisement(x, proj_tau[tau], x.croissance_reserves)}
+sens_tau = pd.DataFrame([{"metal": x.metal, "tau": tau, "sans_ajouts": annees(x, proj_tau[tau], "aucun"),
+                          "avec_ajouts": annees(x, proj_tau[tau], "moyens")}
                          for _, x in m.iterrows() for tau in TAUS])
 print("Sensibilité de la courbe en S à tau (durée de vie 5 ans) :\n",
-      sens_tau.pivot(index="metal", columns="tau", values=["reserves_figees", "avec_decouvertes"]).to_string())
+      sens_tau.pivot(index="metal", columns="tau", values=["sans_ajouts", "avec_ajouts"]).to_string())
 res["sensibilite_tau"] = sens_tau.to_dict(orient="records")
 
 res["metaux"] = m.to_dict(orient="records")
+res["ajouts_historiques"] = table_ajouts.to_dict(orient="records")
 res["modele"] = modele.to_dict(orient="records")
-res["sans_gpu"] = {k: {"reserves_figees": a, "avec_decouvertes": b} for k, (a, b) in sans.items()}
+res["sans_gpu"] = sans
 
 # =====================================================================================
 # Figures
@@ -320,11 +365,11 @@ fig.tight_layout(); fig.savefig(F / "gpu_3_part_production.png"); plt.close(fig)
 
 # D. années avant épuisement
 noms_col = ["sans GPU"] + NOMS
-sans_decouv = set(m.loc[m.croissance_reserves.isna(), "metal"])
+sans_decouv = set(m.loc[m.ajouts_moyens_t_an.isna(), "metal"])
 ordre = tab_f[NOMS[3]].astype(float).sort_values(ascending=False).index
 yy = np.arange(len(ordre))
 fig, axs = plt.subplots(1, 2, figsize=(14, 6.5), sharey=True)
-for ax, tab, titre in [(axs[0], tab_f, "Réserves connues aujourd'hui"), (axs[1], tab_d, "Avec découvertes (tendance 2000-2025)")]:
+for ax, tab, titre in [(axs[0], tab_f, "Sans ajouts : réserves connues fin 2025"), (axs[1], tab_d, "Avec ajouts au rythme moyen 1999-2025")]:
     for k, (nom_s, coul) in enumerate(zip(noms_col, ["#d9dde1"] + COUL)):
         val = tab.loc[ordre, nom_s].astype(float).fillna(300)
         if tab is tab_d:
@@ -333,15 +378,15 @@ for ax, tab, titre in [(axs[0], tab_f, "Réserves connues aujourd'hui"), (axs[1]
     if tab is tab_d:
         for yi, mt in zip(yy, ordre):
             if mt in sans_decouv:
-                ax.text(5, yi, "pas de donnée sur les découvertes", va="center", fontsize=8, color="#555")
+                ax.text(5, yi, "pas d'historique des réserves", va="center", fontsize=8, color="#555")
     ax.set_yticks(yy); ax.set_yticklabels(ordre)
     ax.set(xlim=(0, 310), xlabel="années avant épuisement (barre à 300 = plus de 300 ans)", title=titre)
 axs[0].legend(fontsize=7.5, title=f"parc de puces (durée de vie {DUREE} ans)", title_fontsize=8, loc="upper right")
 fig.tight_layout(); fig.savefig(F / "gpu_4_epuisement.png"); plt.close(fig)
 
 # E. l'essentiel : les quatre métaux sensibles aux GPU, une barre par scénario
-SENSIBLES = [("Palladium", tab_f, "réserves connues"), ("Cuivre", tab_d, "avec découvertes"),
-             ("Argent", tab_d, "avec découvertes"), ("Nickel", tab_d, "avec découvertes")]
+SENSIBLES = [("Palladium", tab_d, "avec ajouts"), ("Cuivre", tab_d, "avec ajouts"),
+             ("Argent", tab_d, "avec ajouts"), ("Étain", tab_d, "avec ajouts")]
 cols = ["sans GPU", NOMS[0], NOMS[4], NOMS[1], NOMS[2], NOMS[3]]
 etiq = ["sans GPU", "1. parc stable", "5. courbe en S", "2. +15 %/an", f"3. +{r_recent:.0%}/an (récent)", f"4. +{r_puces:.0%}/an (historique)"]
 coul5 = ["#d9dde1", "#9aa4ad", "#c27a2a", "#8fb6f0", "#4f8ee6", "#1c4fa3"]
@@ -355,8 +400,29 @@ for ax, (mt, tab, quoi) in zip(axs, SENSIBLES):
         ax.text(min(150, 150 if pd.isna(v_) else float(v_)), yi, txt, va="center", fontsize=8)
     ax.set(xlim=(0, 230), title=f"{mt} ({quoi})", xlabel="années avant épuisement")
     ax.set_yticks(range(len(cols))[::-1]); ax.set_yticklabels(etiq)
-fig.suptitle("Dans combien d'années les réserves seraient épuisées, selon la croissance des puces d'IA", y=1.0)
+fig.suptitle("Dans combien d'années les réserves seraient épuisées (bilan annuel, ajouts au rythme moyen 1999-2025)", y=1.0)
 fig.tight_layout(); fig.savefig(F / "gpu_5_epuisement_essentiel.png", bbox_inches="tight"); plt.close(fig)
+
+# F. évolution des réserves : passé (éditions USGS) et bilan annuel futur
+NOM_HIST = {v[0]: v[4] for v in METAUX.values()}
+fig, axs = plt.subplots(1, 4, figsize=(16, 4.4))
+for ax, (mt, _, _) in zip(axs, SENSIBLES):
+    x = m.set_index("metal").loc[mt]
+    ta = table_ajouts[table_ajouts.minerai == NOM_HIST[mt]]
+    ech, unite = (1e6, "millions de t") if x.reserves_t > 1e7 else (1e3, "milliers de t")
+    ans_h = [int(p_[:4]) for p_ in ta.periode] + [2025]
+    ax.plot(ans_h, (list(ta.reserves_debut_t) + [ta.reserves_fin_t.iat[-1]]) / np.array(ech), "o-", color="black",
+            ms=4, label="réserves restantes (éditions USGS)")
+    for nom_s, coul, vp in [("sans GPU", "#d9dde1", SANS_PUCE)] + [(n_, c_, proj[(n_, DUREE)][0]) for n_, c_ in zip(NOMS, COUL)]:
+        traj = np.maximum(bilan(x, vp, x.ajouts_moyens_t_an)[1][:101], 0) / ech
+        ax.plot(range(2025, 2025 + len(traj)), traj, color=coul, lw=2.4 if nom_s == "sans GPU" else 1.6, label=nom_s)
+    traj = np.maximum(bilan(x, SANS_PUCE)[1][:101], 0) / ech
+    ax.plot(range(2025, 2025 + len(traj)), traj, color="#555", ls="--", lw=1, label="sans GPU et sans ajouts")
+    ax.set(xlim=(1995, 2125), ylim=(0, None), ylabel=f"réserves ({unite})",
+           title=mt + (" (tous les platinoïdes)" if mt == "Palladium" else ""))
+axs[0].legend(fontsize=6.5, loc="lower left")
+fig.suptitle(f"Réserves restantes : passé (USGS) et bilan annuel futur, ajouts au rythme moyen 1999-2025 (durée de vie {DUREE} ans)", y=1.0)
+fig.tight_layout(); fig.savefig(F / "gpu_6_bilan_reserves.png", bbox_inches="tight"); plt.close(fig)
 
 (R / "gpu_minerais.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
 print("\nFigures dans figures/gpu_*.png, chiffres dans resultats/gpu_minerais.json")

@@ -26,7 +26,7 @@ d'être citées ou n'indiquent pas de licence.
 | `epoch_ml_hardware.csv` | [Epoch AI, Machine Learning Hardware](https://epoch.ai/data/machine-learning-hardware) | Puces d'IA : date, performance, consommation | CC BY |
 | `composition/` | [Falk et al. (2025)](https://arxiv.org/abs/2509.00093), [données](https://github.com/sophia-falk/more-than-carbon) | Composition élémentaire mesurée (ICP-OES) d'une carte NVIDIA A100 démontée : 34 éléments, en grammes. `composition_a100.csv` et `composition_a100_total.csv` sont extraits du fichier Excel par `extraire_composition_a100.py` | CC BY-SA 4.0 (à citer, et fichiers dérivés sous la même licence) |
 | `usgs_mcs2026_commodities.csv` | [USGS, Mineral Commodity Summaries 2026](https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release) | Réserves et production mondiales des minerais en 2025 | Domaine public |
-| `usgs_mcs_anciens/` et `usgs_reserves_historique.csv` | USGS, éditions 2000, 2005, 2010, 2015, 2020 et 2025 | Réserves et production mondiales de 9 minerais, relevées dans chaque édition (évolution des réserves = les découvertes) | Domaine public |
+| `usgs_mcs_anciens/` et `usgs_reserves_historique.csv` | USGS, éditions 2000, 2005, 2010, 2015, 2020 et 2025 | Réserves restantes et production mondiales de 9 minerais et des platinoïdes, relevées dans chaque édition (avec l'extraction, elles donnent les ajouts aux réserves : découvertes et réévaluations) | Domaine public |
 | `owid_minerals.parquet` | [Our World in Data, minerais](https://ourworldindata.org/explorers/minerals) (d'après USGS et BGS) | Extraction mondiale de chaque minerai depuis 1900 | CC BY |
 | `energie/eia_extrait.csv` | [EIA, données internationales](https://www.eia.gov/opendata/bulk/INTL.zip) | Production mondiale de charbon et de gaz (tonnes, m³, énergie), réserves de charbon, électricité nucléaire. Extrait par `extraire_eia.py` du fichier complet (129 Mo, à télécharger dans `energie/eia/`) | Domaine public |
 | `energie/owid_*-proved-reserves.csv` | Our World in Data, d'après l'EIA | Réserves de gaz et de pétrole 1980-2021, de charbon 2008-2023, par pays | CC BY |
@@ -58,7 +58,7 @@ Premiers pré-traitements d'Epoch AI (Quentin) : `Data.py` (filtrage des colonne
 descriptives), `graph.py` (nombre de supercalculateurs par pays).
 
 Analyse des minerais des GPU : `gpu_minerais.py` (ventes de puces d'Epoch AI, rythme des supercalculateurs, parc de
-puces avec renouvellement, métaux de l'A100, part de la production mondiale, années de réserves selon le rythme des GPU), à lancer depuis la racine avec `python code/gpu_minerais.py`.
+puces avec renouvellement, métaux de l'A100, part de la production mondiale, bilan annuel des réserves : réserves + ajouts − extraction, selon le rythme des GPU), à lancer depuis la racine avec `python code/gpu_minerais.py`.
 Explication complète, relations et limites dans `ANALYSE_GPU_MINERAIS.md` ; figures dans `figures/gpu_*.png`, chiffres
-dans `resultats/gpu_minerais.json`. Données ajoutées pour cette analyse : `donnees/epoch_ventes_puces/` (Epoch AI, ventes de
+dans `resultats/gpu_minerais.json` et `resultats/reserves_ajouts.csv`. Données ajoutées pour cette analyse : `donnees/epoch_ventes_puces/` (Epoch AI, ventes de
 puces d'IA, CC BY 4.0) et `donnees/duree_de_vie/sources_duree_de_vie.csv` (durée de vie des puces, avec les sources).
