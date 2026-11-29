@@ -537,28 +537,41 @@ Ce qu'on en retient :
 
 ## 6. Ce qu'on peut en conclure
 
-- **En comptant toutes les puces vendues**, les GPU demandent déjà **0,7 % du palladium** extrait dans le monde (2024),
-  et environ 0,05 % du cuivre et de l'étain : 9 fois plus que les seuls supercalculateurs recensés.
-- **Le renouvellement crée un plancher** : même si le parc arrête de grandir, il faut produire environ 3,7 millions de
-  puces par an pour remplacer les puces usées (0,34 % du palladium mondial).
-- **Tout dépend du rythme**, d'où la fourchette des cinq scénarios :
-  - **si la croissance ralentit et sature** (courbe en S), les GPU prennent durablement quelques pour cent du
-    palladium (environ 3,6 %) mais **ne raccourcissent pas les réserves** ;
-  - **au rythme récent** (+24 %/an), avec les ajouts aux réserves au rythme moyen 1999-2025, le palladium tomberait
-    de 240 à **45 ans**, le cuivre de 68 à **47 ans**, l'argent de 64 à **48 ans**, l'étain de 48 à **38 ans** ;
-  - **au rythme historique** (+60 %/an), à **environ 20 à 24 ans** pour ces quatre métaux. Ce scénario est une borne
-    haute : il demanderait toute la production mondiale de palladium vers 2036.
-- **Les réserves ne montent pas indéfiniment** : celles du cuivre, de l'argent et du nickel ont augmenté depuis 1999
-  parce qu'on en ajoutait plus qu'on n'en extrayait. Mais l'extraction augmente chaque année, alors que les ajouts
-  restent à peu près constants : avec le bilan annuel, elles montent encore quelques années puis baissent. Celles de
-  l'étain baissent déjà.
-- **La validation sur le passé** (section 5.6) montre que la méthode prédit bien l'extraction du cuivre, de l'argent et
-  du zinc (moins de 10 % d'erreur sur 20 ans), mais que les ajouts constants sous-estiment les réserves (−24 % pour le
-  cuivre en 15 ans) : les années avant épuisement sont plutôt une **estimation basse**.
-- **Les métaux les plus sensibles aux GPU** sont le **palladium**, le **cuivre**, l'**argent** et l'**étain**. Pour
-  les autres (or, plomb, zinc, nickel, cobalt), les GPU changent peu de chose au rythme récent : leurs réserves sont
-  déjà limitées pour d'autres raisons (26 à 50 ans).
-- **La vraie question n'est donc pas la quantité d'aujourd'hui, mais jusqu'où la croissance des puces va aller.**
+**Deux métaux résument l'effet des puces d'IA : le palladium, le plus touché en proportion, et le cuivre, le plus
+utilisé en quantité.** Au rythme actuel, ce n'est pas le stock dans le sol qui manquerait en premier, mais la capacité
+des mines à suivre la demande.
+
+1. **Aujourd'hui, les puces pèsent peu.** Une carte A100 contient environ 1,4 kg de cuivre et 0,2 g de palladium
+   (Falk et al.). Les puces d'IA vendues en 2024 prennent **0,7 % du palladium** extrait dans le monde et **0,05 % du
+   cuivre** (section 5.4), 9 fois plus que les seuls supercalculateurs recensés.
+2. **Le renouvellement crée un plancher.** Les puces durent environ 5 ans : même si leur nombre arrête de croître, il
+   faut en refabriquer environ 3,7 millions par an (section 5.2).
+3. **Si la croissance s'arrête** (parc stable ou courbe en S), les réserves ne bougent presque pas : 240 ans pour le
+   palladium (239 avec la courbe en S), 68 ans pour le cuivre, comme sans GPU (section 5.5).
+4. **Si la croissance récente continue** (+24 % par an, ventes 2024-2025) :
+
+   | | Palladium | Cuivre |
+   | --- | --- | --- |
+   | Les puces demandent 10 % de la production mondiale de 2024 | vers 2039 | vers 2052 |
+   | Les puces demandent l'équivalent de toute la production de 2024 | vers 2050 | vers 2062 |
+   | Années avant épuisement des réserves (sans GPU → avec GPU) | 240 → **45 ans** | 68 → **47 ans** |
+
+   Au rythme historique des supercalculateurs (+60 % par an), borne haute impossible à tenir longtemps : 21 ans pour le
+   palladium, 23 ans pour le cuivre.
+5. **Les mines ne suivent pas.** La demande des puces augmente de 24 % par an, alors que l'extraction mondiale augmente
+   de **0,7 % par an pour les platinoïdes** (platine + palladium, USGS 1999-2024) et de **2,4 % par an pour le cuivre**
+   (Our World in Data 2000-2024, étape F).
+6. **Les réserves ne sont pas le premier problème.** La validation sur le passé (section 5.6) montre que la méthode
+   prédit bien l'extraction du cuivre (10 % d'erreur sur 20 ans), mais qu'elle sous-estime les réserves (−24 % pour le
+   cuivre en 15 ans), parce qu'on découvre plus quand on extrait plus. Les années avant épuisement sont donc plutôt une
+   estimation basse ; l'écart entre la croissance des puces et celle des mines, lui, est mesuré.
+
+**Les autres métaux.** L'argent et l'étain sont touchés aussi au rythme récent (64 → 48 ans et 48 → 38 ans). L'or perd 6 ans
+(50 → 44). Pour le plomb, le zinc, le nickel, le cobalt et l'antimoine, les puces ne changent rien au rythme récent :
+leurs réserves sont limitées par le reste de l'économie.
+
+**En une phrase :** au rythme actuel, les puces d'IA demanderaient l'équivalent de toute la production mondiale de
+palladium de 2024 vers 2050, et de cuivre vers 2062 : le problème n'est pas le stock, c'est la vitesse des mines.
 
 ## 7. Limites
 
@@ -566,7 +579,8 @@ Ce qu'on en retient :
   Google, puces d'Amazon…), qui sont plus grosses ou différentes.
 - **Seule la carte est comptée** : pas le serveur autour (carte mère, alimentation, châssis, réseau).
 - **Métaux propres aux puces absents** : le gallium, le germanium et l'indium ne sont pas dans la mesure de Falk et al.
-- **Le cuivre de la carte est surtout dans le radiateur**, pas dans la puce elle-même.
+- **Le cuivre de la carte n'est presque pas dans la puce elle-même** : 1,3 kg sur 1,4 kg sont dans un seul des quatre
+  ensembles mesurés par Falk et al. (« Aloo 1 »), contre 5 g dans la puce (« Main DI »).
 - **Ventes** : estimations d'Epoch AI (intervalle à 90 % d'environ ×2), pour les principaux fabricants seulement
   (NVIDIA, Google, Amazon, AMD, Huawei) ; ce sont des puces livrées, pas forcément installées ; avant 2022, les ventes
   sont reconstituées avec le rythme des supercalculateurs.

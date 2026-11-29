@@ -1,23 +1,32 @@
-# SAE Sciences des données : la consommation de ressources des data centers
+# SAE Sciences des données : les minerais des puces d'IA
 
 Master, Université d'Artois. Groupe 1 : Malik Zouichene, Quentin Pellosse, Gaspard Ternoy.
 Défi ADEME « L'impact environnemental de l'IA générative » :
 https://defis.data.gouv.fr/defis/limpact-environnemental-de-lia-generative
 
-**Sujet** : la consommation de ressources non renouvelables par la construction et l'exploitation des data centers.
-**Question** : à notre rythme, est-ce tenable ?
+**Sujet** : les métaux non renouvelables contenus dans les puces d'IA (GPU). On ne compte que le matériel, pas les
+bâtiments.
+**Question** : au rythme actuel de l'IA, dans combien d'années les réserves des métaux contenus dans les GPU
+seraient-elles épuisées ?
 
 | Partie | Question |
 | --- | --- |
-| Le rythme | À quelle vitesse construit-on des supercalculateurs d'IA ? |
-| Les puces | Quels métaux contient une puce, et quelle part de la production mondiale ? |
-| L'électricité | Combien de charbon et de gaz brûle l'électricité de l'IA ? |
-| La construction | Combien de cuivre demande la construction des data centers ? |
-| Combien de temps | Dans combien d'années les réserves seront-elles épuisées, découvertes comprises ? |
+| Les puces | Combien de puces d'IA sont produites chaque année, renouvellement compris (durée de vie d'environ 5 ans) ? |
+| Les métaux | Combien de chaque métal dans une puce, et quelle part de la production mondiale ? |
+| Les réserves | Comment évoluent les réserves : réserves + découvertes − extraction, année par année ? |
+| Combien de temps | Dans combien d'années seraient-elles épuisées, selon cinq scénarios de croissance des puces ? |
+| La validation | La méthode, appliquée en 2004 et en 2009, aurait-elle bien prédit la suite ? |
+
+**Conclusion** : deux métaux résument l'effet des puces d'IA, le palladium (le plus touché en proportion) et le cuivre
+(le plus utilisé en quantité). Les puces vendues en 2024 en prennent 0,7 % et 0,05 % de la production mondiale. Si leur
+nombre arrête de croître, les réserves ne bougent presque pas. Au rythme récent (+24 % par an), elles demanderaient
+l'équivalent de toute la production mondiale de 2024 vers 2050 pour le palladium et vers 2062 pour le cuivre, alors
+que l'extraction n'augmente que de 0,7 % par an (platinoïdes) et 2,4 % par an (cuivre) : le problème n'est pas le stock, c'est la vitesse des mines.
+Détail dans [`ANALYSE_GPU_MINERAIS.md`](ANALYSE_GPU_MINERAIS.md), section 6.
 
 ## Les données (`donnees/`)
 
-Huit jeux de données et une mesure de laboratoire, téléchargés en octobre 2026. Dépôt privé : certaines sources demandent
+Les jeux de données et la mesure de laboratoire, téléchargés en octobre et novembre 2026. Dépôt privé : certaines sources demandent
 d'être citées ou n'indiquent pas de licence.
 
 | Fichier | Source | Contenu | Licence |
@@ -36,7 +45,7 @@ d'être citées ou n'indiquent pas de licence.
 | `boavizta_serveur_8gpu.json` | [Boavizta API](https://github.com/Boavizta/boaviztapi) | Impact de fabrication estimé d'un serveur à 8 cartes graphiques (piste mise de côté) | AGPL |
 | `gpu_clusters_filtre.csv` | Epoch AI, filtré par Quentin (`code/Data.py`) | 9 colonnes sur 57 | CC BY |
 
-### La seule hypothèse hors jeux de données
+### Hypothèse de l'analyse des bâtiments (mise de côté, branche `analyse-cuivre`)
 
 **Cuivre par MW de data center : 20 t** (fourchette 8 à 40 t). Aucun jeu de données ne la donne : un seul site mesuré
 (Microsoft Chicago, 2009, 27 t/MW) et des estimations de cabinets. 20 t est la valeur la plus basse compatible avec S&P
