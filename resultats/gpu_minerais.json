@@ -3098,5 +3098,21 @@
       "erreur_tendance_reserves": 0.06573292464231417,
       "reel_au_moins": false
     }
-  ]
+  ],
+  "croisement_puces_mines": {
+    "Cuivre": {
+      "1. parc stable (renouvellement seul)": null,
+      "2. ralentissement fort (+15 %/an)": 2095,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 2067,
+      "4. rythme historique (+60%/an, supercalculateurs)": 2043,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": null
+    },
+    "Palladium": {
+      "1. parc stable (renouvellement seul)": null,
+      "2. ralentissement fort (+15 %/an)": 2064,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 2050,
+      "4. rythme historique (+60%/an, supercalculateurs)": 2036,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": null
+    }
+  }
 }

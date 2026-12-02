@@ -286,6 +286,21 @@ pour τ = 5 ans, **environ 200 M** si elle ralentit lentement (τ = 8 ans).
 Avec la courbe en S (τ = 5 ans), la part des GPU se stabilise autour de **3,6 % du palladium** et **0,23 % du cuivre**
 de 2024 (τ = 3 ans : 1,4 % et 0,09 % ; τ = 8 ans : 11,5 % et 0,75 % en 2040, et encore en hausse).
 
+**Les courbes qui se croisent.** Le tableau ci-dessus compare les puces à la production **figée** de 2024. La figure
+`gpu_9_croisement.png` les compare à l'extraction hors IA qui **continue d'augmenter** (+2,4 %/an pour le cuivre,
++0,7 %/an pour les platinoïdes, appliqués ici au palladium seul : 190 t en 2025). Année où les puces demanderaient
+autant de métal que tout le reste de l'économie :
+
+| Scénario | Palladium | Cuivre |
+| --- | --- | --- |
+| 1. Parc stable | jamais | jamais |
+| 2. +15 %/an | 2064 | 2095 |
+| 3. +24 %/an | **2050** | **2067** |
+| 4. +60 %/an | 2036 | 2043 |
+| 5. Courbe en S | jamais | jamais |
+
+![Demande des puces contre extraction hors IA](figures/gpu_9_croisement.png)
+
 ### 5.5 Dans combien d'années les réserves seraient-elles épuisées ?
 
 #### Ce que mesure ce chiffre
@@ -696,6 +711,7 @@ palladium de 2024 vers 2050, et de cuivre vers 2062 : le problème n'est pas le 
 | `figures/gpu_6_bilan_reserves.png` | Évolution des réserves de ces quatre métaux : passé (éditions USGS) et bilan annuel futur selon les 5 scénarios |
 | `figures/gpu_7_validation.png` | Validation sur le passé : extraction prédite en 2004 et réserves prédites en 2009, contre la réalité |
 | `figures/gpu_8_robustesse.png` | Séance 4 : années avant épuisement du cuivre et du palladium selon les trois versions du modèle |
+| `figures/gpu_9_croisement.png` | Les courbes qui se croisent : demande des puces contre extraction minière hors IA, cuivre et palladium, selon les 5 scénarios |
 
 Tableau : `resultats/reserves_ajouts.csv` (évolution des réserves par période : réserves, extraction, ajouts).
 

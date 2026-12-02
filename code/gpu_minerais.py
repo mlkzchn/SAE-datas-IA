@@ -605,5 +605,37 @@ axs[0].legend(fontsize=8, loc="lower right")
 fig.suptitle(f"Trois façons de compter : la durée au rythme récent change peu (durée de vie {DUREE} ans)", y=1.0)
 fig.tight_layout(); fig.savefig(F / "gpu_8_robustesse.png", bbox_inches="tight"); plt.close(fig)
 
+# I. les courbes qui se croisent : demande des puces contre extraction minière du reste de l'économie
+#    (palladium seul : 190 t en 2025, croissance des platinoïdes ; cuivre : 23 Mt, +2,4 %/an)
+croisements = {}
+fig, axs = plt.subplots(1, 2, figsize=(14, 5.2))
+ans = np.arange(2024, 2101)
+LIM_Y = {"Cuivre": (1e3, 1e10), "Palladium": (0.1, 1e5)}
+for ax, mt in zip(axs, METAUX_S4):
+    x = m.set_index("metal").loc[mt]
+    mines = lambda t: (x.production_2025_t - x.g_par_carte * proj[(NOMS[0], DUREE)][0][2025] / 1e6) \
+        * (1 + x.croissance_extraction) ** (t - 2025)
+    ax.plot(ans, [mines(t) for t in ans], color="black", lw=2.6,
+            label=f"extraction minière hors IA (+{x.croissance_extraction:.1%}/an)".replace(".", ","))
+    croisements[mt] = {}
+    for nom_s, coul in zip(NOMS, COUL):
+        sp = proj[(nom_s, DUREE)][0]
+        dem = [x.g_par_carte * sp[t] / 1e6 for t in ans]
+        ax.plot(ans, dem, color=coul, lw=1.8, label=nom_s)
+        an_x = next((int(t) for t, d in zip(ans, dem) if d >= mines(t)), None)
+        croisements[mt][nom_s] = an_x
+        if an_x:
+            ax.scatter([an_x], [mines(an_x)], s=70, color=coul, edgecolor="black", zorder=4)
+            ax.annotate(str(an_x), (an_x, mines(an_x)), xytext=(-6, 10), textcoords="offset points",
+                        fontsize=9, fontweight="bold", color=coul, ha="right")
+    ax.set(yscale="log", xlim=(2024, 2100), ylim=LIM_Y[mt], xlabel="année", ylabel="tonnes par an (échelle log)",
+           title=mt + (" (palladium seul)" if mt == "Palladium" else ""))
+axs[0].legend(fontsize=7, loc="lower right")
+fig.suptitle(f"Quand les puces d'IA demanderaient autant de métal que tout le reste de l'économie (durée de vie {DUREE} ans)",
+             y=1.0)
+fig.tight_layout(); fig.savefig(F / "gpu_9_croisement.png", bbox_inches="tight"); plt.close(fig)
+res["croisement_puces_mines"] = croisements
+print("\nAnnée où la demande des puces dépasse l'extraction hors IA :", json.dumps(croisements, ensure_ascii=False))
+
 (R / "gpu_minerais.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
 print("\nFigures dans figures/gpu_*.png, chiffres dans resultats/gpu_minerais.json")
