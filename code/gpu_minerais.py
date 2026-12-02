@@ -270,6 +270,22 @@ def bilan(x, ventes_proj, ajouts=0.0, horizon=300):
     return None, traj
 
 
+def bilan_plafonne(x, ventes_proj, k, plafond, deja_extrait, horizon=300):
+    """Découvertes proportionnelles à l'extraction du reste du monde (k x extraction), sans dépasser les ressources
+    mondiales estimées par l'USGS : réserves + tout ce qui a été extrait depuis l'année du plafond <= plafond."""
+    gpu = lambda t: x.g_par_carte * ventes_proj[t] / 1e6
+    reste = x.extraction_bilan_2025_t - gpu(2025)
+    R, cum = x.reserves_t, deja_extrait
+    for n in range(1, horizon + 1):
+        e = reste * (1 + x.croissance_extraction) ** n
+        aj = max(0.0, min(k * e, plafond - (R + cum)))
+        R += aj - e - gpu(2025 + n)
+        cum += e + gpu(2025 + n)
+        if R <= 0:
+            return n
+    return None
+
+
 def annees(x, ventes_proj, ajouts):
     """Années avant épuisement ; ajouts : 'aucun', 'moyens' (1999-2025) ou 'recents' (2019-2025)."""
     if ajouts == "aucun":
@@ -306,6 +322,44 @@ res["sensibilite_tau"] = sens_tau.to_dict(orient="records")
 res["metaux"] = m.to_dict(orient="records")
 res["ajouts_historiques"] = table_ajouts.to_dict(orient="records")
 res["modele"] = modele.to_dict(orient="records")
+
+# Séance 4 : deux tests de robustesse sur le cuivre et le palladium (durée de vie des puces 5 ans)
+METAUX_S4 = ["Cuivre", "Palladium"]
+NOM_HIST = {v[0]: v[4] for v in METAUX.values()}
+
+# Test 1 : découvertes proportionnelles à l'extraction, plafonnées par les ressources USGS (MCS 2025)
+PLAFONDS = {"Cuivre": (5.0e9, 2015, "production_copper_mine_tonnes"),   # p. 69 : 1,5 + 3,5 Gt, état 2015
+            "Palladium": (100_000.0, 2024, None)}                        # p. 141 : plus de 100 millions de kg
+test1 = []
+for mt in METAUX_S4:
+    plafond, annee, col = PLAFONDS[mt]
+    x = m.set_index("metal").loc[mt]
+    t_ = table_ajouts[table_ajouts.minerai == NOM_HIST[mt]]
+    k = t_.ajouts_t.sum() / t_.extraction_t.sum()            # découvert / extrait, 1999-2025
+    deja = x.extraction_bilan_2025_t + (float(monde[col].loc[annee + 1:2024].sum()) if col else 0.0)
+    ligne = {"metal": mt, "k": round(k, 3), "plafond_t": plafond,
+             "sans GPU": bilan_plafonne(x, SANS_PUCE, k, plafond, deja)}
+    for nom_s in SCEN:
+        ligne[nom_s] = bilan_plafonne(x, proj[(nom_s, DUREE)][0], k, plafond, deja)
+    test1.append(ligne)
+test1 = pd.DataFrame(test1)
+print("\n4 ter. Test 1 : découvertes proportionnelles, plafonnées par les ressources USGS :\n", test1.to_string(index=False))
+
+# Test 2 : extraction hors IA constante (hypothèse du prof) ou selon sa tendance 2000-2024 (modèle actuel)
+test2 = []
+for mt in METAUX_S4:
+    x = m.set_index("metal").loc[mt].copy()
+    for hypothese, croissance in [("tendance 2000-2024", x.croissance_extraction), ("constante", 0.0)]:
+        x["croissance_extraction"] = croissance
+        ligne = {"metal": mt, "extraction hors IA": hypothese,
+                 "sans GPU": bilan(x, SANS_PUCE, x.ajouts_moyens_t_an)[0]}
+        for nom_s in SCEN:
+            ligne[nom_s] = bilan(x, proj[(nom_s, DUREE)][0], x.ajouts_moyens_t_an)[0]
+        test2.append(ligne)
+test2 = pd.DataFrame(test2)
+print("\n4 quater. Test 2 : extraction hors IA constante ou selon sa tendance :\n", test2.to_string(index=False))
+res["seance4_test1_plafonnes"] = test1.to_dict(orient="records")
+res["seance4_test2_hors_ia"] = test2.to_dict(orient="records")
 res["sans_gpu"] = sans
 
 # =====================================================================================
@@ -527,6 +581,29 @@ ax.set(xlabel="erreur sur les réserves de 2024 (%)", title="Test 2 — tous les
 ax.legend(fontsize=8)
 fig.suptitle("Validation sur le passé : la méthode appliquée avant de connaître la réponse", y=1.0)
 fig.tight_layout(); fig.savefig(F / "gpu_7_validation.png", bbox_inches="tight"); plt.close(fig)
+
+# H. séance 4 : les trois versions du modèle, pour le cuivre et le palladium
+VERSIONS = [("modèle actuel", "#c27a2a"), ("test 1 : découvertes plafonnées", "#2a6fdb"),
+            ("test 2 : extraction hors IA constante", "#5aa469")]
+COLS_S4 = ["sans GPU", NOMS[1], NOMS[2], NOMS[3]]
+ETIQ_S4 = ["sans GPU", "+15 %/an", f"+{r_recent:.0%}/an (récent)", f"+{r_puces:.0%}/an (historique)"]
+fig, axs = plt.subplots(1, 2, figsize=(14, 4.6), sharey=True)
+for ax, mt in zip(axs, METAUX_S4):
+    vals = [[tab_d.loc[mt, c] for c in COLS_S4],
+            [test1.set_index("metal").loc[mt, c] for c in COLS_S4],
+            [test2[(test2.metal == mt) & (test2["extraction hors IA"] == "constante")].iloc[0][c] for c in COLS_S4]]
+    yy = np.arange(len(COLS_S4))[::-1]
+    for k_, ((nom_v, coul), v_) in enumerate(zip(VERSIONS, vals)):
+        hauteur = [300 if pd.isna(a) else min(float(a), 300) for a in v_]
+        ax.barh(yy + (1 - k_) * .27, hauteur, height=.27, color=coul, label=nom_v)
+        for yi, a, h in zip(yy + (1 - k_) * .27, v_, hauteur):
+            ax.text(h, yi, " plus de 300" if pd.isna(a) else f" {int(a)}", va="center", fontsize=7.5)
+    ax.set_yticks(yy); ax.set_yticklabels(ETIQ_S4)
+    ax.set(xlim=(0, 340), xlabel="années avant épuisement (barre à 300 = plus de 300 ans)",
+           title=mt + (" (tous les platinoïdes)" if mt == "Palladium" else ""))
+axs[0].legend(fontsize=8, loc="lower right")
+fig.suptitle(f"Trois façons de compter : la durée au rythme récent change peu (durée de vie {DUREE} ans)", y=1.0)
+fig.tight_layout(); fig.savefig(F / "gpu_8_robustesse.png", bbox_inches="tight"); plt.close(fig)
 
 (R / "gpu_minerais.json").write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
 print("\nFigures dans figures/gpu_*.png, chiffres dans resultats/gpu_minerais.json")

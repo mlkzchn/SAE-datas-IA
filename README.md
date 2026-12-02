@@ -16,13 +16,17 @@ seraient-elles épuisées ?
 | Les réserves | Comment évoluent les réserves : réserves + découvertes − extraction, année par année ? |
 | Combien de temps | Dans combien d'années seraient-elles épuisées, selon cinq scénarios de croissance des puces ? |
 | La validation | La méthode, appliquée en 2004 et en 2009, aurait-elle bien prédit la suite ? |
+| La robustesse | Le résultat tient-il avec d'autres hypothèses (découvertes plafonnées par l'USGS, extraction hors IA constante) ? |
 
 **Conclusion** : deux métaux résument l'effet des puces d'IA, le palladium (le plus touché en proportion) et le cuivre
 (le plus utilisé en quantité). Les puces vendues en 2024 en prennent 0,7 % et 0,05 % de la production mondiale. Si leur
 nombre arrête de croître, les réserves ne bougent presque pas. Au rythme récent (+24 % par an), elles demanderaient
 l'équivalent de toute la production mondiale de 2024 vers 2050 pour le palladium et vers 2062 pour le cuivre, alors
 que l'extraction n'augmente que de 0,7 % par an (platinoïdes) et 2,4 % par an (cuivre) : le problème n'est pas le stock, c'est la vitesse des mines.
-Détail dans [`ANALYSE_GPU_MINERAIS.md`](ANALYSE_GPU_MINERAIS.md), section 6.
+Le résultat tient avec d'autres hypothèses : au rythme récent, 47 à 52 ans pour le cuivre et 45 ans pour le palladium
+selon la version du modèle. Et si le reste de l'économie extrayait toujours autant qu'aujourd'hui, les réserves ne
+s'épuiseraient pas sans l'IA : les puces suffiraient à elles seules à les épuiser en une cinquantaine d'années.
+Détail dans [`ANALYSE_GPU_MINERAIS.md`](ANALYSE_GPU_MINERAIS.md), sections 5.7 et 6.
 
 ## Les données (`donnees/`)
 
@@ -43,7 +47,8 @@ d'être citées ou n'indiquent pas de licence.
 | `atlas_datacenters.json` | [ATLAS, Global Data Center Map](https://github.com/Ringmast4r/Global-Data-Center-Map) | 18 110 data centers dans 116 pays (nom, ville, pays), sans dates | Libre, avec attribution |
 | `llm_perf.parquet`, `tailles_hf.csv` | [LLM-Perf Leaderboard](https://huggingface.co/datasets/optimum-benchmark/llm-perf-leaderboard), [API Hugging Face](https://huggingface.co/docs/hub/api) | Mesures d'énergie par capteur de 79 IA ; leur taille exacte | Non indiquée ; conditions du site |
 | `boavizta_serveur_8gpu.json` | [Boavizta API](https://github.com/Boavizta/boaviztapi) | Impact de fabrication estimé d'un serveur à 8 cartes graphiques (piste mise de côté) | AGPL |
-| `gpu_clusters_filtre.csv` | Epoch AI, filtré par Quentin (`code/Data.py`) | 9 colonnes sur 57 | CC BY |
+| `gpu_clusters_filtre.csv` | Epoch AI, filtré par Quentin (`code/Data.py`), année de mise en service ajoutée (`code/S3/ajout_annee.py`) | 9 colonnes sur 57 | CC BY |
+| `gpu_clusters_renouvellement.csv` | Epoch AI, calculé par `code/S3/renouvellement_puces.py` | Puces des supercalculateurs avec leurs remplacements, par année | CC BY |
 
 ### Hypothèse de l'analyse des bâtiments (mise de côté, branche `analyse-cuivre`)
 
@@ -71,3 +76,17 @@ puces avec renouvellement, métaux de l'A100, part de la production mondiale, bi
 Explication complète, relations et limites dans `ANALYSE_GPU_MINERAIS.md` ; figures dans `figures/gpu_*.png`, chiffres
 dans `resultats/gpu_minerais.json` et `resultats/reserves_ajouts.csv`. Données ajoutées pour cette analyse : `donnees/epoch_ventes_puces/` (Epoch AI, ventes de
 puces d'IA, CC BY 4.0) et `donnees/duree_de_vie/sources_duree_de_vie.csv` (durée de vie des puces, avec les sources).
+Le même script contient les deux tests de robustesse de la séance 4 (fonction `bilan_plafonne`, sections « 4 ter » et
+« 4 quater » de la sortie, figure `gpu_8_robustesse.png`).
+
+Séance 3 (`code/S3/`) : nuages de points et régressions linéaire et polynomiale des mises en service
+(`nuages_point.py`, `nuages_point_polynomial.py`), régression log-linéaire des réserves par minerai
+(`nuages_reserves_par_minerai.py`, `nuage_reserves_minerais.py`), renouvellement des puces des supercalculateurs
+(`renouvellement_puces.py`, `graphique_renouvellement.py`).
+
+## Les documents (`docs/`)
+
+- `CONSIGNES_SEANCE_4.md` : la marche à suivre des deux tests de robustesse (pourquoi, données, calcul, code, résultats
+  attendus).
+- `PLAFONDS_USGS_2025.md` : les ressources mondiales du cuivre et des platinoïdes relevées dans le rapport USGS 2025,
+  avec les citations et les pages.

@@ -8,10 +8,13 @@ sur nos deux métaux principaux, le cuivre et le palladium :
 
 Répartition :
 
-- **Quentin** : relever les plafonds de l'USGS. **Fait**, dans `docs/PLAFONDS_USGS_2025.md` (branche `Seances4`),
-  chiffres vérifiés.
-- **Malik** : coder les deux tests et retrouver les résultats attendus.
-- **Gaspard** : écrire la section 5.7 de l'analyse et la partie du rapport 4.
+- **Quentin** : relever les plafonds de l'USGS. **Fait**, dans `docs/PLAFONDS_USGS_2025.md`, chiffres vérifiés.
+- **Malik** : coder les deux tests et retrouver les résultats attendus. **Fait** : `code/gpu_minerais.py` (sections
+  « 4 ter » et « 4 quater »), figure `figures/gpu_8_robustesse.png`, résultats identiques à la partie 5.
+- **Section 5.7 de l'analyse** : **faite** dans `ANALYSE_GPU_MINERAIS.md` (avec la conclusion et les limites à jour).
+- **Gaspard** : la partie du rapport 4, à partir de la section 5.7 et de la partie 7 ci-dessous.
+
+Tout est sur `main` (branches `Seances3` et `Seances4` fusionnées).
 
 ---
 

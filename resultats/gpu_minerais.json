@@ -2644,6 +2644,72 @@
       "avec_ajouts_recents": 37.0
     }
   ],
+  "seance4_test1_plafonnes": [
+    {
+      "metal": "Cuivre",
+      "k": 2.375,
+      "plafond_t": 5000000000.0,
+      "sans GPU": 75,
+      "1. parc stable (renouvellement seul)": 75,
+      "2. ralentissement fort (+15 %/an)": 69,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 52,
+      "4. rythme historique (+60%/an, supercalculateurs)": 24,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 75
+    },
+    {
+      "metal": "Palladium",
+      "k": 1.523,
+      "plafond_t": 100000.0,
+      "sans GPU": 158,
+      "1. parc stable (renouvellement seul)": 158,
+      "2. ralentissement fort (+15 %/an)": 65,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 45,
+      "4. rythme historique (+60%/an, supercalculateurs)": 21,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 157
+    }
+  ],
+  "seance4_test2_hors_ia": [
+    {
+      "metal": "Cuivre",
+      "extraction hors IA": "tendance 2000-2024",
+      "sans GPU": 68.0,
+      "1. parc stable (renouvellement seul)": 68.0,
+      "2. ralentissement fort (+15 %/an)": 63,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 47,
+      "4. rythme historique (+60%/an, supercalculateurs)": 23,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 68.0
+    },
+    {
+      "metal": "Cuivre",
+      "extraction hors IA": "constante",
+      "sans GPU": NaN,
+      "1. parc stable (renouvellement seul)": NaN,
+      "2. ralentissement fort (+15 %/an)": 77,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 50,
+      "4. rythme historique (+60%/an, supercalculateurs)": 23,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": NaN
+    },
+    {
+      "metal": "Palladium",
+      "extraction hors IA": "tendance 2000-2024",
+      "sans GPU": 240.0,
+      "1. parc stable (renouvellement seul)": 240.0,
+      "2. ralentissement fort (+15 %/an)": 67,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 45,
+      "4. rythme historique (+60%/an, supercalculateurs)": 21,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 239.0
+    },
+    {
+      "metal": "Palladium",
+      "extraction hors IA": "constante",
+      "sans GPU": NaN,
+      "1. parc stable (renouvellement seul)": NaN,
+      "2. ralentissement fort (+15 %/an)": 67,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 45,
+      "4. rythme historique (+60%/an, supercalculateurs)": 21,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": NaN
+    }
+  ],
   "sans_gpu": {
     "Palladium": {
       "sans_ajouts": 133,
