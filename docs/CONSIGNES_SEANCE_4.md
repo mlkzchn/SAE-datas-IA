@@ -1,5 +1,11 @@
 # Séance 4 : deux tests de robustesse sur le cuivre et le palladium
 
+> **Mise à jour (décembre 2026).** Ce document décrit la séance 4 telle qu'elle a été préparée. Depuis, le test 1
+> (découvertes proportionnelles à l'extraction, plafonnées par l'USGS) est devenu le **modèle principal**, parce qu'il
+> prédit le mieux les réserves passées ; l'ancien modèle (ajouts constants) est devenu un test. Résultats actuels au
+> rythme récent : **52 ans pour le cuivre** (75 sans GPU) et **45 ans pour le palladium** (au moins 158 sans GPU).
+> Les chiffres ci-dessous sont ceux de l'ancien modèle. Détail dans `ANALYSE_GPU_MINERAIS.md`, section 5.7.
+
 On ne change pas le modèle : on vérifie que **notre conclusion tient avec d'autres hypothèses**. Deux tests, seulement
 sur nos deux métaux principaux, le cuivre et le palladium :
 
@@ -61,7 +67,7 @@ réserves(t) = réserves(t−1) + découvertes − extraction hors IA(t) − ext
 | Extraction hors IA ensuite | **augmente** comme en 2000-2024 (régression log-linéaire) | +2,4 % par an | +0,7 % par an |
 | Extraction pour les puces | puces à produire × grammes par carte (A100) | 1,38 kg par puce | 0,2 g par puce |
 
-Résultats actuels : cuivre 68 ans sans GPU, **47 ans** au rythme récent (+24 %/an) ; palladium 240 ans sans GPU,
+Résultats de l'ancien modèle : cuivre 68 ans sans GPU, **47 ans** au rythme récent (+24 %/an) ; palladium 240 ans sans GPU,
 **45 ans** au rythme récent.
 
 Deux hypothèses de ce modèle peuvent être discutées. On teste chacune.

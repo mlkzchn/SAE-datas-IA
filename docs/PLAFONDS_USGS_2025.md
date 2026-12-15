@@ -86,7 +86,7 @@ grandes ressources et réserves se trouvent dans le complexe du Bushveld, en Afr
 Trois remarques :
 
 1. **C'est un minimum** (« more than ») : le vrai chiffre est plus grand. Le plafond est donc prudent, ce qui explique
-   que le palladium sans GPU tienne 158 ans avec le plafond, contre 240 ans dans le modèle actuel.
+   que le palladium sans GPU tienne 158 ans avec le plafond, contre 240 ans avec l'ancien modèle à ajouts constants (devenu un test de robustesse).
 2. **Le chiffre couvre tous les platinoïdes** (platine, palladium, rhodium, etc.), pas le palladium seul. L'USGS ne
    donne pas de chiffre séparé pour le palladium. C'est pour ça que le modèle travaille sur platine + palladium.
 3. **Conséquence pour le calcul** : comme le plafond date de fin 2024, le compteur « déjà extrait » démarre seulement à

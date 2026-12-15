@@ -77,8 +77,10 @@ puces avec renouvellement, métaux de l'A100, part de la production mondiale, bi
 Explication complète, relations et limites dans `ANALYSE_GPU_MINERAIS.md` ; figures dans `figures/gpu_*.png`, chiffres
 dans `resultats/gpu_minerais.json` et `resultats/reserves_ajouts.csv`. Données ajoutées pour cette analyse : `donnees/epoch_ventes_puces/` (Epoch AI, ventes de
 puces d'IA, CC BY 4.0) et `donnees/duree_de_vie/sources_duree_de_vie.csv` (durée de vie des puces, avec les sources).
-Le même script contient les deux tests de robustesse de la séance 4 (fonction `bilan_plafonne`, sections « 4 ter » et
-« 4 quater » de la sortie, figure `gpu_8_robustesse.png`).
+Le même script contient le modèle principal du cuivre et du palladium (découvertes proportionnelles à l'extraction,
+plafonnées par les ressources USGS : fonctions `bilan_plafonne` et `principal`, section « 4 ter » de la sortie) et les
+deux tests de robustesse (ajouts constants, extraction hors IA constante : section « 4 quater », figure
+`gpu_8_robustesse.png`). Code nettoyé et commenté par Quentin (décembre 2026), résultats inchangés.
 
 Séance 3 (`code/S3/`) : nuages de points et régressions linéaire et polynomiale des mises en service
 (`nuages_point.py`, `nuages_point_polynomial.py`), régression log-linéaire des réserves par minerai
@@ -89,5 +91,6 @@ Séance 3 (`code/S3/`) : nuages de points et régressions linéaire et polynomia
 
 - `CONSIGNES_SEANCE_4.md` : la marche à suivre des deux tests de robustesse (pourquoi, données, calcul, code, résultats
   attendus).
+- `Rapport_final_v2.docx` : le rapport final avec le modèle à découvertes proportionnelles.
 - `PLAFONDS_USGS_2025.md` : les ressources mondiales du cuivre et des platinoïdes relevées dans le rapport USGS 2025,
   avec les citations et les pages.
