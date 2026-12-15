@@ -1,3 +1,8 @@
+"""Crée les renouvellements des puces : chaque supercalculateur remplace ses puces tous les 5 ans, jusqu'en 2050.
+
+Lancer :  python code/S3/renouvellement_puces.py
+Lit donnees/gpu_clusters_filtre.csv, écrit donnees/gpu_clusters_renouvellement.csv.
+"""
 from pathlib import Path
 
 import pandas as pd

@@ -1,22 +1,44 @@
+"""Statistiques descriptives des supercalculateurs filtrés (sortie de Data.py).
+
+Lancer depuis n'importe où :  python code/Calcul.py
+"""
+from pathlib import Path
+
 import pandas as pd
 
-# Désactive la notation scientifique pour plus de lisibilité
-pd.set_option('display.float_format', lambda x: '%.2f' % x)
+# Dossier donnees/ du dépôt, trouvé depuis l'emplacement du script.
+DONNEES = Path(__file__).resolve().parent.parent / "donnees"
+SEPARATEUR = "\n" + "-" * 40 + "\n"
 
-# Chargement du dataset
-df = pd.read_csv('gpu_clusters_filtre.csv')
+pd.set_option("display.float_format", "{:.2f}".format)   # pas de notation scientifique
+df = pd.read_csv(DONNEES / "gpu_clusters_filtre.csv")
 
-print("========================================")
+
+# Mode : la valeur la plus fréquente (utile pour les colonnes de texte : type de puce, pays...).
+def mode(titre, colonne, fin=SEPARATEUR):
+    print(f"--- {titre} ---")
+    print(df[colonne].mode())
+    print(fin)
+
+
+# Pour les colonnes numériques ; les valeurs illisibles deviennent NaN et sont ignorées.
+def moyenne_mediane(titre, colonne):
+    serie = pd.to_numeric(df[colonne], errors="coerce")
+    print(f"--- {titre} ---")
+    print(f"Moyenne : {serie.mean():.2f}")
+    print(f"Médiane : {serie.median():.2f}")
+    print(SEPARATEUR)
+
+
+print("=" * 40)
 print("       STATISTIQUES DU DATASET          ")
-print("========================================\n")
+print("=" * 40 + "\n")
 
-# 1. Chip Type : Mode
-print("--- 1. Chip Type (Mode) ---")
-print(df['Chip type (primary)'].mode())
-print("\n" + "-"*40 + "\n")
+mode("1. Chip Type (Mode)", "Chip type (primary)")
 
-# 2. Chip Quantity : Mean, Mode, Quartiles, Écart-type, Variance
-cq = df['Chip quantity (primary)']
+# Nombre de puces : la colonne la plus importante, donc toutes les statistiques.
+# Moyenne bien plus haute que la médiane = quelques très gros supercalculateurs.
+cq = df["Chip quantity (primary)"]
 print("--- 2. Chip Quantity ---")
 print(f"Moyenne (Mean)     : {cq.mean():.2f}")
 print(f"Mode               :\n{cq.mode()}")
@@ -25,33 +47,10 @@ print(f"Médiane (50%)      : {cq.median():.2f}")
 print(f"Q3 (75%)           : {cq.quantile(0.75):.2f}")
 print(f"Écart-type (Std)   : {cq.std():.2f}")
 print(f"Variance (Var)     : {cq.var():.2f}")
-print("\n" + "-"*40 + "\n")
+print(SEPARATEUR)
 
-# 3. Country : Mode
-print("--- 3. Country (Mode) ---")
-print(df['Country'].mode())
-print("\n" + "-"*40 + "\n")
-
-# 4. Owner : Mode
-print("--- 4. Owner (Mode) ---")
-print(df['Owner'].mode())
-print("\n" + "-"*40 + "\n")
-
-# 5. First Operational Date : Moyenne, Médiane
-date_col = pd.to_numeric(df['First Operational Date'], errors='coerce')
-print("--- 5. First Operational Date ---")
-print(f"Moyenne : {date_col.mean():.2f}")
-print(f"Médiane : {date_col.median():.2f}")
-print("\n" + "-"*40 + "\n")
-
-# 6. Power Capacity : Moyenne, Médiane (avec le nom exact de la colonne)
-power_col = pd.to_numeric(df['Power Capacity (MW)'], errors='coerce')
-print("--- 6. Power Capacity (MW) ---")
-print(f"Moyenne : {power_col.mean():.2f}")
-print(f"Médiane : {power_col.median():.2f}")
-print("\n" + "-"*40 + "\n")
-
-# 7. Location : Mode
-print("--- 7. Location (Mode) ---")
-print(df['Location'].mode())
-print("\n========================================")
+mode("3. Country (Mode)", "Country")
+mode("4. Owner (Mode)", "Owner")
+moyenne_mediane("5. First Operational Date", "First Operational Date")
+moyenne_mediane("6. Power Capacity (MW)", "Power Capacity (MW)")
+mode("7. Location (Mode)", "Location", fin="\n" + "=" * 40)

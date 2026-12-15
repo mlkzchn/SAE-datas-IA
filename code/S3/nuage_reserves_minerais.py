@@ -1,7 +1,12 @@
+"""Réserves mondiales de chaque minerai selon les éditions USGS, sur un seul graphique (échelle log).
+
+Lancer :  python code/S3/nuage_reserves_minerais.py
+Lit code/S3/usgs_reserves_historique.csv (copie de la séance 3).
+"""
 from pathlib import Path
 
-import pandas as pd
 import matplotlib.pyplot as plt
+import pandas as pd
 
 # Chemin du CSV relatif à ce fichier (fonctionne quel que soit le dossier de lancement)
 CSV = Path(__file__).resolve().parent / "usgs_reserves_historique.csv"
