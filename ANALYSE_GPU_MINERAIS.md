@@ -205,7 +205,12 @@ def bilan(R0, P0, g_ext, gpu, ajouts=0.0):
 ```
 
 Trois hypothèses sur les ajouts : **aucun** (on ne trouve plus rien), **moyens** (le rythme moyen de 1999-2025
-continue, en tonnes par an : hypothèse retenue) et **récents** (rythme 2019-2025, test de sensibilité).
+continue, en tonnes par an : hypothèse du premier modèle, gardée pour les métaux autres que le cuivre et le palladium)
+et **récents** (rythme 2019-2025, test de sensibilité).
+
+Pour le **cuivre et le palladium**, le modèle principal remplace les ajouts constants par des découvertes
+proportionnelles à l'extraction hors IA (`k × extraction`), plafonnées par les ressources mondiales USGS : fonction
+`bilan_plafonne`, section 5.7.
 
 ## 5. Les résultats
 
@@ -347,8 +352,9 @@ retrouve ce qui a été ajouté (découvertes et réévaluations). Ajouts divis�
 
 Ce que dit la table :
 - **Cuivre, nickel, argent, plomb** : on ajoute plus qu'on n'extrait, les réserves ont augmenté. Pour le cuivre, les
-  ajouts sont **stables** (de 29 à 54 Mt par an selon la période, sans tendance) : c'est pour ça qu'on les prolonge en
-  tonnes par an constantes, et pas en pourcentage.
+  ajouts sont **stables** (de 29 à 54 Mt par an selon la période, sans tendance) : c'est pour ça que le premier modèle
+  les prolongeait en tonnes par an constantes. La validation (section 5.6) a ensuite montré que des ajouts
+  proportionnels à l'extraction prédisent mieux le passé : c'est le modèle principal (section 5.7).
 - **Étain** : on ajoute moins qu'on n'extrait, ses réserves **baissent déjà** depuis 1999.
 - **Platinoïdes** : l'USGS ne révise presque jamais ces réserves (63 000 t pour l'Afrique du Sud depuis 1999). Les
   ajouts calculés sont surtout des révisions ponctuelles (Russie). Pour le palladium, il faut donc regarder les deux
@@ -356,7 +362,8 @@ Ce que dit la table :
 
 Trois hypothèses pour le futur :
 - **sans ajouts** : on ne trouve plus rien, la vision la plus pessimiste ;
-- **avec ajouts moyens** (hypothèse retenue) : on continue d'ajouter autant de tonnes par an qu'entre 1999 et 2025 ;
+- **avec ajouts moyens** (premier modèle ; encore utilisé pour les autres métaux) : on continue d'ajouter autant de
+  tonnes par an qu'entre 1999 et 2025 ;
 - **avec ajouts récents** (test) : le rythme de 2019-2025.
 
 Comme l'extraction augmente chaque année et que les ajouts restent constants, les réserves de cuivre ou d'argent
@@ -366,8 +373,9 @@ Comme l'extraction augmente chaque année et que les ajouts restent constants, l
 
 ![Réserves restantes : passé et bilan annuel futur](figures/gpu_6_bilan_reserves.png)
 
-Points noirs : les réserves annoncées par l'USGS depuis 1999. Courbes : le bilan annuel futur, avec les ajouts
-moyens, pour chaque scénario de croissance des puces. Tirets : sans GPU et sans ajouts.
+Points noirs : les réserves annoncées par l'USGS depuis 1999. Courbes : le bilan annuel futur pour chaque scénario
+de croissance des puces, avec le modèle principal pour le cuivre et le palladium (découvertes proportionnelles,
+plafonnées : section 5.7) et les ajouts moyens pour l'argent et l'étain. Tirets : sans GPU et sans ajouts.
 
 #### L'essentiel : les quatre métaux sur lesquels les GPU ont un effet
 
@@ -375,20 +383,22 @@ moyens, pour chaque scénario de croissance des puces. Tirets : sans GPU et sans
 
 | Scénario de croissance des puces | Palladium | Cuivre | Argent | Étain |
 | --- | --- | --- | --- | --- |
-| **Sans GPU** (référence) | 240 ans (vers 2265) | 68 ans (vers 2093) | 64 ans (vers 2089) | 48 ans (vers 2073) |
-| 1. Parc stable (on ne fait que remplacer) | 240 ans | 68 ans | 64 ans | 48 ans |
-| 5. Courbe en S (la croissance ralentit puis s'arrête) | 239 ans | 68 ans | 64 ans | 47 ans |
-| 2. Ralentissement fort (+15 %/an) | 67 ans (vers 2092) | 63 ans (vers 2088) | 61 ans (vers 2086) | 45 ans (vers 2070) |
-| 3. **Rythme récent mesuré (+24 %/an)** | **45 ans (vers 2070)** | **47 ans (vers 2072)** | **48 ans (vers 2073)** | **38 ans (vers 2063)** |
-| 4. Rythme historique mesuré (+60 %/an) | 21 ans (vers 2046) | 23 ans (vers 2048) | 24 ans (vers 2049) | 20 ans (vers 2045) |
+| **Sans GPU** (référence) | au moins 158 ans (vers 2183) | 75 ans (vers 2100) | 64 ans (vers 2089) | 48 ans (vers 2073) |
+| 1. Parc stable (on ne fait que remplacer) | 158 ans | 75 ans | 64 ans | 48 ans |
+| 5. Courbe en S (la croissance ralentit puis s'arrête) | 157 ans | 75 ans | 64 ans | 47 ans |
+| 2. Ralentissement fort (+15 %/an) | 65 ans (vers 2090) | 69 ans (vers 2094) | 61 ans (vers 2086) | 45 ans (vers 2070) |
+| 3. **Rythme récent mesuré (+24 %/an)** | **45 ans (vers 2070)** | **52 ans (vers 2077)** | **48 ans (vers 2073)** | **38 ans (vers 2063)** |
+| 4. Rythme historique mesuré (+60 %/an) | 21 ans (vers 2046) | 24 ans (vers 2049) | 24 ans (vers 2049) | 20 ans (vers 2045) |
 
-Avec les ajouts moyens 1999-2025. Durée de vie des puces : 5 ans.
+Palladium et cuivre : modèle principal (section 5.7). Argent et étain : ajouts moyens 1999-2025. Durée de vie des
+puces : 5 ans. Avec les ajouts constants pour tous (premier modèle), voir le tableau « Avec ajouts moyens » plus bas.
 
 **Comment le lire** :
 - **Si les puces d'IA arrêtent de se multiplier** (parc stable ou courbe en S), elles ne raccourcissent pas les réserves :
   on reste au niveau sans GPU.
-- **Si elles continuent au rythme récent** (+24 % par an, mesuré entre 2024 et 2025), le palladium passe de 240 à
-  **45 ans**, le cuivre de 68 à **47 ans**, l'argent de 64 à **48 ans**, l'étain de 48 à **38 ans**.
+- **Si elles continuent au rythme récent** (+24 % par an, mesuré entre 2024 et 2025), le palladium passe à
+  **45 ans** (au moins 158 sans GPU), le cuivre de 75 à **52 ans**, l'argent de 64 à **48 ans**, l'étain de 48 à
+  **38 ans**.
 - **Au rythme historique** (+60 % par an), tout tombe à **20 à 24 ans**. C'est une borne haute : ce rythme ferait
   demander aux puces toute la production mondiale de palladium vers 2036, ce qui est impossible.
 - **Conclusion** : les GPU ne menacent ces métaux que si leur croissance continue longtemps.
@@ -442,7 +452,8 @@ Données utilisées pour chaque métal :
 | Plomb | 18 | 18 | 18 | 18 | 18 | 18 |
 | Zinc | 17 | 17 | 17 | 17 | 17 | 17 |
 
-**Avec ajouts moyens 1999-2025** (hypothèse retenue) :
+**Avec ajouts moyens 1999-2025** (premier modèle ; pour le cuivre et le palladium, voir le modèle principal en
+section 5.7) :
 
 | Métal | Sans GPU | 1. Parc stable | 2. +15 %/an | 3. +24 %/an | 4. +60 %/an | 5. Courbe en S |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -478,8 +489,9 @@ ce saut d'une seule année n'est pas un vrai rythme.
 La première version faisait croître les réserves de leur tendance passée (cuivre +4,3 %/an) **et** retirait
 l'extraction. C'était compter l'extraction deux fois, puisque les réserves USGS sont déjà des réserves restantes : le
 cuivre « avec découvertes » sortait à plus de 300 ans. Le bilan annuel corrige ce point : 68 ans sans GPU, 47 ans au
-rythme récent. Pour le palladium, on compte maintenant l'extraction de tous les platinoïdes (360 t) face à leurs
-réserves, au lieu du palladium seul (190 t), ce qui doublait la durée.
+rythme récent avec des ajouts constants (75 et 52 ans avec le modèle principal, section 5.7). Pour le palladium, on
+compte maintenant l'extraction de tous les platinoïdes (360 t) face à leurs réserves, au lieu du palladium seul
+(190 t), ce qui doublait la durée.
 
 #### Est-ce que ces résultats sont solides ?
 
@@ -532,24 +544,24 @@ Ce qu'on en retient :
 
 #### Test 2 : les réserves, prédites en 2009
 
-Comme dans le modèle : on part des réserves de 2009, on ajoute chaque année les ajouts moyens de 1999-2009 et on
-retire l'extraction prolongée (tendance 1985-2009). On compare aux réserves publiées par l'USGS en 2014, 2019 et 2024.
+Comme dans le premier modèle : on part des réserves de 2009, on ajoute chaque année les ajouts moyens de 1999-2009 et
+on retire l'extraction prolongée (tendance 1985-2009). On compare aux réserves publiées par l'USGS en 2014, 2019 et 2024.
 Deux comparaisons : des ajouts **proportionnels à l'extraction** (même rapport ajouts / extraction qu'en 1999-2009) et
 l'ancienne méthode (tendance des réserves).
 
 Erreur moyenne (en valeur absolue, 9 métaux) :
 
-| Horizon | Bilan, ajouts constants (hypothèse du modèle) | Bilan, ajouts proportionnels | Tendance des réserves |
+| Horizon | Bilan, ajouts constants (premier modèle) | Bilan, ajouts proportionnels (modèle principal) | Tendance des réserves |
 | --- | --- | --- | --- |
 | 2014 (5 ans) | 9 % | 8 % | 8 % |
 | 2019 (10 ans) | 15 % | 14 % | 13 % |
-| 2024 (15 ans) | 24 % | 14 % | 12 % |
+| 2024 (15 ans) | 24 % | 13 % | 12 % |
 
 En 2024, métal par métal : cuivre −24 % (ajouts constants) contre −1 % (proportionnels) ; argent −24 % contre −1 % ;
 zinc −33 % contre −4 % ; or −40 % contre −32 % ; étain −45 % contre −44 % (réserve de 2024 publiée comme un minimum).
 
 Ce qu'on en retient :
-- **L'hypothèse du modèle (ajouts constants) est pessimiste** : elle sous-estime presque toujours les réserves. Quand
+- **L'hypothèse du premier modèle (ajouts constants) est pessimiste** : elle sous-estime presque toujours les réserves. Quand
   l'extraction augmente, on cherche plus et des gisements deviennent rentables, donc on ajoute plus. Pour le cuivre,
   les ajouts sont passés d'environ 35 Mt par an (1999-2009) à environ 50 Mt par an (2009-2019).
 - **Les ajouts proportionnels à l'extraction collent beaucoup mieux** pour le cuivre, l'argent et le zinc.
@@ -558,7 +570,7 @@ Ce qu'on en retient :
 - **Conséquence** : les années avant épuisement avec ajouts constants sont plutôt une **estimation basse** pour le
   cuivre, l'argent et le zinc. C'est pourquoi le modèle principal du cuivre et du palladium utilise des découvertes
   proportionnelles à l'extraction, plafonnées par les ressources USGS (section 5.7). Sur les 9 métaux, l'erreur moyenne en
-  2024 passe de 24 % (ajouts constants) à 14 % (ajouts proportionnels).
+  2024 passe de 24 % (ajouts constants) à 13 % (ajouts proportionnels).
 
 ### 5.7 Le modèle principal du cuivre et du palladium, et deux tests de robustesse
 
@@ -644,8 +656,8 @@ Ce qu'on en retient :
 ## 6. Ce qu'on peut en conclure
 
 **Deux métaux résument l'effet des puces d'IA : le palladium, le plus touché en proportion, et le cuivre, le plus
-utilisé en quantité.** Au rythme actuel, ce n'est pas le stock dans le sol qui manquerait en premier, mais la capacité
-des mines à suivre la demande.
+utilisé en quantité.** Au rythme actuel, le problème vient d'abord de la vitesse des mines, qui ne suivraient pas la
+demande (vers 2050 pour le palladium, 2067 pour le cuivre), puis du stock, qui serait épuisé en 45 et 52 ans.
 
 1. **Aujourd'hui, les puces pèsent peu.** Une carte A100 contient environ 1,4 kg de cuivre et 0,2 g de palladium
    (Falk et al.). Les puces d'IA vendues en 2024 prennent **0,7 % du palladium** extrait dans le monde et **0,05 % du
@@ -660,6 +672,7 @@ des mines à suivre la demande.
    | --- | --- | --- |
    | Les puces demandent 10 % de la production mondiale de 2024 | vers 2039 | vers 2052 |
    | Les puces demandent l'équivalent de toute la production de 2024 | vers 2050 | vers 2062 |
+   | Les puces demandent autant que tout le reste de l'économie, dont l'extraction continue de croître (section 5.4) | vers 2050 | vers 2067 |
    | Années avant épuisement des réserves (sans GPU → avec GPU) | 158 → **45 ans** | 75 → **52 ans** |
 
    Au rythme historique des supercalculateurs (+60 % par an), borne haute impossible à tenir longtemps : 21 ans pour le
@@ -681,8 +694,10 @@ aussi au rythme récent (64 → 48 ans et 48 → 38 ans). L'or perd 6 ans
 (50 → 44). Pour le plomb, le zinc, le nickel, le cobalt et l'antimoine, les puces ne changent rien au rythme récent :
 leurs réserves sont limitées par le reste de l'économie.
 
-**En une phrase :** au rythme actuel, les puces d'IA demanderaient l'équivalent de toute la production mondiale de
-palladium de 2024 vers 2050, et de cuivre vers 2062 : le problème n'est pas le stock, c'est la vitesse des mines.
+**En une phrase :** au rythme actuel, les puces d'IA demanderaient autant de palladium que tout le reste de l'économie
+vers 2050, et autant de cuivre vers 2067, et les réserves seraient épuisées en 45 ans au lieu d'au moins 158 (palladium)
+et en 52 ans au lieu de 75 (cuivre) : le problème vient d'abord de la vitesse des mines, puis du stock. Ce n'est pas
+l'IA d'aujourd'hui qui pose problème, c'est sa croissance.
 
 ## 7. Limites
 

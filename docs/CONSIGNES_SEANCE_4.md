@@ -4,7 +4,13 @@
 > (découvertes proportionnelles à l'extraction, plafonnées par l'USGS) est devenu le **modèle principal**, parce qu'il
 > prédit le mieux les réserves passées ; l'ancien modèle (ajouts constants) est devenu un test. Résultats actuels au
 > rythme récent : **52 ans pour le cuivre** (75 sans GPU) et **45 ans pour le palladium** (au moins 158 sans GPU).
-> Les chiffres ci-dessous sont ceux de l'ancien modèle. Détail dans `ANALYSE_GPU_MINERAIS.md`, section 5.7.
+> Les chiffres ci-dessous sont ceux de l'ancien modèle. Avec le modèle actuel, le test 2 (extraction hors IA constante)
+> garde les découvertes proportionnelles plafonnées : cuivre 209 ans sans GPU et **52 ans** au rythme récent, palladium
+> 277 ans sans GPU et **45 ans** (et non « plus de 300 » et 50 ans comme dans les parties 5 et 6). Le code des parties 4.1
+> et 4.2 a été réorganisé : fonctions `bilan_plafonne` et `principal`, résultats dans `resultats/gpu_minerais.json` sous
+> `modele_principal_cu_pd`, `test_ajouts_constants` et `test_extraction_hors_ia_constante`. Les phrases « ne s'épuisent
+> jamais sans l'IA » (parties 6 et 7) ne valent plus : sans l'IA, les réserves tiennent plus de 200 ans.
+> Détail dans `ANALYSE_GPU_MINERAIS.md`, section 5.7.
 
 On ne change pas le modèle : on vérifie que **notre conclusion tient avec d'autres hypothèses**. Deux tests, seulement
 sur nos deux métaux principaux, le cuivre et le palladium :

@@ -12,7 +12,7 @@ Ce document relève les chiffres dont on a besoin pour la séance 4 (`docs/CONSI
 
 ## 1. Pourquoi a-t-on besoin d'un plafond ?
 
-Dans le nouveau modèle, les ajouts aux réserves sont **proportionnels à l'extraction** (`ajouts = k × extraction`).
+Dans le modèle principal, les ajouts aux réserves sont **proportionnels à l'extraction** (`ajouts = k × extraction`).
 Sans limite, les réserves grossiraient à l'infini, ce qui est physiquement impossible : on ne peut pas découvrir plus de
 métal qu'il n'en existe dans la croûte terrestre.
 
@@ -112,7 +112,8 @@ Les chiffres du tableau sont en **kilogrammes**.
 | Cuivre | 5 000 000 000 t | 2015 | extraction 2016-2024 (OWID) + 23 Mt (2025) | USGS MCS 2025, p. 69 du PDF |
 | Palladium (platinoïdes) | 100 000 t | fin 2024 | 360 t (2025) | USGS MCS 2025, p. 141 du PDF |
 
-Exemple de dictionnaire :
+Exemple de dictionnaire (dans le code, la forme retenue est
+`PLAFONDS = {"Cuivre": (5.0e9, 2015, "production_copper_mine_tonnes"), "Palladium": (100_000.0, 2024, None)}`) :
 
 ```python
 PLAFONDS = {
@@ -139,9 +140,11 @@ réserves(t) + tout ce qui a été extrait depuis l'année du plafond  ≤  plaf
 
 ## 5. Remarques et limites
 
-- **23 Mt et 360 t** : ce sont les chiffres **2024** du rapport MCS 2025. Les consignes les utilisent comme extraction
-  2025 (`x.extraction_bilan_2025_t`). Il faut vérifier dans le script d'où vient exactement cette valeur.
+- **23 Mt et 360 t** : ce sont les chiffres **2024** du rapport MCS 2025. Vérifié depuis : le script prend
+  l'extraction 2025 (`x.extraction_bilan_2025_t`) dans l'USGS 2026, qui donne les mêmes valeurs (cuivre 23 Mt ;
+  platine + palladium 360 t).
 - **Le plafond du cuivre date de 2015** : c'est la dernière évaluation mondiale de l'USGS. Elle a dix ans.
-- **Le plafond du palladium est un minimum** : les résultats « plafonnés » pour le palladium sont donc pessimistes.
+- **Le plafond du palladium est un minimum** : les résultats « plafonnés » pour le palladium sans GPU (158 ans) sont
+  donc pessimistes ; au rythme récent des puces, le plafond change peu le résultat (45 ans).
 - **Argent et étain** : l'USGS ne donne pas de chiffre total (seulement « ressources étendues »), donc pas de plafond
   possible pour ces deux métaux.
