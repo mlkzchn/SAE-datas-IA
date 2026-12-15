@@ -16,16 +16,17 @@ seraient-elles épuisées ?
 | Les réserves | Comment évoluent les réserves : réserves + découvertes − extraction, année par année ? |
 | Combien de temps | Dans combien d'années seraient-elles épuisées, selon cinq scénarios de croissance des puces ? |
 | La validation | La méthode, appliquée en 2004 et en 2009, aurait-elle bien prédit la suite ? |
-| La robustesse | Le résultat tient-il avec d'autres hypothèses (découvertes plafonnées par l'USGS, extraction hors IA constante) ? |
+| La robustesse | Le résultat tient-il avec d'autres hypothèses (ajouts constants, extraction hors IA constante) ? |
 
 **Conclusion** : deux métaux résument l'effet des puces d'IA, le palladium (le plus touché en proportion) et le cuivre
 (le plus utilisé en quantité). Les puces vendues en 2024 en prennent 0,7 % et 0,05 % de la production mondiale. Si leur
 nombre arrête de croître, les réserves ne bougent presque pas. Au rythme récent (+24 % par an), elles demanderaient
 l'équivalent de toute la production mondiale de 2024 vers 2050 pour le palladium et vers 2062 pour le cuivre, alors
 que l'extraction n'augmente que de 0,7 % par an (platinoïdes) et 2,4 % par an (cuivre) : le problème n'est pas le stock, c'est la vitesse des mines.
-Le résultat tient avec d'autres hypothèses : au rythme récent, 47 à 52 ans pour le cuivre et 45 ans pour le palladium
-selon la version du modèle. Et si le reste de l'économie extrayait toujours autant qu'aujourd'hui, les réserves ne
-s'épuiseraient pas sans l'IA : les puces suffiraient à elles seules à les épuiser en une cinquantaine d'années.
+Au rythme récent, les réserves seraient épuisées en 52 ans pour le cuivre (75 sans IA) et 45 ans pour le palladium
+(au moins 158 sans IA), avec des découvertes proportionnelles à l'extraction plafonnées par les ressources USGS : le
+modèle qui prédit le mieux les réserves passées. Le résultat tient avec d'autres hypothèses (47 à 52 ans pour le cuivre,
+45 ans pour le palladium).
 Détail dans [`ANALYSE_GPU_MINERAIS.md`](ANALYSE_GPU_MINERAIS.md), sections 5.7 et 6.
 
 ## Les données (`donnees/`)

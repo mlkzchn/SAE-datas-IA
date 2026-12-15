@@ -2644,7 +2644,7 @@
       "avec_ajouts_recents": 37.0
     }
   ],
-  "seance4_test1_plafonnes": [
+  "modele_principal_cu_pd": [
     {
       "metal": "Cuivre",
       "k": 2.375,
@@ -2668,46 +2668,262 @@
       "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 157
     }
   ],
-  "seance4_test2_hors_ia": [
+  "modele_principal_sensibilite": [
     {
       "metal": "Cuivre",
-      "extraction hors IA": "tendance 2000-2024",
+      "scenario": "1. parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "1. parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "1. parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "2. ralentissement fort (+15 %/an)",
+      "duree_de_vie": 3,
+      "annees": 68
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "2. ralentissement fort (+15 %/an)",
+      "duree_de_vie": 5,
+      "annees": 69
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "2. ralentissement fort (+15 %/an)",
+      "duree_de_vie": 9,
+      "annees": 70
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
+      "duree_de_vie": 3,
+      "annees": 51
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
+      "duree_de_vie": 5,
+      "annees": 52
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
+      "duree_de_vie": 9,
+      "annees": 52
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 3,
+      "annees": 24
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 5,
+      "annees": 24
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 9,
+      "annees": 24
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "courbe en S, tau = 3",
+      "duree_de_vie": 5,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "courbe en S, tau = 5",
+      "duree_de_vie": 5,
+      "annees": 75
+    },
+    {
+      "metal": "Cuivre",
+      "scenario": "courbe en S, tau = 8",
+      "duree_de_vie": 5,
+      "annees": 75
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "1. parc stable (renouvellement seul)",
+      "duree_de_vie": 3,
+      "annees": 158
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "1. parc stable (renouvellement seul)",
+      "duree_de_vie": 5,
+      "annees": 158
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "1. parc stable (renouvellement seul)",
+      "duree_de_vie": 9,
+      "annees": 158
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "2. ralentissement fort (+15 %/an)",
+      "duree_de_vie": 3,
+      "annees": 64
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "2. ralentissement fort (+15 %/an)",
+      "duree_de_vie": 5,
+      "annees": 65
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "2. ralentissement fort (+15 %/an)",
+      "duree_de_vie": 9,
+      "annees": 67
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
+      "duree_de_vie": 3,
+      "annees": 44
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
+      "duree_de_vie": 5,
+      "annees": 45
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "3. rythme récent (+24%/an, ventes 2024-2025)",
+      "duree_de_vie": 9,
+      "annees": 46
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 3,
+      "annees": 21
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 5,
+      "annees": 21
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "4. rythme historique (+60%/an, supercalculateurs)",
+      "duree_de_vie": 9,
+      "annees": 21
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 3,
+      "annees": 157
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 5,
+      "annees": 157
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)",
+      "duree_de_vie": 9,
+      "annees": 158
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "courbe en S, tau = 3",
+      "duree_de_vie": 5,
+      "annees": 158
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "courbe en S, tau = 5",
+      "duree_de_vie": 5,
+      "annees": 157
+    },
+    {
+      "metal": "Palladium",
+      "scenario": "courbe en S, tau = 8",
+      "duree_de_vie": 5,
+      "annees": 153
+    }
+  ],
+  "test_ajouts_constants": [
+    {
+      "metal": "Cuivre",
       "sans GPU": 68.0,
       "1. parc stable (renouvellement seul)": 68.0,
-      "2. ralentissement fort (+15 %/an)": 63,
-      "3. rythme récent (+24%/an, ventes 2024-2025)": 47,
-      "4. rythme historique (+60%/an, supercalculateurs)": 23,
+      "2. ralentissement fort (+15 %/an)": 63.0,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 47.0,
+      "4. rythme historique (+60%/an, supercalculateurs)": 23.0,
       "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 68.0
     },
     {
-      "metal": "Cuivre",
-      "extraction hors IA": "constante",
-      "sans GPU": NaN,
-      "1. parc stable (renouvellement seul)": NaN,
-      "2. ralentissement fort (+15 %/an)": 77,
-      "3. rythme récent (+24%/an, ventes 2024-2025)": 50,
-      "4. rythme historique (+60%/an, supercalculateurs)": 23,
-      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": NaN
-    },
-    {
       "metal": "Palladium",
-      "extraction hors IA": "tendance 2000-2024",
       "sans GPU": 240.0,
       "1. parc stable (renouvellement seul)": 240.0,
-      "2. ralentissement fort (+15 %/an)": 67,
-      "3. rythme récent (+24%/an, ventes 2024-2025)": 45,
-      "4. rythme historique (+60%/an, supercalculateurs)": 21,
+      "2. ralentissement fort (+15 %/an)": 67.0,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 45.0,
+      "4. rythme historique (+60%/an, supercalculateurs)": 21.0,
       "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 239.0
+    }
+  ],
+  "test_extraction_hors_ia_constante": [
+    {
+      "metal": "Cuivre",
+      "sans GPU": 209,
+      "1. parc stable (renouvellement seul)": 209,
+      "2. ralentissement fort (+15 %/an)": 78,
+      "3. rythme récent (+24%/an, ventes 2024-2025)": 52,
+      "4. rythme historique (+60%/an, supercalculateurs)": 24,
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 208
     },
     {
       "metal": "Palladium",
-      "extraction hors IA": "constante",
-      "sans GPU": NaN,
-      "1. parc stable (renouvellement seul)": NaN,
-      "2. ralentissement fort (+15 %/an)": 67,
+      "sans GPU": 277,
+      "1. parc stable (renouvellement seul)": 278,
+      "2. ralentissement fort (+15 %/an)": 66,
       "3. rythme récent (+24%/an, ventes 2024-2025)": 45,
       "4. rythme historique (+60%/an, supercalculateurs)": 21,
-      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": NaN
+      "5. courbe en S (+60%/an qui ralentit, tau = 5 ans)": 273
     }
   ],
   "sans_gpu": {

@@ -72,8 +72,8 @@ les ventes** et **le rythme dans les supercalculateurs** (10 ans de recul).
 | **Cinq scénarios de croissance du parc**, dont une **courbe en S** (croissance qui diminue chaque année) | Ventes, supercalculateurs | Une fourchette de résultats plutôt qu'un seul chiffre extrapolé |
 | **Calcul direct** (multiplication, division) | Falk × puces, puis USGS | Tonnes de métal, part de la production mondiale |
 | **Validation sur le passé** : la même méthode appliquée en 2004 (extraction) et en 2009 (réserves), comparée à la réalité | Our World in Data, anciennes éditions USGS | L'erreur de la méthode sur 15 à 20 ans, et laquelle des hypothèses sur les ajouts colle le mieux |
-| **Bilan annuel des réserves** (simulation année par année) : réserves(t) = réserves(t−1) + ajouts − extraction | Tout ensemble | Courbe des réserves dans le temps et année où elles tombent à zéro, selon le rythme des puces et la durée de vie |
-| **Tests de robustesse** (séance 4) : découvertes proportionnelles plafonnées par l'USGS ; extraction hors IA constante | USGS 2025 (ressources mondiales), table des ajouts | Vérifier que la conclusion ne dépend pas des hypothèses (cuivre et palladium) |
+| **Bilan annuel des réserves** (simulation année par année) : réserves(t) = réserves(t−1) + ajouts − extraction. **Cuivre et palladium (modèle principal)** : ajouts = k × extraction hors IA, plafonnés par les ressources USGS (section 5.7) ; autres métaux : ajouts constants (moyenne 1999-2025) | Tout ensemble, USGS 2025 (ressources mondiales) | Courbe des réserves dans le temps et année où elles tombent à zéro, selon le rythme des puces et la durée de vie |
+| **Tests de robustesse** (cuivre et palladium) : ajouts constants (ancien modèle) ; extraction hors IA constante | Table des ajouts | Vérifier que la conclusion ne dépend pas des hypothèses |
 
 ## 4. Ce qu'il faut faire sur chaque base
 
@@ -302,6 +302,13 @@ autant de métal que tout le reste de l'économie :
 ![Demande des puces contre extraction hors IA](figures/gpu_9_croisement.png)
 
 ### 5.5 Dans combien d'années les réserves seraient-elles épuisées ?
+
+> **Changement de modèle principal (décembre 2026).** Cette section présente le bilan avec **ajouts constants** (moyenne
+> 1999-2025), notre premier modèle. La validation (section 5.6) montre que des **découvertes proportionnelles à
+> l'extraction**, plafonnées par les ressources USGS, prédisent mieux les réserves passées (cuivre en 2024 : −1 % au lieu
+> de −24 %). Pour le **cuivre et le palladium**, c'est donc ce modèle qui est retenu (section 5.7) : au rythme récent,
+> **52 ans pour le cuivre** (75 sans GPU) et **45 ans pour le palladium** (158 sans GPU). Les ajouts constants deviennent
+> un test de robustesse. Les autres métaux restent aux ajouts constants (pas de plafond utilisable pour l'argent et l'étain).
 
 #### Ce que mesure ce chiffre
 
@@ -548,15 +555,19 @@ Ce qu'on en retient :
 - **Les ajouts proportionnels à l'extraction collent beaucoup mieux** pour le cuivre, l'argent et le zinc.
 - La tendance des réserves prédit bien leur niveau à 15 ans, mais on ne peut pas l'utiliser pour l'épuisement : elle
   compte l'extraction deux fois (section 5.5). Les ajouts proportionnels sont la façon cohérente d'en tenir compte.
-- **Conséquence pour la section 5.5** : les années avant épuisement avec ajouts constants sont plutôt une **estimation
-  basse** pour le cuivre, l'argent et le zinc.
+- **Conséquence** : les années avant épuisement avec ajouts constants sont plutôt une **estimation basse** pour le
+  cuivre, l'argent et le zinc. C'est pourquoi le modèle principal du cuivre et du palladium utilise des découvertes
+  proportionnelles à l'extraction, plafonnées par les ressources USGS (section 5.7). Sur les 9 métaux, l'erreur moyenne en
+  2024 passe de 24 % (ajouts constants) à 14 % (ajouts proportionnels).
 
-### 5.7 Deux tests de robustesse (séance 4) : le cuivre et le palladium
+### 5.7 Le modèle principal du cuivre et du palladium, et deux tests de robustesse
 
-Le modèle des sections 5.5 et 5.6 repose sur deux hypothèses discutables : des découvertes **constantes** chaque année,
-et une extraction hors IA qui **augmente** comme entre 2000 et 2024. On teste chacune, sur nos deux métaux principaux.
-Le code est dans `gpu_minerais.py` (fonction `bilan_plafonne`, sections « 4 ter » et « 4 quater ») ; la marche à suivre
-complète dans `docs/CONSIGNES_SEANCE_4.md`.
+Le premier modèle (section 5.5) reposait sur deux hypothèses discutables : des découvertes **constantes** chaque année,
+et une extraction hors IA qui **augmente** comme entre 2000 et 2024. En séance 4, on a testé chacune sur nos deux métaux
+principaux. Le premier test (découvertes proportionnelles, plafonnées) collant mieux au passé (section 5.6), il est
+devenu le **modèle principal** du cuivre et du palladium ; l'ancien modèle (ajouts constants) est devenu un test.
+Le code est dans `gpu_minerais.py` (fonctions `bilan_plafonne` et `principal`, sections « 4 ter » et « 4 quater ») ;
+la marche à suivre de la séance 4 dans `docs/CONSIGNES_SEANCE_4.md`.
 
 #### Extraction, pas consommation
 
@@ -566,7 +577,7 @@ surtout du recyclage. La question porte sur les réserves, c'est-à-dire le mét
 les fait baisser. Supposer une « consommation hors IA constante » revient donc à supposer une **extraction hors IA
 constante**, à part du recyclage inchangée. Nous n'avons d'ailleurs pas de données sur la consommation mondiale.
 
-#### Test 1 : découvertes proportionnelles à l'extraction, plafonnées par l'USGS
+#### Le modèle principal : découvertes proportionnelles à l'extraction, plafonnées par l'USGS
 
 **Pourquoi.** La validation (section 5.6) montre que des découvertes proportionnelles à l'extraction collent mieux au
 passé que des découvertes constantes (cuivre : −1 % d'erreur au lieu de −24 %). Mais sans limite, elles feraient grossir
@@ -589,12 +600,17 @@ réserves(t)    = réserves(t−1) + découvertes(t) − extraction hors IA(t) �
 Pour le cuivre, le compteur « extrait depuis 2015 » démarre à l'extraction 2016-2025 ; pour les platinoïdes, à celle de
 2025. Les puces ne créent pas de découvertes.
 
+#### Test 1 : ajouts constants (l'ancien modèle)
+
+Les ajouts valent chaque année la moyenne 1999-2025 (cuivre 42,5 Mt, platinoïdes 560 t), quelle que soit l'extraction
+(section 5.5). La validation montre que c'est pessimiste pour le cuivre.
+
 #### Test 2 : extraction hors IA constante (proposé par l'enseignant)
 
-**Pourquoi.** Dans le modèle actuel, l'extraction hors IA augmente : les réserves s'épuisent **même sans l'IA**, et
+**Pourquoi.** Dans le modèle principal, l'extraction hors IA augmente : les réserves s'épuisent **même sans l'IA**, et
 l'effet des puces se mélange à celui du reste de l'économie. En bloquant l'extraction hors IA au niveau de 2025 (cuivre
-22,99 Mt, platinoïdes 358 t), on raisonne « toutes choses égales par ailleurs » : si les réserves s'épuisent, c'est à
-cause des puces. Les découvertes restent celles du modèle actuel (moyenne 1999-2025).
+22,99 Mt, platinoïdes 358 t), on raisonne « toutes choses égales par ailleurs ». Les découvertes restent celles du
+modèle principal (k × extraction, plafonnées).
 
 #### Résultats
 
@@ -604,23 +620,25 @@ Années avant épuisement, durée de vie des puces 5 ans :
 
 | | Sans GPU | 1. Parc stable | 2. +15 %/an | 3. +24 %/an | 4. +60 %/an | 5. Courbe en S |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Cuivre**, modèle actuel | 68 | 68 | 63 | **47** | 23 | 68 |
-| Cuivre, test 1 (découvertes plafonnées) | 75 | 75 | 69 | **52** | 24 | 75 |
-| Cuivre, test 2 (extraction hors IA constante) | plus de 300 | plus de 300 | 77 | **50** | 23 | plus de 300 |
-| **Palladium**, modèle actuel | 240 | 240 | 67 | **45** | 21 | 239 |
-| Palladium, test 1 (découvertes plafonnées) | 158 | 158 | 65 | **45** | 21 | 157 |
-| Palladium, test 2 (extraction hors IA constante) | plus de 300 | plus de 300 | 67 | **45** | 21 | plus de 300 |
+| **Cuivre**, modèle principal (découvertes proportionnelles, plafonnées) | 75 | 75 | 69 | **52** | 24 | 75 |
+| Cuivre, test 1 (ajouts constants) | 68 | 68 | 63 | **47** | 23 | 68 |
+| Cuivre, test 2 (extraction hors IA constante) | 209 | 209 | 78 | **52** | 24 | 208 |
+| **Palladium**, modèle principal (découvertes proportionnelles, plafonnées) | 158 | 158 | 65 | **45** | 21 | 157 |
+| Palladium, test 1 (ajouts constants) | 240 | 240 | 67 | **45** | 21 | 239 |
+| Palladium, test 2 (extraction hors IA constante) | 277 | 278 | 66 | **45** | 21 | 273 |
 
 Ce qu'on en retient :
 - **Au rythme récent, les trois versions donnent presque la même chose** : 47 à 52 ans pour le cuivre, 45 ans pour le
   palladium. Notre conclusion ne dépend donc ni de l'hypothèse sur les découvertes, ni de celle sur le reste de
   l'économie.
-- **Le test 2 isole l'effet de l'IA.** Si le reste de l'économie extrayait toujours autant qu'en 2025, les réserves de
-  cuivre et de palladium **ne s'épuiseraient jamais sans les puces**, parce qu'on découvre plus qu'on n'extrait (cuivre :
-  42,5 Mt découverts contre 23 Mt extraits par an). Avec les puces au rythme récent, elles tombent à zéro en 50 ans
-  (cuivre) et 45 ans (palladium) : **dans ce cas, c'est l'IA seule qui épuise les réserves.**
-- **Le test 1 change surtout le cas sans GPU** : le cuivre gagne 7 ans (75 au lieu de 68) ; le palladium en perd (158 au
-  lieu de 240), parce que son plafond est un minimum (« plus de 100 millions de kg »).
+- **Le modèle principal change surtout le cas sans GPU** : le cuivre gagne 7 ans (75 au lieu de 68) ; le palladium en
+  perd (158 au lieu de 240), parce que son plafond est un minimum (« plus de 100 millions de kg ») : sans IA, il est
+  atteint vers 2063, puis on ne découvre plus rien. 158 ans est donc un minimum.
+- **Le test 2 isole l'effet de l'IA.** Si le reste de l'économie extrayait toujours autant qu'en 2025, les réserves
+  tiendraient plus de 200 ans sans les puces (cuivre 209 ans, palladium 277 ans) ; avec les puces au rythme récent,
+  52 et 45 ans : **c'est alors l'IA qui épuise les réserves.**
+- **Durée de vie des puces** (3, 5 ou 9 ans), modèle principal au rythme récent : cuivre 51 à 52 ans, palladium 44 à
+  46 ans. **Courbe en S** (τ = 3, 5 ou 8 ans) : cuivre 75 ans, palladium 153 à 158 ans, comme sans GPU.
 - **Si la croissance des puces s'arrête** (parc stable, courbe en S), toutes les versions restent au niveau sans GPU.
 
 ## 6. Ce qu'on peut en conclure
@@ -634,32 +652,32 @@ des mines à suivre la demande.
    cuivre** (section 5.4), 9 fois plus que les seuls supercalculateurs recensés.
 2. **Le renouvellement crée un plancher.** Les puces durent environ 5 ans : même si leur nombre arrête de croître, il
    faut en refabriquer environ 3,7 millions par an (section 5.2).
-3. **Si la croissance s'arrête** (parc stable ou courbe en S), les réserves ne bougent presque pas : 240 ans pour le
-   palladium (239 avec la courbe en S), 68 ans pour le cuivre, comme sans GPU (section 5.5).
+3. **Si la croissance s'arrête** (parc stable ou courbe en S), les réserves ne bougent presque pas : au moins 158 ans
+   pour le palladium (157 avec la courbe en S), 75 ans pour le cuivre, comme sans GPU (section 5.7).
 4. **Si la croissance récente continue** (+24 % par an, ventes 2024-2025) :
 
    | | Palladium | Cuivre |
    | --- | --- | --- |
    | Les puces demandent 10 % de la production mondiale de 2024 | vers 2039 | vers 2052 |
    | Les puces demandent l'équivalent de toute la production de 2024 | vers 2050 | vers 2062 |
-   | Années avant épuisement des réserves (sans GPU → avec GPU) | 240 → **45 ans** | 68 → **47 ans** |
+   | Années avant épuisement des réserves (sans GPU → avec GPU) | 158 → **45 ans** | 75 → **52 ans** |
 
    Au rythme historique des supercalculateurs (+60 % par an), borne haute impossible à tenir longtemps : 21 ans pour le
-   palladium, 23 ans pour le cuivre.
+   palladium, 24 ans pour le cuivre.
 5. **Les mines ne suivent pas.** La demande des puces augmente de 24 % par an, alors que l'extraction mondiale augmente
    de **0,7 % par an pour les platinoïdes** (platine + palladium, USGS 1999-2024) et de **2,4 % par an pour le cuivre**
    (Our World in Data 2000-2024, étape F).
-6. **Les réserves ne sont pas le premier problème.** La validation sur le passé (section 5.6) montre que la méthode
-   prédit bien l'extraction du cuivre (10 % d'erreur sur 20 ans), mais qu'elle sous-estime les réserves (−24 % pour le
-   cuivre en 15 ans), parce qu'on découvre plus quand on extrait plus. Les années avant épuisement sont donc plutôt une
-   estimation basse ; l'écart entre la croissance des puces et celle des mines, lui, est mesuré.
-7. **Le résultat tient avec d'autres hypothèses** (section 5.7). Avec des découvertes proportionnelles à l'extraction et
-   plafonnées par les ressources USGS, ou avec une extraction hors IA constante, on trouve au rythme récent 47 à 52 ans
-   pour le cuivre et 45 ans pour le palladium. Et si le reste de l'économie extrayait toujours autant qu'aujourd'hui,
-   les réserves ne s'épuiseraient pas sans l'IA : **les puces suffiraient à elles seules à les épuiser en une
-   cinquantaine d'années.**
+6. **La méthode est validée sur le passé** (section 5.6) : elle prédit l'extraction du cuivre à 10 % près sur 20 ans,
+   et les réserves de cuivre à 1 % près sur 15 ans avec des découvertes proportionnelles à l'extraction (−24 % avec des
+   ajouts constants, d'où le choix du modèle principal). L'écart entre la croissance des puces et celle des mines, lui,
+   est mesuré directement.
+7. **Le résultat tient avec d'autres hypothèses** (section 5.7). Avec des ajouts constants, ou avec une extraction hors
+   IA constante, on trouve au rythme récent 47 à 52 ans pour le cuivre et 45 ans pour le palladium. Et si le reste de
+   l'économie extrayait toujours autant qu'aujourd'hui, les réserves tiendraient plus de 200 ans sans l'IA : **les puces
+   les épuiseraient alors en une cinquantaine d'années.**
 
-**Les autres métaux.** L'argent et l'étain sont touchés aussi au rythme récent (64 → 48 ans et 48 → 38 ans). L'or perd 6 ans
+**Les autres métaux** (ajouts constants, faute de plafond de ressources utilisable). L'argent et l'étain sont touchés
+aussi au rythme récent (64 → 48 ans et 48 → 38 ans). L'or perd 6 ans
 (50 → 44). Pour le plomb, le zinc, le nickel, le cobalt et l'antimoine, les puces ne changent rien au rythme récent :
 leurs réserves sont limitées par le reste de l'économie.
 
@@ -684,8 +702,9 @@ palladium de 2024 vers 2050, et de cuivre vers 2062 : le problème n'est pas le 
   sur tous les platinoïdes (réserves, ajouts, extraction platine + palladium), et le palladium des puces y est ajouté
   tel quel.
 - **Le recyclage n'est pas compté** : les puces remplacées pourraient rendre une partie de leurs métaux.
-- **Les ajouts futurs** sont prolongés à partir du passé (moyenne 1999-2025, en tonnes par an). Ils mélangent vraies
-  découvertes et réévaluations (prix, techniques, révisions d'un pays), et ne réagissent pas à la demande des puces.
+- **Les ajouts futurs** sont prolongés à partir du passé : k fois l'extraction hors IA pour le cuivre et le palladium
+  (k mesuré sur 1999-2025), la moyenne 1999-2025 pour les autres métaux. Ils mélangent vraies découvertes et
+  réévaluations (prix, techniques, révisions d'un pays), et ne réagissent pas à la demande des puces.
   Six éditions seulement, tous les cinq ans : les ajouts d'une période sont bruités (cobalt, platinoïdes).
 - **Réserves « au moins »** : pour le nickel, l'étain, l'antimoine et les platinoïdes, l'USGS donne un minimum (« > ») ;
   les années sont donc des minimums.
@@ -693,10 +712,10 @@ palladium de 2024 vers 2050, et de cuivre vers 2062 : le problème n'est pas le 
   la suppose constante : c'est une simplification pour isoler l'effet de l'IA, pas une prévision.
 - **Extraction et non consommation** : nous n'avons de données ni sur la consommation mondiale ni sur le recyclage ; nous
   supposons que la part du recyclage ne change pas.
-- **Plafonds USGS (test 1)** : celui du cuivre date de 2015 ; celui des platinoïdes est un minimum (« plus de 100
-  millions de kg »), d'où 158 ans sans GPU au lieu de 240. Pas de plafond utilisable pour l'argent et l'étain (aucun
-  chiffre), ni pour le zinc, le plomb et le cobalt (seulement les ressources déjà identifiées) : le test ne porte que sur
-  le cuivre et le palladium.
+- **Plafonds USGS (modèle principal)** : celui du cuivre date de 2015 ; celui des platinoïdes est un minimum (« plus de
+  100 millions de kg ») : les 158 ans sans GPU du palladium sont donc un minimum. Pas de plafond utilisable pour l'argent
+  et l'étain (aucun chiffre), ni pour le zinc, le plomb et le cobalt (seulement les ressources déjà identifiées) : le
+  modèle principal ne porte que sur le cuivre et le palladium.
 - Une durée de réserves est **un indicateur de tension, pas une date**.
 
 ## 8. Figures
