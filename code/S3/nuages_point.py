@@ -1,8 +1,13 @@
+"""Nombre de supercalculateurs mis en service par mois, et tendance linéaire (valeurs aberrantes retirées).
+
+Lancer :  python code/S3/nuages_point.py
+Lit donnees/gpu_clusters_filtre.csv.
+"""
 from pathlib import Path
 
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
 
 # Chemin du CSV relatif à ce fichier (fonctionne quel que soit le dossier de lancement)
 CSV = Path(__file__).resolve().parents[2] / "donnees" / "gpu_clusters_filtre.csv"
@@ -53,13 +58,12 @@ print(f"Pente : {a * 12:.2f} cluster(s) de plus par classe chaque année")
 print(f"R² = {r2:.3f}")
 
 # Un seul point par classe = nombre d'occurrences de cette classe
-positions = t_tout  # l'axe garde toutes les classes
 plt.figure(figsize=(max(12, len(classes) * 0.18), 6))
 plt.scatter(t, y, s=25, alpha=0.8, label="Occurrences")
 plt.plot(t_tout, a * t_tout + b, color="red", linewidth=1.5,
          label=f"Modèle linéaire (R² = {r2:.2f})")
 plt.legend()
-plt.xticks(positions, labels, rotation=90, fontsize=6)
+plt.xticks(t_tout, labels, rotation=90, fontsize=6)  # l'axe garde toutes les classes
 plt.xlim(-1, len(classes))
 plt.xlabel("Classe (mois de mise en service)")
 plt.ylabel("Nombre d'occurrences")

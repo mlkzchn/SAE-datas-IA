@@ -1,28 +1,29 @@
+"""Filtre le fichier des supercalculateurs d'Epoch AI : garde 9 colonnes sur 57.
+
+Lancer depuis n'importe où :  python code/Data.py
+Lit donnees/epoch_gpu_clusters.csv, écrit donnees/gpu_clusters_filtre.csv.
+"""
+from pathlib import Path
+
 import pandas as pd
 
-# 1. Charger le fichier CSV d'origine
-df = pd.read_csv('gpu_clusters.csv')
+# Dossier donnees/ du dépôt, trouvé depuis l'emplacement du script.
+DONNEES = Path(__file__).resolve().parent.parent / "donnees"
 
-# 2. Définir la liste des colonnes à garder
-colonnes_a_garder = [
-    'Name', 
-    'Chip type (primary)', 
-    'Chip quantity (primary)', 
-    'Country', 
-    'Owner', 
-    'First Operational Date', 
-    'Power Capacity (MW)', 
-    'Location', 
-    'Energy Efficiency'
+# Les 9 colonnes utiles pour l'analyse : nom, type et nombre de puces, lieu, propriétaire, date, puissance.
+COLONNES = [
+    "Name",
+    "Chip type (primary)",
+    "Chip quantity (primary)",
+    "Country",
+    "Owner",
+    "First Operational Date",
+    "Power Capacity (MW)",
+    "Location",
+    "Energy Efficiency",
 ]
 
-# 3. Filtrer le DataFrame
-df_filtre = df[colonnes_a_garder]
-
-# 4. Exporter vers un nouveau fichier CSV
-df_filtre.to_csv('gpu_clusters_filtre.csv', index=False)
-
-# (Optionnel) Ou exporter vers un fichier Excel si vous préférez :
-# df_filtre.to_excel('gpu_clusters_filtre.xlsx', index=False)
-
-print("Fichier généré avec succès !")
+# low_memory=False : lit le fichier d'un bloc, pour que pandas devine un seul type par colonne.
+df = pd.read_csv(DONNEES / "epoch_gpu_clusters.csv", low_memory=False)
+df[COLONNES].to_csv(DONNEES / "gpu_clusters_filtre.csv", index=False)
+print(f"{len(df)} lignes, {len(COLONNES)} colonnes -> donnees/gpu_clusters_filtre.csv")

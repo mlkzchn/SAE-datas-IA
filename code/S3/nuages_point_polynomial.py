@@ -1,8 +1,13 @@
+"""Même nuage de points que nuages_point.py, avec une tendance polynomiale au lieu d'une droite.
+
+Lancer :  python code/S3/nuages_point_polynomial.py
+Lit donnees/gpu_clusters_filtre.csv.
+"""
 from pathlib import Path
 
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
 
 # Degré du polynôme (2 = parabole, 3 = cubique, ...)
 DEGRE = 3
@@ -62,9 +67,8 @@ plt.figure(figsize=(max(12, len(classes) * 0.18), 6))
 plt.scatter(t, y, s=25, alpha=0.8, label="Occurrences")
 plt.plot(t_tout, modele(t_tout), color="red", linewidth=1.5,
          label=f"Modèle polynomial degré {DEGRE} (R² = {r2:.2f})")
-t = t_tout  # l'axe garde toutes les classes
 plt.legend()
-plt.xticks(t, labels, rotation=90, fontsize=6)
+plt.xticks(t_tout, labels, rotation=90, fontsize=6)  # l'axe garde toutes les classes
 plt.xlim(-1, len(classes))
 plt.xlabel("Classe (mois de mise en service)")
 plt.ylabel("Nombre d'occurrences")

@@ -1,9 +1,14 @@
+"""Réserves de chaque minerai sur un graphique séparé, avec une régression log-linéaire (taux par an).
+
+Lancer :  python code/S3/nuages_reserves_par_minerai.py
+Lit code/S3/usgs_reserves_historique.csv (copie de la séance 3).
+"""
 import math
 from pathlib import Path
 
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
 
 # Chemin du CSV relatif à ce fichier (fonctionne quel que soit le dossier de lancement)
 CSV = Path(__file__).resolve().parent / "usgs_reserves_historique.csv"

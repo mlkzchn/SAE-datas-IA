@@ -1,8 +1,13 @@
+"""Renouvellement des puces des supercalculateurs : nuage de points et modèle récursif jusqu'en 2050.
+
+Lancer :  python code/S3/graphique_renouvellement.py  (après renouvellement_puces.py)
+Lit donnees/gpu_clusters_renouvellement.csv et affiche deux graphiques.
+"""
 from pathlib import Path
 
+import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
 
 # Visualise les données avec renouvellement (fichier créé par renouvellement_puces.py)
